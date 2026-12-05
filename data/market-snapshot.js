@@ -1,7 +1,7 @@
 window.MARKET_SNAPSHOT = {
   "source": "Yahoo Finance chart API",
-  "generatedAt": "2026-12-05T06:56:55.028Z",
-  "snapshotVersion": "20261205-065655-1gj44.",
+  "generatedAt": "2026-12-05T16:55:22.296Z",
+  "snapshotVersion": "20261205-165522-fju8n9",
   "refreshIntervalHours": 4,
   "instruments": {
     "AAPL": {
@@ -70066,12 +70066,12 @@ window.MARKET_SNAPSHOT = {
       "proxyNote": "中证500指数Yahoo日线不足，使用主流中证500ETF代理",
       "currency": "CNY",
       "shortName": "CHINA SOUTHERN FUND MANAGEMENT ",
-      "longName": "China Southern CSI 500 Index ETF",
+      "longName": "China CSI 500 ETF",
       "exchangeName": "SHH",
       "timezone": "Asia/Shanghai",
       "lastMarketTime": "2026-12-04T07:00:00.000Z",
-      "price": 6.639,
-      "previousClose": 6.605,
+      "price": 6.445,
+      "previousClose": 6.639,
       "history": [
         5.981,
         5.998,
@@ -70556,7 +70556,8 @@ window.MARKET_SNAPSHOT = {
         6.595,
         6.538,
         6.605,
-        6.639
+        6.639,
+        6.445
       ],
       "volumeHistory": [
         264341826,
@@ -71042,7 +71043,8 @@ window.MARKET_SNAPSHOT = {
         960107908,
         596575707,
         514402693,
-        331922933
+        331922933,
+        1242591459
       ],
       "ohlcv": [
         {
@@ -74916,6 +74918,14 @@ window.MARKET_SNAPSHOT = {
           "low": 6.581,
           "close": 6.639,
           "volume": 331922933
+        },
+        {
+          "date": "2026-12-04",
+          "open": 6.676,
+          "high": 6.723,
+          "low": 6.445,
+          "close": 6.445,
+          "volume": 1242591459
         }
       ]
     },
@@ -74931,8 +74941,8 @@ window.MARKET_SNAPSHOT = {
       "exchangeName": "SHZ",
       "timezone": "Asia/Shanghai",
       "lastMarketTime": "2026-12-04T07:04:09.000Z",
-      "price": 2.479,
-      "previousClose": 2.5,
+      "price": 2.37,
+      "previousClose": 2.479,
       "history": [
         2.17,
         2.177,
@@ -75417,7 +75427,8 @@ window.MARKET_SNAPSHOT = {
         2.557,
         2.486,
         2.5,
-        2.479
+        2.479,
+        2.37
       ],
       "volumeHistory": [
         1408311822,
@@ -75903,7 +75914,8 @@ window.MARKET_SNAPSHOT = {
         9054469220,
         5156268098,
         6234874718,
-        4110229479
+        4110229479,
+        7808589577
       ],
       "ohlcv": [
         {
@@ -79777,6 +79789,14 @@ window.MARKET_SNAPSHOT = {
           "low": 2.472,
           "close": 2.479,
           "volume": 4110229479
+        },
+        {
+          "date": "2026-12-04",
+          "open": 2.495,
+          "high": 2.519,
+          "low": 2.37,
+          "close": 2.37,
+          "volume": 7808589577
         }
       ]
     },
@@ -79788,12 +79808,12 @@ window.MARKET_SNAPSHOT = {
       "proxyNote": null,
       "currency": "CNY",
       "shortName": "CHINA ASSET MANAGEMENT CO SNT I",
-      "longName": "ChinaAMC SSE STAR 50 ETF",
+      "longName": "China AMC SSE Science and Technology Innovation Board 50 ETF",
       "exchangeName": "SHH",
       "timezone": "Asia/Shanghai",
       "lastMarketTime": "2026-12-04T07:00:01.000Z",
-      "price": 1.459,
-      "previousClose": 1.477,
+      "price": 1.442,
+      "previousClose": 1.459,
       "history": [
         1.05,
         1.053,
@@ -80278,7 +80298,8 @@ window.MARKET_SNAPSHOT = {
         1.499,
         1.451,
         1.477,
-        1.459
+        1.459,
+        1.442
       ],
       "volumeHistory": [
         4509282657,
@@ -80764,7 +80785,8 @@ window.MARKET_SNAPSHOT = {
         12865542600,
         8153992597,
         7863306015,
-        6029881138
+        6029881138,
+        8896740557
       ],
       "ohlcv": [
         {
@@ -84638,6 +84660,14 @@ window.MARKET_SNAPSHOT = {
           "low": 1.453,
           "close": 1.459,
           "volume": 6029881138
+        },
+        {
+          "date": "2026-12-04",
+          "open": 1.485,
+          "high": 1.498,
+          "low": 1.435,
+          "close": 1.442,
+          "volume": 8896740557
         }
       ]
     },
@@ -84649,12 +84679,12 @@ window.MARKET_SNAPSHOT = {
       "proxyNote": null,
       "currency": "HKD",
       "shortName": "CSOP A50 ETF",
-      "longName": "CSOP FTSE China A50 ETF",
+      "longName": "CSOP ETF Series - CSOP FTSE China A50 ETF",
       "exchangeName": "HKG",
       "timezone": "Asia/Hong_Kong",
       "lastMarketTime": "2026-12-04T08:08:12.000Z",
-      "price": 13.78,
-      "previousClose": 13.89,
+      "price": 13.63,
+      "previousClose": 13.78,
       "history": [
         13.07,
         13.01,
@@ -85145,7 +85175,8 @@ window.MARKET_SNAPSHOT = {
         14.01,
         13.95,
         13.89,
-        13.78
+        13.78,
+        13.63
       ],
       "volumeHistory": [
         3558516,
@@ -85637,7 +85668,8 @@ window.MARKET_SNAPSHOT = {
         2489002,
         1910008,
         1151403,
-        1825966
+        1825966,
+        1749652
       ],
       "ohlcv": [
         {
@@ -89559,6 +89591,14 @@ window.MARKET_SNAPSHOT = {
           "low": 13.78,
           "close": 13.78,
           "volume": 1825966
+        },
+        {
+          "date": "2026-12-04",
+          "open": 13.8,
+          "high": 13.84,
+          "low": 13.6,
+          "close": 13.63,
+          "volume": 1749652
         }
       ]
     },
@@ -94521,12 +94561,12 @@ window.MARKET_SNAPSHOT = {
       "proxyNote": "恒生科技指数Yahoo不可用时，使用主流恒生科技ETF代理",
       "currency": "HKD",
       "shortName": "CSOP HS TECH",
-      "longName": "CSOP Hang Seng TECH Index ETF",
+      "longName": "CSOP ETF Series - CSOP Hang Seng TECH Index ETF",
       "exchangeName": "HKG",
       "timezone": "Asia/Hong_Kong",
       "lastMarketTime": "2026-12-04T08:08:12.000Z",
-      "price": 3.446,
-      "previousClose": 3.466,
+      "price": 3.378,
+      "previousClose": 3.446,
       "history": [
         4.322,
         4.284,
@@ -95018,7 +95058,8 @@ window.MARKET_SNAPSHOT = {
         3.592,
         3.514,
         3.466,
-        3.446
+        3.446,
+        3.378
       ],
       "volumeHistory": [
         288573963,
@@ -95511,7 +95552,8 @@ window.MARKET_SNAPSHOT = {
         3438903302,
         2745572225,
         3110351304,
-        2691406765
+        2691406765,
+        2712688622
       ],
       "ohlcv": [
         {
@@ -99441,6 +99483,14 @@ window.MARKET_SNAPSHOT = {
           "low": 3.422,
           "close": 3.446,
           "volume": 2691406765
+        },
+        {
+          "date": "2026-12-04",
+          "open": 3.434,
+          "high": 3.514,
+          "low": 3.364,
+          "close": 3.378,
+          "volume": 2712688622
         }
       ]
     },
@@ -140033,8 +140083,8 @@ window.MARKET_SNAPSHOT = {
       "longName": "USD/CNY",
       "exchangeName": "CCY",
       "timezone": "Europe/London",
-      "lastMarketTime": "2026-12-05T03:30:37.000Z",
-      "price": 6.6693,
+      "lastMarketTime": "2026-12-05T16:04:13.000Z",
+      "price": 6.6548,
       "previousClose": 6.66,
       "history": [
         7.2838,
@@ -140555,7 +140605,7 @@ window.MARKET_SNAPSHOT = {
         6.6633,
         6.6606,
         6.66,
-        6.6693
+        6.6548
       ],
       "volumeHistory": [
         0,
@@ -145228,7 +145278,7 @@ window.MARKET_SNAPSHOT = {
           "open": 6.6548,
           "high": 6.6693,
           "low": 6.6548,
-          "close": 6.6693,
+          "close": 6.6548,
           "volume": 0
         }
       ]
@@ -145244,7 +145294,7 @@ window.MARKET_SNAPSHOT = {
       "longName": "AUD/USD",
       "exchangeName": "CCY",
       "timezone": "Europe/London",
-      "lastMarketTime": "2026-12-05T05:49:34.000Z",
+      "lastMarketTime": "2026-12-05T14:35:32.000Z",
       "price": 0.6586,
       "previousClose": 0.662,
       "history": [
@@ -150455,9 +150505,9 @@ window.MARKET_SNAPSHOT = {
       "longName": "Bitcoin USD",
       "exchangeName": "CCC",
       "timezone": "UTC",
-      "lastMarketTime": "2026-12-05T06:56:53.000Z",
-      "price": 44918.25,
-      "previousClose": 52760.8906,
+      "lastMarketTime": "2026-12-05T16:55:16.000Z",
+      "price": 42765.1406,
+      "previousClose": 45358.2891,
       "history": [
         96593.5703,
         99920.7109,
@@ -151188,7 +151238,8 @@ window.MARKET_SNAPSHOT = {
         59621.582,
         58867.9922,
         52760.8906,
-        44918.25
+        45358.2891,
+        42765.1406
       ],
       "volumeHistory": [
         149218945580,
@@ -151920,7 +151971,8 @@ window.MARKET_SNAPSHOT = {
         30630103883,
         23911390138,
         137902486079,
-        105500917760
+        95890660337,
+        111179284480
       ],
       "ohlcv": [
         {
@@ -157756,12 +157808,20 @@ window.MARKET_SNAPSHOT = {
           "volume": 137902486079
         },
         {
+          "date": "2026-12-04",
+          "open": 52760.8906,
+          "high": 53516.5742,
+          "low": 41949.0352,
+          "close": 45358.2891,
+          "volume": 95890660337
+        },
+        {
           "date": "2026-12-05",
           "open": 45419.4102,
           "high": 45419.4102,
-          "low": 43277.9883,
-          "close": 44918.25,
-          "volume": 105500917760
+          "low": 41185.4102,
+          "close": 42765.1406,
+          "volume": 111179284480
         }
       ]
     },
@@ -157776,9 +157836,9 @@ window.MARKET_SNAPSHOT = {
       "longName": "Ethereum USD",
       "exchangeName": "CCC",
       "timezone": "UTC",
-      "lastMarketTime": "2026-12-05T06:56:51.000Z",
-      "price": 1406.6,
-      "previousClose": 1610.955,
+      "lastMarketTime": "2026-12-05T16:55:19.000Z",
+      "price": 1292.27,
+      "previousClose": 1412.3503,
       "history": [
         3811.0083,
         4005.8105,
@@ -158509,7 +158569,8 @@ window.MARKET_SNAPSHOT = {
         1661.6531,
         1645.0164,
         1610.955,
-        1406.6
+        1412.3503,
+        1292.27
       ],
       "volumeHistory": [
         60568296606,
@@ -159241,7 +159302,8 @@ window.MARKET_SNAPSHOT = {
         11473706901,
         8306849483,
         34275687772,
-        35650412544
+        31201861419,
+        45309411328
       ],
       "ohlcv": [
         {
@@ -165077,12 +165139,20 @@ window.MARKET_SNAPSHOT = {
           "volume": 34275687772
         },
         {
+          "date": "2026-12-04",
+          "open": 1610.955,
+          "high": 1623.728,
+          "low": 1331.8544,
+          "close": 1412.3503,
+          "volume": 31201861419
+        },
+        {
           "date": "2026-12-05",
           "open": 1413.0953,
           "high": 1422.0745,
-          "low": 1360.8191,
-          "close": 1406.6,
-          "volume": 35650412544
+          "low": 1262.8961,
+          "close": 1292.27,
+          "volume": 45309411328
         }
       ]
     },
@@ -396524,8 +396594,8 @@ window.MARKET_SNAPSHOT = {
       "exchangeName": "JNB",
       "timezone": "Africa/Johannesburg",
       "lastMarketTime": "2026-12-04T15:02:49.000Z",
-      "price": 64672,
-      "previousClose": 65973,
+      "price": 65304,
+      "previousClose": 64672,
       "history": [
         86211.7969,
         87800,
@@ -397025,7 +397095,8 @@ window.MARKET_SNAPSHOT = {
         64615,
         65200,
         65973,
-        64672
+        64672,
+        65304
       ],
       "volumeHistory": [
         1546650,
@@ -397526,7 +397597,8 @@ window.MARKET_SNAPSHOT = {
         5203642,
         1850222,
         1736592,
-        1509339
+        1509339,
+        1103566
       ],
       "ohlcv": [
         {
@@ -401520,6 +401592,14 @@ window.MARKET_SNAPSHOT = {
           "low": 64672,
           "close": 64672,
           "volume": 1509339
+        },
+        {
+          "date": "2026-12-04",
+          "open": 64050,
+          "high": 65648,
+          "low": 63794,
+          "close": 65304,
+          "volume": 1103566
         }
       ]
     },
@@ -578646,7 +578726,7 @@ window.MARKET_SNAPSHOT = {
       "method": "equal_weight_above_ma20",
       "sourceUrl": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "benchmarkCode": "SPY",
-      "generatedAt": "2026-12-05T06:57:00.378Z",
+      "generatedAt": "2026-12-05T16:55:28.061Z",
       "coverage": {
         "total": 503,
         "effective": 501,
@@ -586361,7 +586441,7 @@ window.MARKET_SNAPSHOT = {
       "method": "equal_weight_above_ma20",
       "sourceUrl": "https://yfiua.github.io/index-constituents/constituents-csi300.csv",
       "benchmarkCode": "CSI300",
-      "generatedAt": "2026-12-05T06:57:10.057Z",
+      "generatedAt": "2026-12-05T16:55:38.141Z",
       "coverage": {
         "total": 300,
         "effective": 299,
@@ -591764,7 +591844,7 @@ window.MARKET_SNAPSHOT = {
           "https://www.ishares.com/us/products/239726/ishares-core-sp-500-etf/1467271812596.ajax?fileType=csv&fileName=IVV_holdings&dataType=fund"
         ],
         "benchmarkCode": "SPY",
-        "generatedAt": "2026-12-05T06:57:00.378Z",
+        "generatedAt": "2026-12-05T16:55:28.062Z",
         "coverage": {
           "total": 503,
           "effective": 501,
@@ -599485,7 +599565,7 @@ window.MARKET_SNAPSHOT = {
         "sourceUrl": "https://yfiua.github.io/index-constituents/constituents-csi300.csv",
         "weightSourceUrl": "https://stock.finance.sina.com.cn/fundInfo/view/FundInfo_CGMX.php?symbol=510300",
         "benchmarkCode": "CSI300",
-        "generatedAt": "2026-12-05T06:57:10.058Z",
+        "generatedAt": "2026-12-05T16:55:38.141Z",
         "coverage": {
           "total": 300,
           "effective": 299,
@@ -604918,8 +604998,8 @@ window.MARKET_SNAPSHOT = {
     }
   ],
   "health": {
-    "generatedAt": "2026-12-05T06:56:55.028Z",
-    "snapshotVersion": "20261205-065655-1gj44.",
+    "generatedAt": "2026-12-05T16:55:22.296Z",
+    "snapshotVersion": "20261205-165522-fju8n9",
     "refreshIntervalHours": 4,
     "instruments": {
       "total": 116,
