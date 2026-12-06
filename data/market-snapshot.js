@@ -1,7 +1,7 @@
 window.MARKET_SNAPSHOT = {
   "source": "Yahoo Finance chart API",
-  "generatedAt": "2026-12-05T16:55:22.296Z",
-  "snapshotVersion": "20261205-165522-fju8n9",
+  "generatedAt": "2026-12-06T01:33:12.738Z",
+  "snapshotVersion": "20261206-013312-bjwc7z",
   "refreshIntervalHours": 4,
   "instruments": {
     "AAPL": {
@@ -50095,7 +50095,7 @@ window.MARKET_SNAPSHOT = {
       "longName": "Invesco QQQ Trust",
       "exchangeName": "NGM",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-04T21:00:00.000Z",
+      "lastMarketTime": "2026-12-04T21:00:01.000Z",
       "price": 654.41,
       "previousClose": 672.16,
       "history": [
@@ -124480,7 +124480,7 @@ window.MARKET_SNAPSHOT = {
       "longName": "EUR/USD",
       "exchangeName": "CCY",
       "timezone": "Europe/London",
-      "lastMarketTime": "2026-12-04T22:29:31.000Z",
+      "lastMarketTime": "2026-12-04T22:29:10.000Z",
       "price": 1.0813,
       "previousClose": 1.0844,
       "history": [
@@ -134882,9 +134882,9 @@ window.MARKET_SNAPSHOT = {
       "longName": "GBP/USD",
       "exchangeName": "CCY",
       "timezone": "Europe/London",
-      "lastMarketTime": "2026-12-04T22:29:31.000Z",
-      "price": 1.2966,
-      "previousClose": 1.3017,
+      "lastMarketTime": "2026-12-05T23:36:09.000Z",
+      "price": 1.2988,
+      "previousClose": 1.2966,
       "history": [
         1.2674,
         1.2701,
@@ -135403,9 +135403,11 @@ window.MARKET_SNAPSHOT = {
         1.3041,
         1.3015,
         1.3017,
-        1.2966
+        1.2966,
+        1.2988
       ],
       "volumeHistory": [
+        0,
         0,
         0,
         0,
@@ -140069,6 +140071,14 @@ window.MARKET_SNAPSHOT = {
           "low": 1.292,
           "close": 1.2966,
           "volume": 0
+        },
+        {
+          "date": "2026-12-05",
+          "open": 1.2988,
+          "high": 1.2988,
+          "low": 1.2988,
+          "close": 1.2988,
+          "volume": 0
         }
       ]
     },
@@ -140083,7 +140093,7 @@ window.MARKET_SNAPSHOT = {
       "longName": "USD/CNY",
       "exchangeName": "CCY",
       "timezone": "Europe/London",
-      "lastMarketTime": "2026-12-05T16:04:13.000Z",
+      "lastMarketTime": "2026-12-05T21:32:30.000Z",
       "price": 6.6548,
       "previousClose": 6.66,
       "history": [
@@ -145294,7 +145304,7 @@ window.MARKET_SNAPSHOT = {
       "longName": "AUD/USD",
       "exchangeName": "CCY",
       "timezone": "Europe/London",
-      "lastMarketTime": "2026-12-05T14:35:32.000Z",
+      "lastMarketTime": "2026-12-05T22:30:08.000Z",
       "price": 0.6586,
       "previousClose": 0.662,
       "history": [
@@ -150505,11 +150515,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Bitcoin USD",
       "exchangeName": "CCC",
       "timezone": "UTC",
-      "lastMarketTime": "2026-12-05T16:55:16.000Z",
-      "price": 42765.1406,
+      "lastMarketTime": "2026-12-06T01:33:10.000Z",
+      "price": 43603.8516,
       "previousClose": 45358.2891,
       "history": [
-        96593.5703,
         99920.7109,
         99923.3359,
         101236.0156,
@@ -151239,10 +151248,9 @@ window.MARKET_SNAPSHOT = {
         58867.9922,
         52760.8906,
         45358.2891,
-        42765.1406
+        43603.8516
       ],
       "volumeHistory": [
-        149218945580,
         94534772658,
         44177510897,
         44125751925,
@@ -151972,17 +151980,9 @@ window.MARKET_SNAPSHOT = {
         23911390138,
         137902486079,
         95890660337,
-        111179284480
+        77634666496
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-05",
-          "open": 98741.5391,
-          "high": 103900.4688,
-          "low": 91998.7813,
-          "close": 96593.5703,
-          "volume": 149218945580
-        },
         {
           "date": "2024-12-06",
           "open": 97074.2266,
@@ -157816,12 +157816,12 @@ window.MARKET_SNAPSHOT = {
           "volume": 95890660337
         },
         {
-          "date": "2026-12-05",
-          "open": 45419.4102,
-          "high": 45419.4102,
-          "low": 41185.4102,
-          "close": 42765.1406,
-          "volume": 111179284480
+          "date": "2026-12-06",
+          "open": 43019.6719,
+          "high": 43606.8516,
+          "low": 42935.332,
+          "close": 43603.8516,
+          "volume": 77634666496
         }
       ]
     },
@@ -157836,11 +157836,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Ethereum USD",
       "exchangeName": "CCC",
       "timezone": "UTC",
-      "lastMarketTime": "2026-12-05T16:55:19.000Z",
-      "price": 1292.27,
+      "lastMarketTime": "2026-12-06T01:33:09.000Z",
+      "price": 1352.96,
       "previousClose": 1412.3503,
       "history": [
-        3811.0083,
         4005.8105,
         4002.6926,
         4005.7046,
@@ -158570,10 +158569,9 @@ window.MARKET_SNAPSHOT = {
         1645.0164,
         1610.955,
         1412.3503,
-        1292.27
+        1352.96
       ],
       "volumeHistory": [
-        60568296606,
         52853668566,
         22574636761,
         20943378971,
@@ -159303,17 +159301,9 @@ window.MARKET_SNAPSHOT = {
         8306849483,
         34275687772,
         31201861419,
-        45309411328
+        32751063040
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-05",
-          "open": 3840.8445,
-          "high": 3956.5415,
-          "low": 3683.4209,
-          "close": 3811.0083,
-          "volume": 60568296606
-        },
         {
           "date": "2024-12-06",
           "open": 3792.2085,
@@ -165147,12 +165137,12 @@ window.MARKET_SNAPSHOT = {
           "volume": 31201861419
         },
         {
-          "date": "2026-12-05",
-          "open": 1413.0953,
-          "high": 1422.0745,
-          "low": 1262.8961,
-          "close": 1292.27,
-          "volume": 45309411328
+          "date": "2026-12-06",
+          "open": 1327.936,
+          "high": 1353.0164,
+          "low": 1327.936,
+          "close": 1352.96,
+          "volume": 32751063040
         }
       ]
     },
@@ -185371,7 +185361,7 @@ window.MARKET_SNAPSHOT = {
       "longName": "Advanced Micro Devices, Inc.",
       "exchangeName": "NMS",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-04T21:00:00.000Z",
+      "lastMarketTime": "2026-12-04T21:00:01.000Z",
       "price": 451.14,
       "previousClose": 490.43,
       "history": [
@@ -195433,7 +195423,7 @@ window.MARKET_SNAPSHOT = {
       "longName": "PDD Holdings Inc.",
       "exchangeName": "NMS",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-04T21:00:00.000Z",
+      "lastMarketTime": "2026-12-04T21:00:01.000Z",
       "price": 83.94,
       "previousClose": 85.33,
       "history": [
@@ -578726,7 +578716,7 @@ window.MARKET_SNAPSHOT = {
       "method": "equal_weight_above_ma20",
       "sourceUrl": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "benchmarkCode": "SPY",
-      "generatedAt": "2026-12-05T16:55:28.061Z",
+      "generatedAt": "2026-12-06T01:33:21.490Z",
       "coverage": {
         "total": 503,
         "effective": 501,
@@ -586441,7 +586431,7 @@ window.MARKET_SNAPSHOT = {
       "method": "equal_weight_above_ma20",
       "sourceUrl": "https://yfiua.github.io/index-constituents/constituents-csi300.csv",
       "benchmarkCode": "CSI300",
-      "generatedAt": "2026-12-05T16:55:38.141Z",
+      "generatedAt": "2026-12-06T01:33:37.820Z",
       "coverage": {
         "total": 300,
         "effective": 299,
@@ -591844,7 +591834,7 @@ window.MARKET_SNAPSHOT = {
           "https://www.ishares.com/us/products/239726/ishares-core-sp-500-etf/1467271812596.ajax?fileType=csv&fileName=IVV_holdings&dataType=fund"
         ],
         "benchmarkCode": "SPY",
-        "generatedAt": "2026-12-05T16:55:28.062Z",
+        "generatedAt": "2026-12-06T01:33:21.490Z",
         "coverage": {
           "total": 503,
           "effective": 501,
@@ -599565,7 +599555,7 @@ window.MARKET_SNAPSHOT = {
         "sourceUrl": "https://yfiua.github.io/index-constituents/constituents-csi300.csv",
         "weightSourceUrl": "https://stock.finance.sina.com.cn/fundInfo/view/FundInfo_CGMX.php?symbol=510300",
         "benchmarkCode": "CSI300",
-        "generatedAt": "2026-12-05T16:55:38.141Z",
+        "generatedAt": "2026-12-06T01:33:37.820Z",
         "coverage": {
           "total": 300,
           "effective": 299,
@@ -604998,8 +604988,8 @@ window.MARKET_SNAPSHOT = {
     }
   ],
   "health": {
-    "generatedAt": "2026-12-05T16:55:22.296Z",
-    "snapshotVersion": "20261205-165522-fju8n9",
+    "generatedAt": "2026-12-06T01:33:12.738Z",
+    "snapshotVersion": "20261206-013312-bjwc7z",
     "refreshIntervalHours": 4,
     "instruments": {
       "total": 116,
