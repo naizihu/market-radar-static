@@ -1,7 +1,7 @@
 window.MARKET_SNAPSHOT = {
   "source": "Yahoo Finance chart API",
-  "generatedAt": "2026-12-09T10:36:26.787Z",
-  "snapshotVersion": "20261209-103626-au945v",
+  "generatedAt": "2026-12-10T02:41:51.556Z",
+  "snapshotVersion": "20261210-024151-fqa499",
   "refreshIntervalHours": 4,
   "instruments": {
     "AAPL": {
@@ -15,11 +15,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Apple Inc.",
       "exchangeName": "NMS",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:01.000Z",
-      "price": 354.05,
-      "previousClose": 349.46,
+      "lastMarketTime": "2026-12-09T21:00:01.000Z",
+      "price": 352.27,
+      "previousClose": 354.05,
       "history": [
-        246.75,
         247.77,
         246.49,
         247.96,
@@ -519,10 +518,10 @@ window.MARKET_SNAPSHOT = {
         346.85,
         345.87,
         349.46,
-        354.05
+        354.05,
+        352.27
       ],
       "volumeHistory": [
-        44649200,
         36914800,
         45205800,
         32777500,
@@ -1022,17 +1021,10 @@ window.MARKET_SNAPSHOT = {
         33543900,
         34402400,
         30014900,
-        38035600
+        38081400,
+        31622700
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 241.83,
-          "high": 247.24,
-          "low": 241.75,
-          "close": 246.75,
-          "volume": 44649200
-        },
         {
           "date": "2024-12-10",
           "open": 246.89,
@@ -5031,7 +5023,15 @@ window.MARKET_SNAPSHOT = {
           "high": 354.7,
           "low": 348.16,
           "close": 354.05,
-          "volume": 38035600
+          "volume": 38081400
+        },
+        {
+          "date": "2026-12-09",
+          "open": 353.56,
+          "high": 353.85,
+          "low": 348.14,
+          "close": 352.27,
+          "volume": 31622700
         }
       ]
     },
@@ -5046,11 +5046,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Microsoft Corporation",
       "exchangeName": "NMS",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:01.000Z",
-      "price": 476.88,
-      "previousClose": 458.57,
+      "lastMarketTime": "2026-12-09T21:00:01.000Z",
+      "price": 457.89,
+      "previousClose": 476.88,
       "history": [
-        446.02,
         443.33,
         448.99,
         449.56,
@@ -5550,10 +5549,10 @@ window.MARKET_SNAPSHOT = {
         467.11,
         450,
         458.57,
-        476.88
+        476.88,
+        457.89
       ],
       "volumeHistory": [
-        19144400,
         18469500,
         19200200,
         20834800,
@@ -6053,17 +6052,10 @@ window.MARKET_SNAPSHOT = {
         20402300,
         28213200,
         22044700,
-        27281700
+        27313200,
+        26830000
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 442.6,
-          "high": 448.33,
-          "low": 440.5,
-          "close": 446.02,
-          "volume": 19144400
-        },
         {
           "date": "2024-12-10",
           "open": 444.39,
@@ -10062,7 +10054,15 @@ window.MARKET_SNAPSHOT = {
           "high": 477.83,
           "low": 460.69,
           "close": 476.88,
-          "volume": 27281700
+          "volume": 27313200
+        },
+        {
+          "date": "2026-12-09",
+          "open": 465.75,
+          "high": 470.88,
+          "low": 453.55,
+          "close": 457.89,
+          "volume": 26830000
         }
       ]
     },
@@ -10077,11 +10077,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "NVIDIA Corporation",
       "exchangeName": "NMS",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:00.000Z",
-      "price": 129.86,
-      "previousClose": 130.87,
+      "lastMarketTime": "2026-12-09T21:00:01.000Z",
+      "price": 132.82,
+      "previousClose": 129.86,
       "history": [
-        138.81,
         135.07,
         139.31,
         137.34,
@@ -10581,10 +10580,10 @@ window.MARKET_SNAPSHOT = {
         150.57,
         138.81,
         130.87,
-        129.86
+        129.86,
+        132.82
       ],
       "volumeHistory": [
-        189308600,
         210020900,
         184905200,
         159211400,
@@ -11084,17 +11083,10 @@ window.MARKET_SNAPSHOT = {
         265504100,
         345830900,
         330417400,
-        230735700
+        232135800,
+        269721500
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 138.97,
-          "high": 139.95,
-          "low": 137.13,
-          "close": 138.81,
-          "volume": 189308600
-        },
         {
           "date": "2024-12-10",
           "open": 139.01,
@@ -15093,7 +15085,15 @@ window.MARKET_SNAPSHOT = {
           "high": 132.93,
           "low": 128.75,
           "close": 129.86,
-          "volume": 230735700
+          "volume": 232135800
+        },
+        {
+          "date": "2026-12-09",
+          "open": 129.96,
+          "high": 134.39,
+          "low": 128.76,
+          "close": 132.82,
+          "volume": 269721500
         }
       ]
     },
@@ -15108,11 +15108,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Amazon.com, Inc.",
       "exchangeName": "NMS",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:01.000Z",
-      "price": 259.43,
-      "previousClose": 255.26,
+      "lastMarketTime": "2026-12-09T21:00:01.000Z",
+      "price": 257.55,
+      "previousClose": 259.43,
       "history": [
-        226.09,
         225.04,
         230.26,
         228.97,
@@ -15612,10 +15611,10 @@ window.MARKET_SNAPSHOT = {
         258.78,
         254.52,
         255.26,
-        259.43
+        259.43,
+        257.55
       ],
       "volumeHistory": [
-        46819400,
         31199900,
         35385800,
         28204100,
@@ -16115,17 +16114,10 @@ window.MARKET_SNAPSHOT = {
         34739100,
         37754900,
         30139500,
-        30928700
+        30973200,
+        28674300
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 227.21,
-          "high": 230.08,
-          "low": 225.67,
-          "close": 226.09,
-          "volume": 46819400
-        },
         {
           "date": "2024-12-10",
           "open": 226.09,
@@ -20124,7 +20116,15 @@ window.MARKET_SNAPSHOT = {
           "high": 261.56,
           "low": 255.66,
           "close": 259.43,
-          "volume": 30928700
+          "volume": 30973200
+        },
+        {
+          "date": "2026-12-09",
+          "open": 259.67,
+          "high": 260.8,
+          "low": 254.09,
+          "close": 257.55,
+          "volume": 28674300
         }
       ]
     },
@@ -20139,11 +20139,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Alphabet Inc.",
       "exchangeName": "NMS",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:01.000Z",
-      "price": 284.55,
-      "previousClose": 287.75,
+      "lastMarketTime": "2026-12-09T21:00:01.000Z",
+      "price": 282.54,
+      "previousClose": 284.55,
       "history": [
-        175.37,
         185.17,
         195.4,
         191.96,
@@ -20643,10 +20642,10 @@ window.MARKET_SNAPSHOT = {
         291.71,
         285.39,
         287.75,
-        284.55
+        284.55,
+        282.54
       ],
       "volumeHistory": [
-        25389600,
         54813000,
         67894100,
         34817500,
@@ -21146,17 +21145,10 @@ window.MARKET_SNAPSHOT = {
         27739300,
         28817100,
         25616800,
-        32667400
+        32745300,
+        31213700
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 173.96,
-          "high": 176.26,
-          "low": 173.65,
-          "close": 175.37,
-          "volume": 25389600
-        },
         {
           "date": "2024-12-10",
           "open": 182.85,
@@ -25155,7 +25147,15 @@ window.MARKET_SNAPSHOT = {
           "high": 290.39,
           "low": 283.87,
           "close": 284.55,
-          "volume": 32667400
+          "volume": 32745300
+        },
+        {
+          "date": "2026-12-09",
+          "open": 284.43,
+          "high": 285.12,
+          "low": 278.36,
+          "close": 282.54,
+          "volume": 31213700
         }
       ]
     },
@@ -25170,11 +25170,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Meta Platforms, Inc.",
       "exchangeName": "NMS",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:01.000Z",
-      "price": 660.62,
-      "previousClose": 650.6,
+      "lastMarketTime": "2026-12-09T21:00:01.000Z",
+      "price": 651.17,
+      "previousClose": 660.62,
       "history": [
-        613.57,
         619.32,
         632.68,
         630.79,
@@ -25674,10 +25673,10 @@ window.MARKET_SNAPSHOT = {
         627.51,
         625.7,
         650.6,
-        660.62
+        660.62,
+        651.17
       ],
       "volumeHistory": [
-        11426000,
         10938900,
         10837200,
         7474700,
@@ -26177,17 +26176,10 @@ window.MARKET_SNAPSHOT = {
         10509200,
         13634100,
         15804100,
-        16818800
+        16845500,
+        12412500
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 623.92,
-          "high": 626.4,
-          "low": 606.17,
-          "close": 613.57,
-          "volume": 11426000
-        },
         {
           "date": "2024-12-10",
           "open": 617.56,
@@ -30186,7 +30178,15 @@ window.MARKET_SNAPSHOT = {
           "high": 669.3,
           "low": 655.2,
           "close": 660.62,
-          "volume": 16818800
+          "volume": 16845500
+        },
+        {
+          "date": "2026-12-09",
+          "open": 661.95,
+          "high": 662.75,
+          "low": 639.75,
+          "close": 651.17,
+          "volume": 12412500
         }
       ]
     },
@@ -30201,11 +30201,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Tesla, Inc.",
       "exchangeName": "NMS",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:00.000Z",
-      "price": 364.7,
-      "previousClose": 368.12,
+      "lastMarketTime": "2026-12-09T21:00:00.000Z",
+      "price": 349.02,
+      "previousClose": 364.7,
       "history": [
-        389.79,
         400.99,
         424.77,
         418.1,
@@ -30705,10 +30704,10 @@ window.MARKET_SNAPSHOT = {
         424.76,
         410.65,
         368.12,
-        364.7
+        364.7,
+        349.02
       ],
       "volumeHistory": [
-        96359200,
         97563600,
         104287600,
         87752200,
@@ -31208,17 +31207,10 @@ window.MARKET_SNAPSHOT = {
         25044400,
         31365800,
         73601300,
-        41035300
+        41199900,
+        38649400
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 397.61,
-          "high": 404.8,
-          "low": 378.01,
-          "close": 389.79,
-          "volume": 96359200
-        },
         {
           "date": "2024-12-10",
           "open": 392.68,
@@ -35217,7 +35209,15 @@ window.MARKET_SNAPSHOT = {
           "high": 366.54,
           "low": 351.93,
           "close": 364.7,
-          "volume": 41035300
+          "volume": 41199900
+        },
+        {
+          "date": "2026-12-09",
+          "open": 359.58,
+          "high": 361.2,
+          "low": 348.17,
+          "close": 349.02,
+          "volume": 38649400
         }
       ]
     },
@@ -35232,11 +35232,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Tencent Holdings Limited",
       "exchangeName": "HKG",
       "timezone": "Asia/Hong_Kong",
-      "lastMarketTime": "2026-12-09T08:08:34.000Z",
-      "price": 347.6,
-      "previousClose": 349.4,
+      "lastMarketTime": "2026-12-10T02:26:49.000Z",
+      "price": 351.6,
+      "previousClose": 347.6,
       "history": [
-        418.8,
         411.2,
         409.8,
         415.6,
@@ -35728,10 +35727,10 @@ window.MARKET_SNAPSHOT = {
         334.4,
         339.2,
         349.4,
-        347.6
+        347.6,
+        351.6
       ],
       "volumeHistory": [
-        22461949,
         30282843,
         13098201,
         23414258,
@@ -36223,17 +36222,10 @@ window.MARKET_SNAPSHOT = {
         24833868,
         21712144,
         22466892,
-        18320243
+        18319543,
+        3865496
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 406.2,
-          "high": 421.2,
-          "low": 406.2,
-          "close": 418.8,
-          "volume": 22461949
-        },
         {
           "date": "2024-12-10",
           "open": 430,
@@ -40168,7 +40160,15 @@ window.MARKET_SNAPSHOT = {
           "high": 350.4,
           "low": 344.6,
           "close": 347.6,
-          "volume": 18320243
+          "volume": 18319543
+        },
+        {
+          "date": "2026-12-10",
+          "open": 346,
+          "high": 354,
+          "low": 344.4,
+          "close": 351.6,
+          "volume": 3865496
         }
       ]
     },
@@ -40183,11 +40183,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Kweichow Moutai Co., Ltd.",
       "exchangeName": "SHH",
       "timezone": "Asia/Shanghai",
-      "lastMarketTime": "2026-12-09T07:00:01.000Z",
-      "price": 1523,
-      "previousClose": 1502,
+      "lastMarketTime": "2026-12-10T02:26:50.000Z",
+      "price": 1531,
+      "previousClose": 1523,
       "history": [
-        1518.8,
         1546.59,
         1535.6,
         1565.8,
@@ -40672,10 +40671,10 @@ window.MARKET_SNAPSHOT = {
         1513,
         1532.88,
         1502,
-        1523
+        1523,
+        1531
       ],
       "volumeHistory": [
-        1979986,
         6031210,
         2967112,
         4193652,
@@ -41160,17 +41159,10 @@ window.MARKET_SNAPSHOT = {
         5751546,
         4323007,
         4033479,
-        3139444
+        3139444,
+        1129984
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 1522.02,
-          "high": 1529.72,
-          "low": 1513.2,
-          "close": 1518.8,
-          "volume": 1979986
-        },
         {
           "date": "2024-12-10",
           "open": 1570,
@@ -45050,6 +45042,14 @@ window.MARKET_SNAPSHOT = {
           "low": 1503.1,
           "close": 1523,
           "volume": 3139444
+        },
+        {
+          "date": "2026-12-10",
+          "open": 1520,
+          "high": 1533,
+          "low": 1510.8,
+          "close": 1531,
+          "volume": 1129984
         }
       ]
     },
@@ -45064,11 +45064,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "State Street SPDR S&P 500 ETF Trust",
       "exchangeName": "PCX",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:00.000Z",
-      "price": 724.36,
-      "previousClose": 721.14,
+      "lastMarketTime": "2026-12-09T21:00:00.000Z",
+      "price": 724.75,
+      "previousClose": 724.36,
       "history": [
-        604.68,
         602.8,
         607.46,
         604.33,
@@ -45568,10 +45567,10 @@ window.MARKET_SNAPSHOT = {
         739.18,
         728.08,
         721.14,
-        724.36
+        724.36,
+        724.75
       ],
       "volumeHistory": [
-        34742700,
         37234500,
         28677700,
         31543800,
@@ -46071,17 +46070,10 @@ window.MARKET_SNAPSHOT = {
         36769500,
         54081300,
         40041200,
-        33637600
+        33818600,
+        46348000
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 607.69,
-          "high": 607.86,
-          "low": 604.08,
-          "close": 604.68,
-          "volume": 34742700
-        },
         {
           "date": "2024-12-10",
           "open": 605.37,
@@ -50080,7 +50072,15 @@ window.MARKET_SNAPSHOT = {
           "high": 725.82,
           "low": 719.36,
           "close": 724.36,
-          "volume": 33637600
+          "volume": 33818600
+        },
+        {
+          "date": "2026-12-09",
+          "open": 722.22,
+          "high": 727.64,
+          "low": 714.55,
+          "close": 724.75,
+          "volume": 46348000
         }
       ]
     },
@@ -50095,11 +50095,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Invesco QQQ Trust",
       "exchangeName": "NGM",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:00.000Z",
-      "price": 649.73,
-      "previousClose": 644.16,
+      "lastMarketTime": "2026-12-09T21:00:01.000Z",
+      "price": 653.69,
+      "previousClose": 649.73,
       "history": [
-        522.38,
         520.6,
         529.92,
         526.5,
@@ -50599,10 +50598,10 @@ window.MARKET_SNAPSHOT = {
         672.16,
         654.41,
         644.16,
-        649.73
+        649.73,
+        653.69
       ],
       "volumeHistory": [
-        20674400,
         24350000,
         32168600,
         23577500,
@@ -51102,17 +51101,10 @@ window.MARKET_SNAPSHOT = {
         39673300,
         53360600,
         39523900,
-        32716500
+        33117100,
+        44451600
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 525.55,
-          "high": 526.35,
-          "low": 521.22,
-          "close": 522.38,
-          "volume": 20674400
-        },
         {
           "date": "2024-12-10",
           "open": 523.62,
@@ -55111,7 +55103,15 @@ window.MARKET_SNAPSHOT = {
           "high": 652.18,
           "low": 643.97,
           "close": 649.73,
-          "volume": 32716500
+          "volume": 33117100
+        },
+        {
+          "date": "2026-12-09",
+          "open": 646.68,
+          "high": 655.39,
+          "low": 641.4,
+          "close": 653.69,
+          "volume": 44451600
         }
       ]
     },
@@ -55126,11 +55126,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "State Street SPDR Dow Jones Industrial Average ETF Trust",
       "exchangeName": "PCX",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:00.000Z",
-      "price": 507.52,
-      "previousClose": 504.42,
+      "lastMarketTime": "2026-12-09T21:00:00.000Z",
+      "price": 507.6,
+      "previousClose": 507.52,
       "history": [
-        445.08,
         443.69,
         442.51,
         440.27,
@@ -55630,10 +55629,10 @@ window.MARKET_SNAPSHOT = {
         511.73,
         507.56,
         504.42,
-        507.52
+        507.52,
+        507.6
       ],
       "volumeHistory": [
-        1998600,
         2461000,
         2084300,
         3585300,
@@ -56133,17 +56132,10 @@ window.MARKET_SNAPSHOT = {
         2298600,
         1833700,
         2133000,
-        1873300
+        1873300,
+        3008200
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 447.65,
-          "high": 448.28,
-          "low": 444.8,
-          "close": 445.08,
-          "volume": 1998600
-        },
         {
           "date": "2024-12-10",
           "open": 444.51,
@@ -60143,6 +60135,14 @@ window.MARKET_SNAPSHOT = {
           "low": 502.77,
           "close": 507.52,
           "volume": 1873300
+        },
+        {
+          "date": "2026-12-09",
+          "open": 506.21,
+          "high": 509.99,
+          "low": 501.67,
+          "close": 507.6,
+          "volume": 3008200
         }
       ]
     },
@@ -60157,11 +60157,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "iShares Russell 2000 ETF",
       "exchangeName": "PCX",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:00.000Z",
-      "price": 270.49,
-      "previousClose": 271.44,
+      "lastMarketTime": "2026-12-09T21:00:00.000Z",
+      "price": 272.44,
+      "previousClose": 270.49,
       "history": [
-        237.73,
         236.7,
         237.77,
         234.68,
@@ -60661,10 +60660,10 @@ window.MARKET_SNAPSHOT = {
         276.71,
         275.8,
         271.44,
-        270.49
+        270.49,
+        272.44
       ],
       "volumeHistory": [
-        16684300,
         19946500,
         23156900,
         21454500,
@@ -61164,17 +61163,10 @@ window.MARKET_SNAPSHOT = {
         18548300,
         21442000,
         19400200,
-        19939500
+        19950500,
+        26438800
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 240.55,
-          "high": 241.38,
-          "low": 237.65,
-          "close": 237.73,
-          "volume": 16684300
-        },
         {
           "date": "2024-12-10",
           "open": 237.58,
@@ -65173,7 +65165,15 @@ window.MARKET_SNAPSHOT = {
           "high": 272.08,
           "low": 268.94,
           "close": 270.49,
-          "volume": 19939500
+          "volume": 19950500
+        },
+        {
+          "date": "2026-12-09",
+          "open": 270.53,
+          "high": 273.32,
+          "low": 268.42,
+          "close": 272.44,
+          "volume": 26438800
         }
       ]
     },
@@ -65188,11 +65188,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "SSE Composite Index",
       "exchangeName": "SHH",
       "timezone": "Asia/Shanghai",
-      "lastMarketTime": "2026-12-09T07:00:24.000Z",
-      "price": 3635.0713,
-      "previousClose": 3639.595,
+      "lastMarketTime": "2026-12-10T02:26:45.000Z",
+      "price": 3640.4414,
+      "previousClose": 3635.071,
       "history": [
-        3402.5339,
         3422.6609,
         3432.49,
         3461.5,
@@ -65677,10 +65676,10 @@ window.MARKET_SNAPSHOT = {
         3618.689,
         3600.6211,
         3639.595,
-        3635.0713
+        3635.071,
+        3640.4414
       ],
       "volumeHistory": [
-        694900,
         794700,
         681500,
         700100,
@@ -66165,17 +66164,10 @@ window.MARKET_SNAPSHOT = {
         538900,
         455200,
         463600,
-        520117140
+        434700,
+        954124616
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 3402.6289,
-          "high": 3426.645,
-          "low": 3385.959,
-          "close": 3402.5339,
-          "volume": 694900
-        },
         {
           "date": "2024-12-10",
           "open": 3490.2891,
@@ -70050,11 +70042,19 @@ window.MARKET_SNAPSHOT = {
         },
         {
           "date": "2026-12-09",
-          "open": 3630.0718,
-          "high": 3644.2397,
-          "low": 3613.7163,
-          "close": 3635.0713,
-          "volume": 520117140
+          "open": 3630.072,
+          "high": 3644.24,
+          "low": 3613.7161,
+          "close": 3635.071,
+          "volume": 434700
+        },
+        {
+          "date": "2026-12-10",
+          "open": 3646.8296,
+          "high": 3646.8296,
+          "low": 3628.1953,
+          "close": 3640.4414,
+          "volume": 954124616
         }
       ]
     },
@@ -70066,14 +70066,13 @@ window.MARKET_SNAPSHOT = {
       "proxyNote": "中证500指数Yahoo日线不足，使用主流中证500ETF代理",
       "currency": "CNY",
       "shortName": "CHINA SOUTHERN FUND MANAGEMENT ",
-      "longName": "China Southern CSI 500 Index ETF",
+      "longName": "China CSI 500 ETF",
       "exchangeName": "SHH",
       "timezone": "Asia/Shanghai",
-      "lastMarketTime": "2026-12-09T07:00:00.000Z",
-      "price": 6.532,
+      "lastMarketTime": "2026-12-10T02:26:48.000Z",
+      "price": 6.57,
       "previousClose": 6.559,
       "history": [
-        6.043,
         6.095,
         6.141,
         6.197,
@@ -70557,10 +70556,9 @@ window.MARKET_SNAPSHOT = {
         6.445,
         6.383,
         6.559,
-        6.532
+        6.57
       ],
       "volumeHistory": [
-        403153405,
         555232638,
         561392321,
         429346652,
@@ -71044,17 +71042,9 @@ window.MARKET_SNAPSHOT = {
         1242591459,
         637039314,
         500893710,
-        487547643
+        126940730
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 6.075,
-          "high": 6.098,
-          "low": 6.004,
-          "close": 6.043,
-          "volume": 403153405
-        },
         {
           "date": "2024-12-10",
           "open": 6.28,
@@ -74920,12 +74910,12 @@ window.MARKET_SNAPSHOT = {
           "volume": 500893710
         },
         {
-          "date": "2026-12-09",
-          "open": 6.516,
-          "high": 6.569,
-          "low": 6.459,
-          "close": 6.532,
-          "volume": 487547643
+          "date": "2026-12-10",
+          "open": 6.566,
+          "high": 6.589,
+          "low": 6.523,
+          "close": 6.57,
+          "volume": 126940730
         }
       ]
     },
@@ -74940,11 +74930,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "E Fund ChiNext ETF",
       "exchangeName": "SHZ",
       "timezone": "Asia/Shanghai",
-      "lastMarketTime": "2026-12-09T07:04:48.000Z",
-      "price": 2.32,
+      "lastMarketTime": "2026-12-10T02:26:48.000Z",
+      "price": 2.348,
       "previousClose": 2.35,
       "history": [
-        2.206,
         2.221,
         2.218,
         2.248,
@@ -75428,10 +75417,9 @@ window.MARKET_SNAPSHOT = {
         2.37,
         2.32,
         2.35,
-        2.32
+        2.348
       ],
       "volumeHistory": [
-        1491824413,
         3532884251,
         1440691244,
         1910954845,
@@ -75915,17 +75903,9 @@ window.MARKET_SNAPSHOT = {
         7808589577,
         6653660321,
         4308260600,
-        3559711183
+        1600174915
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 2.219,
-          "high": 2.23,
-          "low": 2.185,
-          "close": 2.206,
-          "volume": 1491824413
-        },
         {
           "date": "2024-12-10",
           "open": 2.32,
@@ -79791,12 +79771,12 @@ window.MARKET_SNAPSHOT = {
           "volume": 4308260600
         },
         {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "open": 2.495,
-          "high": 2.352,
-          "low": 2.304,
-          "close": 2.32,
-          "volume": 3559711183
+          "high": 2.357,
+          "low": 2.33,
+          "close": 2.348,
+          "volume": 1600174915
         }
       ]
     },
@@ -79808,14 +79788,13 @@ window.MARKET_SNAPSHOT = {
       "proxyNote": null,
       "currency": "CNY",
       "shortName": "CHINA ASSET MANAGEMENT CO SNT I",
-      "longName": "ChinaAMC SSE STAR 50 ETF",
+      "longName": "China AMC SSE Science and Technology Innovation Board 50 ETF",
       "exchangeName": "SHH",
       "timezone": "Asia/Shanghai",
-      "lastMarketTime": "2026-12-09T07:00:01.000Z",
-      "price": 1.463,
+      "lastMarketTime": "2026-12-10T02:26:50.000Z",
+      "price": 1.471,
       "previousClose": 1.448,
       "history": [
-        1.054,
         1.063,
         1.059,
         1.063,
@@ -80299,10 +80278,9 @@ window.MARKET_SNAPSHOT = {
         1.442,
         1.401,
         1.448,
-        1.463
+        1.471
       ],
       "volumeHistory": [
-        4123320875,
         7480879032,
         3673935605,
         3963972965,
@@ -80786,17 +80764,9 @@ window.MARKET_SNAPSHOT = {
         8896740557,
         7407363778,
         7361453042,
-        1943230350
+        1975407064
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 1.065,
-          "high": 1.069,
-          "low": 1.046,
-          "close": 1.054,
-          "volume": 4123320875
-        },
         {
           "date": "2024-12-10",
           "open": 1.117,
@@ -84662,12 +84632,12 @@ window.MARKET_SNAPSHOT = {
           "volume": 7361453042
         },
         {
-          "date": "2026-12-09",
-          "open": 1.431,
-          "high": 1.473,
-          "low": 1.428,
-          "close": 1.463,
-          "volume": 1943230350
+          "date": "2026-12-10",
+          "open": 1.476,
+          "high": 1.48,
+          "low": 1.462,
+          "close": 1.471,
+          "volume": 1975407064
         }
       ]
     },
@@ -84679,14 +84649,13 @@ window.MARKET_SNAPSHOT = {
       "proxyNote": null,
       "currency": "HKD",
       "shortName": "CSOP A50 ETF",
-      "longName": "CSOP FTSE China A50 ETF",
+      "longName": "CSOP ETF Series - CSOP FTSE China A50 ETF",
       "exchangeName": "HKG",
       "timezone": "Asia/Hong_Kong",
-      "lastMarketTime": "2026-12-09T07:47:24.000Z",
-      "price": 13.45,
+      "lastMarketTime": "2026-12-10T02:22:40.000Z",
+      "price": 13.56,
       "previousClose": 13.49,
       "history": [
-        13.69,
         13.38,
         13.22,
         13.4,
@@ -85176,10 +85145,9 @@ window.MARKET_SNAPSHOT = {
         13.63,
         13.56,
         13.49,
-        13.45
+        13.56
       ],
       "volumeHistory": [
-        5332426,
         13098111,
         5065477,
         7150441,
@@ -85669,17 +85637,9 @@ window.MARKET_SNAPSHOT = {
         1749652,
         912878,
         1390242,
-        1016842
+        171600
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 13.16,
-          "high": 13.78,
-          "low": 13.07,
-          "close": 13.69,
-          "volume": 5332426
-        },
         {
           "date": "2024-12-10",
           "open": 13.95,
@@ -89593,12 +89553,12 @@ window.MARKET_SNAPSHOT = {
           "volume": 1390242
         },
         {
-          "date": "2026-12-09",
-          "open": 13.46,
-          "high": 13.48,
-          "low": 13.39,
-          "close": 13.45,
-          "volume": 1016842
+          "date": "2026-12-10",
+          "open": 13.43,
+          "high": 13.57,
+          "low": 13.43,
+          "close": 13.56,
+          "volume": 171600
         }
       ]
     },
@@ -89613,11 +89573,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "HANG SENG INDEX",
       "exchangeName": "HKG",
       "timezone": "Asia/Hong_Kong",
-      "lastMarketTime": "2026-12-09T08:09:00.000Z",
-      "price": 22443.2891,
-      "previousClose": 22552.7793,
+      "lastMarketTime": "2026-12-10T02:26:48.000Z",
+      "price": 22476.4492,
+      "previousClose": 22443.2891,
       "history": [
-        20414.0898,
         20311.2793,
         20155.0508,
         20397.0508,
@@ -90109,10 +90068,10 @@ window.MARKET_SNAPSHOT = {
         22272.5195,
         22351.8594,
         22552.7793,
-        22443.2891
+        22443.2891,
+        22476.4492
       ],
       "volumeHistory": [
-        3960600000,
         4472400000,
         2300100000,
         2777100000,
@@ -90604,17 +90563,10 @@ window.MARKET_SNAPSHOT = {
         3399600000,
         2876700000,
         2577000000,
+        2421100000,
         0
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 19732.2793,
-          "high": 20433.7305,
-          "low": 19695.5098,
-          "close": 20414.0898,
-          "volume": 3960600000
-        },
         {
           "date": "2024-12-10",
           "open": 21070.0508,
@@ -94549,6 +94501,14 @@ window.MARKET_SNAPSHOT = {
           "high": 22453.0898,
           "low": 22294.8906,
           "close": 22443.2891,
+          "volume": 2421100000
+        },
+        {
+          "date": "2026-12-10",
+          "open": 22348.3809,
+          "high": 22550.9004,
+          "low": 22309.8301,
+          "close": 22476.4492,
           "volume": 0
         }
       ]
@@ -94561,14 +94521,13 @@ window.MARKET_SNAPSHOT = {
       "proxyNote": "恒生科技指数Yahoo不可用时，使用主流恒生科技ETF代理",
       "currency": "HKD",
       "shortName": "CSOP HS TECH",
-      "longName": "CSOP Hang Seng TECH Index ETF",
+      "longName": "CSOP ETF Series - CSOP Hang Seng TECH Index ETF",
       "exchangeName": "HKG",
       "timezone": "Asia/Hong_Kong",
-      "lastMarketTime": "2026-12-09T08:08:34.000Z",
-      "price": 3.446,
+      "lastMarketTime": "2026-12-10T02:26:37.000Z",
+      "price": 3.49,
       "previousClose": 3.478,
       "history": [
-        4.576,
         4.51,
         4.43,
         4.516,
@@ -95059,10 +95018,9 @@ window.MARKET_SNAPSHOT = {
         3.378,
         3.432,
         3.478,
-        3.446
+        3.49
       ],
       "volumeHistory": [
-        1414984979,
         1054498435,
         1025491144,
         679409866,
@@ -95553,17 +95511,9 @@ window.MARKET_SNAPSHOT = {
         2712688622,
         5169625376,
         3398004049,
-        3422451854
+        537568600
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 4.35,
-          "high": 4.586,
-          "low": 4.336,
-          "close": 4.576,
-          "volume": 1414984979
-        },
         {
           "date": "2024-12-10",
           "open": 4.78,
@@ -99485,12 +99435,12 @@ window.MARKET_SNAPSHOT = {
           "volume": 3398004049
         },
         {
-          "date": "2026-12-09",
-          "open": 3.436,
-          "high": 3.468,
-          "low": 3.42,
-          "close": 3.446,
-          "volume": 3422451854
+          "date": "2026-12-10",
+          "open": 3.432,
+          "high": 3.506,
+          "low": 3.428,
+          "close": 3.49,
+          "volume": 537568600
         }
       ]
     },
@@ -99505,11 +99455,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Nikkei 225",
       "exchangeName": "OSA",
       "timezone": "Asia/Tokyo",
-      "lastMarketTime": "2026-12-09T06:45:03.000Z",
-      "price": 59354.9883,
-      "previousClose": 60012.3281,
+      "lastMarketTime": "2026-12-10T02:26:50.000Z",
+      "price": 59611.5703,
+      "previousClose": 59354.9883,
       "history": [
-        39160.5,
         39367.5781,
         39372.2305,
         39849.1406,
@@ -99994,10 +99943,10 @@ window.MARKET_SNAPSHOT = {
         59944.7305,
         59623.3594,
         60012.3281,
-        59354.9883
+        59354.9883,
+        59611.5703
       ],
       "volumeHistory": [
-        113100000,
         110300000,
         105800000,
         121100000,
@@ -100482,17 +100431,10 @@ window.MARKET_SNAPSHOT = {
         243300000,
         181400000,
         177700000,
+        161200000,
         0
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 39332.5508,
-          "high": 39332.5508,
-          "low": 38972.7813,
-          "close": 39160.5,
-          "volume": 113100000
-        },
         {
           "date": "2024-12-10",
           "open": 39375.4883,
@@ -104371,6 +104313,14 @@ window.MARKET_SNAPSHOT = {
           "high": 59657.6406,
           "low": 59111.5195,
           "close": 59354.9883,
+          "volume": 161200000
+        },
+        {
+          "date": "2026-12-10",
+          "open": 59722.3203,
+          "high": 60446.6094,
+          "low": 59214.5508,
+          "close": 59611.5703,
           "volume": 0
         }
       ]
@@ -104386,11 +104336,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "KOSPI Composite Index",
       "exchangeName": "KSC",
       "timezone": "Asia/Seoul",
-      "lastMarketTime": "2026-12-09T06:32:50.000Z",
-      "price": 5260.8799,
-      "previousClose": 5328.4102,
+      "lastMarketTime": "2026-12-10T02:21:50.000Z",
+      "price": 5356.9302,
+      "previousClose": 5260.8799,
       "history": [
-        2360.5801,
         2417.8401,
         2442.51,
         2482.1201,
@@ -104876,10 +104825,10 @@ window.MARKET_SNAPSHOT = {
         5241.5498,
         5223.9399,
         5328.4102,
-        5260.8799
+        5260.8799,
+        5356.9302
       ],
       "volumeHistory": [
-        591600,
         598800,
         617700,
         664200,
@@ -105365,17 +105314,10 @@ window.MARKET_SNAPSHOT = {
         261700,
         198700,
         213700,
-        192509
+        202300,
+        103575
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 2392.3701,
-          "high": 2399.52,
-          "low": 2360.1799,
-          "close": 2360.5801,
-          "volume": 591600
-        },
         {
           "date": "2024-12-10",
           "open": 2384.51,
@@ -109262,7 +109204,15 @@ window.MARKET_SNAPSHOT = {
           "high": 5309.7598,
           "low": 5227.8101,
           "close": 5260.8799,
-          "volume": 192509
+          "volume": 202300
+        },
+        {
+          "date": "2026-12-10",
+          "open": 5424.23,
+          "high": 5445.9702,
+          "low": 5292.4902,
+          "close": 5356.9302,
+          "volume": 103575
         }
       ]
     },
@@ -109277,11 +109227,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "S&P/ASX 200 [XJO]",
       "exchangeName": "ASX",
       "timezone": "Australia/Sydney",
-      "lastMarketTime": "2026-12-09T06:14:14.000Z",
-      "price": 9084.4004,
-      "previousClose": 9135.7998,
+      "lastMarketTime": "2026-12-10T02:21:44.000Z",
+      "price": 9111.4004,
+      "previousClose": 9084.4004,
       "history": [
-        8423,
         8393,
         8353.5996,
         8330.2998,
@@ -109788,10 +109737,10 @@ window.MARKET_SNAPSHOT = {
         9161.9004,
         9142.0996,
         9135.7998,
-        9084.4004
+        9084.4004,
+        9111.4004
       ],
       "volumeHistory": [
-        604500,
         758700,
         562200,
         609800,
@@ -110298,17 +110247,10 @@ window.MARKET_SNAPSHOT = {
         791100,
         766500,
         923700,
+        879700,
         0
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-08",
-          "open": 8420.9004,
-          "high": 8423,
-          "low": 8371.0996,
-          "close": 8423,
-          "volume": 604500
-        },
         {
           "date": "2024-12-09",
           "open": 8423,
@@ -114358,11 +114300,19 @@ window.MARKET_SNAPSHOT = {
           "volume": 923700
         },
         {
-          "date": "2026-12-09",
+          "date": "2026-12-08",
           "open": 9135.7998,
           "high": 9135.7998,
           "low": 9077.5,
           "close": 9084.4004,
+          "volume": 879700
+        },
+        {
+          "date": "2026-12-10",
+          "open": 9084.4004,
+          "high": 9137.4004,
+          "low": 9084.4004,
+          "close": 9111.4004,
           "volume": 0
         }
       ]
@@ -114374,12 +114324,12 @@ window.MARKET_SNAPSHOT = {
       "isProxy": false,
       "proxyNote": null,
       "currency": "USD",
-      "shortName": "CBOE Interest Rate 10 Year T No",
+      "shortName": "10-Year Bond",
       "longName": "CBOE Interest Rate 10 Year T Note",
       "exchangeName": "CGI",
       "timezone": "America/Chicago",
-      "lastMarketTime": "2026-12-08T19:59:55.000Z",
-      "price": 5.004,
+      "lastMarketTime": "2026-12-09T19:59:55.000Z",
+      "price": 4.937,
       "previousClose": 5.004,
       "history": [
         4.199,
@@ -114882,9 +114832,11 @@ window.MARKET_SNAPSHOT = {
         5.076,
         5.022,
         5.004,
-        5.004
+        5.004,
+        4.937
       ],
       "volumeHistory": [
+        0,
         0,
         0,
         0,
@@ -119395,6 +119347,14 @@ window.MARKET_SNAPSHOT = {
           "low": 4.967,
           "close": 5.004,
           "volume": 0
+        },
+        {
+          "date": "2026-12-09",
+          "open": 4.975,
+          "high": 5,
+          "low": 4.929,
+          "close": 4.937,
+          "volume": 0
         }
       ]
     },
@@ -119409,9 +119369,9 @@ window.MARKET_SNAPSHOT = {
       "longName": "US Dollar Index",
       "exchangeName": "NYB",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-09T10:26:25.000Z",
-      "price": 104.731,
-      "previousClose": 104.74,
+      "lastMarketTime": "2026-12-10T02:31:49.000Z",
+      "price": 104.673,
+      "previousClose": 104.65,
       "history": [
         106.15,
         106.4,
@@ -119916,9 +119876,11 @@ window.MARKET_SNAPSHOT = {
         104.9,
         104.64,
         104.74,
-        104.731
+        104.65,
+        104.673
       ],
       "volumeHistory": [
+        0,
         0,
         0,
         0,
@@ -124451,10 +124413,18 @@ window.MARKET_SNAPSHOT = {
         },
         {
           "date": "2026-12-09",
-          "open": 104.786,
-          "high": 104.869,
-          "low": 104.678,
-          "close": 104.731,
+          "open": 104.79,
+          "high": 105.25,
+          "low": 104.55,
+          "close": 104.65,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-10",
+          "open": 104.701,
+          "high": 104.718,
+          "low": 104.563,
+          "close": 104.673,
           "volume": 0
         }
       ]
@@ -124470,11 +124440,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "EUR/USD",
       "exchangeName": "CCY",
       "timezone": "Europe/London",
-      "lastMarketTime": "2026-12-09T10:36:10.000Z",
-      "price": 1.0872,
-      "previousClose": 1.0871,
+      "lastMarketTime": "2026-12-10T02:41:12.000Z",
+      "price": 1.0883,
+      "previousClose": 1.0866,
       "history": [
-        1.0565,
         1.0555,
         1.0533,
         1.0507,
@@ -124991,7 +124960,8 @@ window.MARKET_SNAPSHOT = {
         1.0813,
         1.0822,
         1.0871,
-        1.0872
+        1.0866,
+        1.0883
       ],
       "volumeHistory": [
         0,
@@ -125514,14 +125484,6 @@ window.MARKET_SNAPSHOT = {
         0
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 1.0565,
-          "high": 1.0593,
-          "low": 1.0533,
-          "close": 1.0565,
-          "volume": 0
-        },
         {
           "date": "2024-12-10",
           "open": 1.0555,
@@ -129652,10 +129614,18 @@ window.MARKET_SNAPSHOT = {
         },
         {
           "date": "2026-12-09",
-          "open": 1.0868,
-          "high": 1.0875,
-          "low": 1.0854,
-          "close": 1.0872,
+          "open": 1.0865,
+          "high": 1.0894,
+          "low": 1.0852,
+          "close": 1.0866,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-10",
+          "open": 1.0896,
+          "high": 1.09,
+          "low": 1.0878,
+          "close": 1.0883,
           "volume": 0
         }
       ]
@@ -129671,11 +129641,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "USD/JPY",
       "exchangeName": "CCY",
       "timezone": "Europe/London",
-      "lastMarketTime": "2026-12-09T10:36:25.000Z",
-      "price": 161.281,
-      "previousClose": 160.332,
+      "lastMarketTime": "2026-12-10T02:41:50.000Z",
+      "price": 161.069,
+      "previousClose": 160.734,
       "history": [
-        150.03,
         151.408,
         151.807,
         152.245,
@@ -130192,7 +130161,8 @@ window.MARKET_SNAPSHOT = {
         160.935,
         160.74,
         160.332,
-        161.281
+        160.734,
+        161.069
       ],
       "volumeHistory": [
         0,
@@ -130715,14 +130685,6 @@ window.MARKET_SNAPSHOT = {
         0
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 149.931,
-          "high": 151.249,
-          "low": 149.697,
-          "close": 150.03,
-          "volume": 0
-        },
         {
           "date": "2024-12-10",
           "open": 151.408,
@@ -134853,10 +134815,18 @@ window.MARKET_SNAPSHOT = {
         },
         {
           "date": "2026-12-09",
-          "open": 160.693,
-          "high": 161.33,
-          "low": 160.69,
-          "close": 161.281,
+          "open": 160.78,
+          "high": 161.313,
+          "low": 160.751,
+          "close": 160.734,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-10",
+          "open": 161.011,
+          "high": 161.173,
+          "low": 160.73,
+          "close": 161.069,
           "volume": 0
         }
       ]
@@ -134872,11 +134842,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "GBP/USD",
       "exchangeName": "CCY",
       "timezone": "Europe/London",
-      "lastMarketTime": "2026-12-09T10:36:10.000Z",
-      "price": 1.3028,
-      "previousClose": 1.2998,
+      "lastMarketTime": "2026-12-10T02:41:12.000Z",
+      "price": 1.3035,
+      "previousClose": 1.3016,
       "history": [
-        1.2749,
         1.2749,
         1.278,
         1.2766,
@@ -135393,7 +135362,8 @@ window.MARKET_SNAPSHOT = {
         1.2966,
         1.2985,
         1.2998,
-        1.3028
+        1.3016,
+        1.3035
       ],
       "volumeHistory": [
         0,
@@ -135916,14 +135886,6 @@ window.MARKET_SNAPSHOT = {
         0
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 1.2747,
-          "high": 1.2798,
-          "low": 1.2718,
-          "close": 1.2749,
-          "volume": 0
-        },
         {
           "date": "2024-12-10",
           "open": 1.2748,
@@ -140054,10 +140016,18 @@ window.MARKET_SNAPSHOT = {
         },
         {
           "date": "2026-12-09",
-          "open": 1.3013,
-          "high": 1.3029,
-          "low": 1.3003,
-          "close": 1.3028,
+          "open": 1.3014,
+          "high": 1.3062,
+          "low": 1.3002,
+          "close": 1.3016,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-10",
+          "open": 1.3049,
+          "high": 1.3054,
+          "low": 1.3028,
+          "close": 1.3035,
           "volume": 0
         }
       ]
@@ -140073,11 +140043,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "USD/CNY",
       "exchangeName": "CCY",
       "timezone": "Europe/London",
-      "lastMarketTime": "2026-12-09T10:36:16.000Z",
-      "price": 6.6735,
-      "previousClose": 6.6661,
+      "lastMarketTime": "2026-12-10T02:41:43.000Z",
+      "price": 6.6706,
+      "previousClose": 6.6743,
       "history": [
-        7.2693,
         7.2595,
         7.2487,
         7.2611,
@@ -140594,7 +140563,8 @@ window.MARKET_SNAPSHOT = {
         6.66,
         6.6701,
         6.6661,
-        6.6735
+        6.6743,
+        6.6706
       ],
       "volumeHistory": [
         0,
@@ -141117,14 +141087,6 @@ window.MARKET_SNAPSHOT = {
         0
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 7.2693,
-          "high": 7.2793,
-          "low": 7.2596,
-          "close": 7.2693,
-          "volume": 0
-        },
         {
           "date": "2024-12-10",
           "open": 7.2595,
@@ -145255,10 +145217,18 @@ window.MARKET_SNAPSHOT = {
         },
         {
           "date": "2026-12-09",
-          "open": 6.6738,
-          "high": 6.6766,
-          "low": 6.6624,
-          "close": 6.6735,
+          "open": 6.6743,
+          "high": 6.6743,
+          "low": 6.6743,
+          "close": 6.6743,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-10",
+          "open": 6.6734,
+          "high": 6.6734,
+          "low": 6.6602,
+          "close": 6.6706,
           "volume": 0
         }
       ]
@@ -145274,11 +145244,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "AUD/USD",
       "exchangeName": "CCY",
       "timezone": "Europe/London",
-      "lastMarketTime": "2026-12-09T10:36:10.000Z",
-      "price": 0.6585,
-      "previousClose": 0.658,
+      "lastMarketTime": "2026-12-10T02:40:12.000Z",
+      "price": 0.6588,
+      "previousClose": 0.6577,
       "history": [
-        0.64,
         0.6438,
         0.6376,
         0.6384,
@@ -145795,7 +145764,8 @@ window.MARKET_SNAPSHOT = {
         0.662,
         0.6586,
         0.658,
-        0.6585
+        0.6577,
+        0.6588
       ],
       "volumeHistory": [
         0,
@@ -146318,14 +146288,6 @@ window.MARKET_SNAPSHOT = {
         0
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 0.6397,
-          "high": 0.6472,
-          "low": 0.6381,
-          "close": 0.64,
-          "volume": 0
-        },
         {
           "date": "2024-12-10",
           "open": 0.6437,
@@ -150456,10 +150418,18 @@ window.MARKET_SNAPSHOT = {
         },
         {
           "date": "2026-12-09",
-          "open": 0.6579,
-          "high": 0.6601,
-          "low": 0.6575,
-          "close": 0.6585,
+          "open": 0.6576,
+          "high": 0.6613,
+          "low": 0.6574,
+          "close": 0.6577,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-10",
+          "open": 0.6601,
+          "high": 0.6605,
+          "low": 0.6579,
+          "close": 0.6588,
           "volume": 0
         }
       ]
@@ -150475,11 +150445,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Bitcoin USD",
       "exchangeName": "CCC",
       "timezone": "UTC",
-      "lastMarketTime": "2026-12-09T10:36:24.000Z",
-      "price": 48786.0117,
+      "lastMarketTime": "2026-12-10T02:41:50.000Z",
+      "price": 48923.8281,
       "previousClose": 47297.5195,
       "history": [
-        97432.7188,
         96675.4297,
         101173.0313,
         100043,
@@ -151209,10 +151178,9 @@ window.MARKET_SNAPSHOT = {
         46408.9492,
         47403.4336,
         47297.5195,
-        48786.0117
+        48923.8281
       ],
       "volumeHistory": [
-        110676473908,
         104823780634,
         85391409936,
         72073983533,
@@ -151942,17 +151910,9 @@ window.MARKET_SNAPSHOT = {
         40450212875,
         45959781146,
         27815064233,
-        26874781696
+        39812259840
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 101237.0625,
-          "high": 101272.5078,
-          "low": 94355.9141,
-          "close": 97432.7188,
-          "volume": 110676473908
-        },
         {
           "date": "2024-12-10",
           "open": 97441.2344,
@@ -157786,12 +157746,12 @@ window.MARKET_SNAPSHOT = {
           "volume": 27815064233
         },
         {
-          "date": "2026-12-09",
-          "open": 47294.3828,
-          "high": 48807.9883,
-          "low": 46837.7344,
-          "close": 48786.0117,
-          "volume": 26874781696
+          "date": "2026-12-10",
+          "open": 50426.25,
+          "high": 50426.25,
+          "low": 48814.9492,
+          "close": 48923.8281,
+          "volume": 39812259840
         }
       ]
     },
@@ -157806,11 +157766,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Ethereum USD",
       "exchangeName": "CCC",
       "timezone": "UTC",
-      "lastMarketTime": "2026-12-09T10:36:22.000Z",
-      "price": 1448.7,
+      "lastMarketTime": "2026-12-10T02:41:47.000Z",
+      "price": 1480.83,
       "previousClose": 1428.8314,
       "history": [
-        3718.6904,
         3631.8337,
         3832.822,
         3883.1016,
@@ -158540,10 +158499,9 @@ window.MARKET_SNAPSHOT = {
         1431.2723,
         1442.1001,
         1428.8314,
-        1448.7
+        1480.83
       ],
       "volumeHistory": [
-        57029832059,
         58416417599,
         35968053196,
         42971675764,
@@ -159273,17 +159231,9 @@ window.MARKET_SNAPSHOT = {
         14634242353,
         14461916013,
         10133862731,
-        10142332928
+        13949689856
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 4006.1018,
-          "high": 4008.7778,
-          "low": 3525.2329,
-          "close": 3718.6904,
-          "volume": 57029832059
-        },
         {
           "date": "2024-12-10",
           "open": 3719.0005,
@@ -165117,12 +165067,12 @@ window.MARKET_SNAPSHOT = {
           "volume": 10133862731
         },
         {
-          "date": "2026-12-09",
-          "open": 1428.6082,
-          "high": 1453.2799,
-          "low": 1403.2307,
-          "close": 1448.7,
-          "volume": 10142332928
+          "date": "2026-12-10",
+          "open": 1509.8024,
+          "high": 1509.8024,
+          "low": 1470.0895,
+          "close": 1480.83,
+          "volume": 13949689856
         }
       ]
     },
@@ -165137,9 +165087,9 @@ window.MARKET_SNAPSHOT = {
       "longName": null,
       "exchangeName": "CMX",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-09T10:26:24.000Z",
-      "price": 3802.3,
-      "previousClose": 3797.1001,
+      "lastMarketTime": "2026-12-10T02:31:48.000Z",
+      "price": 3795,
+      "previousClose": 3801.8,
       "history": [
         2685.8,
         2718.3999,
@@ -165644,7 +165594,8 @@ window.MARKET_SNAPSHOT = {
         3783.3,
         3784.8,
         3797.1001,
-        3802.3
+        3801.8,
+        3795
       ],
       "volumeHistory": [
         182150,
@@ -166149,8 +166100,9 @@ window.MARKET_SNAPSHOT = {
         217253,
         196098,
         129378,
-        129378,
-        51047
+        94572,
+        94572,
+        23187
       ],
       "ohlcv": [
         {
@@ -170175,15 +170127,23 @@ window.MARKET_SNAPSHOT = {
           "high": 3826.3,
           "low": 3778.8999,
           "close": 3797.1001,
-          "volume": 129378
+          "volume": 94572
         },
         {
           "date": "2026-12-09",
           "open": 3784.1001,
-          "high": 3812.6001,
-          "low": 3760.5,
-          "close": 3802.3,
-          "volume": 51047
+          "high": 3881.2,
+          "low": 3740,
+          "close": 3801.8,
+          "volume": 94572
+        },
+        {
+          "date": "2026-12-10",
+          "open": 3857.7,
+          "high": 3867.1001,
+          "low": 3777.1001,
+          "close": 3795,
+          "volume": 23187
         }
       ]
     },
@@ -170198,9 +170158,9 @@ window.MARKET_SNAPSHOT = {
       "longName": null,
       "exchangeName": "NYM",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-09T10:26:17.000Z",
-      "price": 82.04,
-      "previousClose": 82.29,
+      "lastMarketTime": "2026-12-10T02:31:47.000Z",
+      "price": 81.75,
+      "previousClose": 82.01,
       "history": [
         68.37,
         68.59,
@@ -170705,7 +170665,8 @@ window.MARKET_SNAPSHOT = {
         83.15,
         81.59,
         82.29,
-        82.04
+        82.01,
+        81.75
       ],
       "volumeHistory": [
         297085,
@@ -171210,8 +171171,9 @@ window.MARKET_SNAPSHOT = {
         185252,
         214328,
         229600,
-        229600,
-        32211
+        212835,
+        212835,
+        7873
       ],
       "ohlcv": [
         {
@@ -175236,15 +175198,23 @@ window.MARKET_SNAPSHOT = {
           "high": 82.65,
           "low": 80.8,
           "close": 82.29,
-          "volume": 229600
+          "volume": 212835
         },
         {
           "date": "2026-12-09",
           "open": 82.27,
-          "high": 82.94,
-          "low": 81.88,
-          "close": 82.04,
-          "volume": 32211
+          "high": 83.34,
+          "low": 81.56,
+          "close": 82.01,
+          "volume": 212835
+        },
+        {
+          "date": "2026-12-10",
+          "open": 82.36,
+          "high": 82.38,
+          "low": 81.21,
+          "close": 81.75,
+          "volume": 7873
         }
       ]
     },
@@ -175259,9 +175229,9 @@ window.MARKET_SNAPSHOT = {
       "longName": null,
       "exchangeName": "CMX",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-09T10:26:17.000Z",
-      "price": 5.608,
-      "previousClose": 5.5025,
+      "lastMarketTime": "2026-12-10T02:31:48.000Z",
+      "price": 5.589,
+      "previousClose": 5.5785,
       "history": [
         4.2235,
         4.2235,
@@ -175766,7 +175736,8 @@ window.MARKET_SNAPSHOT = {
         5.578,
         5.469,
         5.5025,
-        5.608
+        5.5785,
+        5.589
       ],
       "volumeHistory": [
         867,
@@ -176271,8 +176242,9 @@ window.MARKET_SNAPSHOT = {
         956,
         836,
         755,
-        755,
-        8962
+        1038,
+        1038,
+        6672
       ],
       "ohlcv": [
         {
@@ -180297,15 +180269,23 @@ window.MARKET_SNAPSHOT = {
           "high": 5.5545,
           "low": 5.4965,
           "close": 5.5025,
-          "volume": 755
+          "volume": 1038
         },
         {
           "date": "2026-12-09",
-          "open": 5.581,
-          "high": 5.641,
-          "low": 5.5405,
-          "close": 5.608,
-          "volume": 8962
+          "open": 5.5375,
+          "high": 5.6075,
+          "low": 5.5095,
+          "close": 5.5785,
+          "volume": 1038
+        },
+        {
+          "date": "2026-12-10",
+          "open": 5.687,
+          "high": 5.69,
+          "low": 5.5285,
+          "close": 5.589,
+          "volume": 6672
         }
       ]
     },
@@ -180320,9 +180300,9 @@ window.MARKET_SNAPSHOT = {
       "longName": null,
       "exchangeName": "CMX",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-09T10:26:24.000Z",
-      "price": 45.32,
-      "previousClose": 44.924,
+      "lastMarketTime": "2026-12-10T02:31:48.000Z",
+      "price": 45.485,
+      "previousClose": 45.467,
       "history": [
         32.216,
         32.363,
@@ -180827,7 +180807,8 @@ window.MARKET_SNAPSHOT = {
         45.683,
         44.634,
         44.924,
-        45.32
+        45.467,
+        45.485
       ],
       "volumeHistory": [
         642,
@@ -181332,8 +181313,9 @@ window.MARKET_SNAPSHOT = {
         749,
         360,
         354,
-        354,
-        13216
+        569,
+        569,
+        11210
       ],
       "ohlcv": [
         {
@@ -185358,15 +185340,23 @@ window.MARKET_SNAPSHOT = {
           "high": 45.105,
           "low": 44.655,
           "close": 44.924,
-          "volume": 354
+          "volume": 569
         },
         {
           "date": "2026-12-09",
-          "open": 45.26,
-          "high": 45.635,
-          "low": 44.39,
-          "close": 45.32,
-          "volume": 13216
+          "open": 45.8,
+          "high": 46.055,
+          "low": 45.115,
+          "close": 45.467,
+          "volume": 569
+        },
+        {
+          "date": "2026-12-10",
+          "open": 47.055,
+          "high": 47.265,
+          "low": 44.975,
+          "close": 45.485,
+          "volume": 11210
         }
       ]
     },
@@ -185381,11 +185371,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Advanced Micro Devices, Inc.",
       "exchangeName": "NMS",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:01.000Z",
-      "price": 418.96,
-      "previousClose": 428.69,
+      "lastMarketTime": "2026-12-09T21:00:01.000Z",
+      "price": 437.85,
+      "previousClose": 418.96,
       "history": [
-        130.87,
         127.74,
         130.15,
         130.6,
@@ -185885,10 +185874,10 @@ window.MARKET_SNAPSHOT = {
         490.43,
         451.14,
         428.69,
-        418.96
+        418.96,
+        437.85
       ],
       "volumeHistory": [
-        57055600,
         38907200,
         45588100,
         34267100,
@@ -186388,17 +186377,10 @@ window.MARKET_SNAPSHOT = {
         28221400,
         34688900,
         22091100,
-        19632300
+        19782500,
+        24143300
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 135.71,
-          "high": 135.77,
-          "low": 130,
-          "close": 130.87,
-          "volume": 57055600
-        },
         {
           "date": "2024-12-10",
           "open": 131.56,
@@ -190397,7 +190379,15 @@ window.MARKET_SNAPSHOT = {
           "high": 433.59,
           "low": 414.68,
           "close": 418.96,
-          "volume": 19632300
+          "volume": 19782500
+        },
+        {
+          "date": "2026-12-09",
+          "open": 415.85,
+          "high": 438.28,
+          "low": 414.67,
+          "close": 437.85,
+          "volume": 24143300
         }
       ]
     },
@@ -190412,11 +190402,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "JPMorgan Chase & Co.",
       "exchangeName": "NYQ",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:02.000Z",
-      "price": 311.53,
-      "previousClose": 314.78,
+      "lastMarketTime": "2026-12-09T21:00:02.000Z",
+      "price": 312.69,
+      "previousClose": 311.53,
       "history": [
-        243.81,
         242.86,
         243.53,
         241.53,
@@ -190916,10 +190905,10 @@ window.MARKET_SNAPSHOT = {
         320.91,
         317.85,
         314.78,
-        311.53
+        311.53,
+        312.69
       ],
       "volumeHistory": [
-        7076500,
         9108300,
         7884400,
         6113800,
@@ -191419,17 +191408,10 @@ window.MARKET_SNAPSHOT = {
         6145900,
         6399900,
         5382100,
-        9980000
+        9980000,
+        8095900
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 247.13,
-          "high": 247.87,
-          "low": 243.76,
-          "close": 243.81,
-          "volume": 7076500
-        },
         {
           "date": "2024-12-10",
           "open": 243.89,
@@ -195429,6 +195411,14 @@ window.MARKET_SNAPSHOT = {
           "low": 305.38,
           "close": 311.53,
           "volume": 9980000
+        },
+        {
+          "date": "2026-12-09",
+          "open": 311.07,
+          "high": 314.74,
+          "low": 308.29,
+          "close": 312.69,
+          "volume": 8095900
         }
       ]
     },
@@ -195443,11 +195433,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "PDD Holdings Inc.",
       "exchangeName": "NMS",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:00.000Z",
-      "price": 89.15,
-      "previousClose": 86.68,
+      "lastMarketTime": "2026-12-09T21:00:01.000Z",
+      "price": 89.12,
+      "previousClose": 89.15,
       "history": [
-        110.33,
         104.49,
         103.42,
         104.66,
@@ -195947,10 +195936,10 @@ window.MARKET_SNAPSHOT = {
         85.33,
         83.94,
         86.68,
-        89.15
+        89.15,
+        89.12
       ],
       "volumeHistory": [
-        25071600,
         11497700,
         11632800,
         8529200,
@@ -196450,17 +196439,10 @@ window.MARKET_SNAPSHOT = {
         5922600,
         6004100,
         8767700,
-        6645800
+        6645800,
+        5894700
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 108.7,
-          "high": 113.92,
-          "low": 107.33,
-          "close": 110.33,
-          "volume": 25071600
-        },
         {
           "date": "2024-12-10",
           "open": 105.5,
@@ -200460,6 +200442,14 @@ window.MARKET_SNAPSHOT = {
           "low": 86.3,
           "close": 89.15,
           "volume": 6645800
+        },
+        {
+          "date": "2026-12-09",
+          "open": 89.99,
+          "high": 90.77,
+          "low": 88.5,
+          "close": 89.12,
+          "volume": 5894700
         }
       ]
     },
@@ -200474,11 +200464,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Alibaba Group Holding Limited",
       "exchangeName": "HKG",
       "timezone": "Asia/Hong_Kong",
-      "lastMarketTime": "2026-12-09T08:08:34.000Z",
-      "price": 85.8,
+      "lastMarketTime": "2026-12-10T02:26:45.000Z",
+      "price": 86.15,
       "previousClose": 85.8,
       "history": [
-        86.9,
         86.6,
         86.2,
         88,
@@ -200970,10 +200959,10 @@ window.MARKET_SNAPSHOT = {
         83.75,
         84.55,
         85.8,
-        85.8
+        85.8,
+        86.15
       ],
       "volumeHistory": [
-        90092033,
         97398890,
         51946094,
         64845532,
@@ -201465,17 +201454,10 @@ window.MARKET_SNAPSHOT = {
         87304518,
         53446619,
         47932349,
-        39696630
+        39694730,
+        14595316
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 82.75,
-          "high": 87.25,
-          "low": 82.65,
-          "close": 86.9,
-          "volume": 90092033
-        },
         {
           "date": "2024-12-10",
           "open": 91.25,
@@ -205410,7 +205392,15 @@ window.MARKET_SNAPSHOT = {
           "high": 86.1,
           "low": 84.1,
           "close": 85.8,
-          "volume": 39696630
+          "volume": 39694730
+        },
+        {
+          "date": "2026-12-10",
+          "open": 85.15,
+          "high": 86.6,
+          "low": 84.75,
+          "close": 86.15,
+          "volume": 14595316
         }
       ]
     },
@@ -205425,11 +205415,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Berkshire Hathaway Inc.",
       "exchangeName": "NYQ",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:02.000Z",
-      "price": 577.37,
-      "previousClose": 576.28,
+      "lastMarketTime": "2026-12-09T21:00:02.000Z",
+      "price": 571.49,
+      "previousClose": 577.37,
       "history": [
-        463.87,
         462.49,
         461.39,
         458.63,
@@ -205929,10 +205918,10 @@ window.MARKET_SNAPSHOT = {
         574.46,
         581.95,
         576.28,
-        577.37
+        577.37,
+        571.49
       ],
       "volumeHistory": [
-        3748200,
         3648500,
         3876900,
         2571300,
@@ -206432,17 +206421,10 @@ window.MARKET_SNAPSHOT = {
         3562900,
         3972300,
         3529100,
-        2784300
+        2784300,
+        3582100
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 470.6,
-          "high": 471.7,
-          "low": 463.42,
-          "close": 463.87,
-          "volume": 3748200
-        },
         {
           "date": "2024-12-10",
           "open": 464.42,
@@ -210442,6 +210424,14 @@ window.MARKET_SNAPSHOT = {
           "low": 573.8,
           "close": 577.37,
           "volume": 2784300
+        },
+        {
+          "date": "2026-12-09",
+          "open": 576,
+          "high": 577.92,
+          "low": 568.2,
+          "close": 571.49,
+          "volume": 3582100
         }
       ]
     },
@@ -210456,11 +210446,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Broadcom Inc.",
       "exchangeName": "NMS",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:01.000Z",
-      "price": 312.04,
-      "previousClose": 310.22,
+      "lastMarketTime": "2026-12-09T21:00:01.000Z",
+      "price": 316.37,
+      "previousClose": 312.04,
       "history": [
-        178.94,
         171.81,
         183.2,
         180.66,
@@ -210960,10 +210949,10 @@ window.MARKET_SNAPSHOT = {
         344.08,
         317.18,
         310.22,
-        312.04
+        312.04,
+        316.37
       ],
       "volumeHistory": [
-        20886300,
         27762600,
         41295200,
         46967200,
@@ -211463,17 +211452,10 @@ window.MARKET_SNAPSHOT = {
         16564700,
         28288600,
         22523600,
-        24071900
+        24122200,
+        36999500
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 178.95,
-          "high": 180.79,
-          "low": 176.02,
-          "close": 178.94,
-          "volume": 20886300
-        },
         {
           "date": "2024-12-10",
           "open": 177.81,
@@ -215472,7 +215454,15 @@ window.MARKET_SNAPSHOT = {
           "high": 315.1,
           "low": 305.55,
           "close": 312.04,
-          "volume": 24071900
+          "volume": 24122200
+        },
+        {
+          "date": "2026-12-09",
+          "open": 311.56,
+          "high": 318.05,
+          "low": 306.69,
+          "close": 316.37,
+          "volume": 36999500
         }
       ]
     },
@@ -215487,11 +215477,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Eli Lilly and Company",
       "exchangeName": "NYQ",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:04:00.000Z",
-      "price": 1424.1,
-      "previousClose": 1428.54,
+      "lastMarketTime": "2026-12-09T21:03:34.000Z",
+      "price": 1407.6899,
+      "previousClose": 1424.1,
       "history": [
-        803.58,
         799.58,
         796.03,
         782.35,
@@ -215991,10 +215980,10 @@ window.MARKET_SNAPSHOT = {
         1390.95,
         1424.0699,
         1428.54,
-        1424.1
+        1424.1,
+        1407.6899
       ],
       "volumeHistory": [
-        3176000,
         2695200,
         3510900,
         2823800,
@@ -216494,17 +216483,10 @@ window.MARKET_SNAPSHOT = {
         2649500,
         2974700,
         2948800,
-        2470800
+        2470800,
+        2202100
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 823.7,
-          "high": 823.7,
-          "low": 801.28,
-          "close": 803.58,
-          "volume": 3176000
-        },
         {
           "date": "2024-12-10",
           "open": 809.27,
@@ -220504,6 +220486,14 @@ window.MARKET_SNAPSHOT = {
           "low": 1421.76,
           "close": 1424.1,
           "volume": 2470800
+        },
+        {
+          "date": "2026-12-09",
+          "open": 1415,
+          "high": 1429,
+          "low": 1405.71,
+          "close": 1407.6899,
+          "volume": 2202100
         }
       ]
     },
@@ -220518,11 +220508,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "UnitedHealth Group Incorporated",
       "exchangeName": "NYQ",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:02.000Z",
-      "price": 361.58,
-      "previousClose": 358.6,
+      "lastMarketTime": "2026-12-09T21:00:02.000Z",
+      "price": 359.68,
+      "previousClose": 361.58,
       "history": [
-        560.62,
         565.19,
         533.53,
         515.76,
@@ -221022,10 +221011,10 @@ window.MARKET_SNAPSHOT = {
         362.97,
         362.16,
         358.6,
-        361.58
+        361.58,
+        359.68
       ],
       "volumeHistory": [
-        7684700,
         5360600,
         10363000,
         9403800,
@@ -221525,17 +221514,10 @@ window.MARKET_SNAPSHOT = {
         6765400,
         6022500,
         5025600,
-        5812800
+        5812800,
+        6032500
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 552,
-          "high": 562.98,
-          "low": 544.64,
-          "close": 560.62,
-          "volume": 7684700
-        },
         {
           "date": "2024-12-10",
           "open": 562,
@@ -225535,6 +225517,14 @@ window.MARKET_SNAPSHOT = {
           "low": 358,
           "close": 361.58,
           "volume": 5812800
+        },
+        {
+          "date": "2026-12-09",
+          "open": 358.75,
+          "high": 363.56,
+          "low": 356,
+          "close": 359.68,
+          "volume": 6032500
         }
       ]
     },
@@ -225549,11 +225539,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Visa Inc.",
       "exchangeName": "NYQ",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:03.000Z",
-      "price": 437.47,
-      "previousClose": 433.56,
+      "lastMarketTime": "2026-12-09T21:00:02.000Z",
+      "price": 439.72,
+      "previousClose": 437.47,
       "history": [
-        308.3,
         312.38,
         313.79,
         314.23,
@@ -226053,10 +226042,10 @@ window.MARKET_SNAPSHOT = {
         430.33,
         430.97,
         433.56,
-        437.47
+        437.47,
+        439.72
       ],
       "volumeHistory": [
-        5785300,
         4539500,
         4321800,
         3218500,
@@ -226556,17 +226545,10 @@ window.MARKET_SNAPSHOT = {
         5586400,
         4900900,
         4024400,
-        4532300
+        4532300,
+        6023200
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 311.83,
-          "high": 313.01,
-          "low": 307.64,
-          "close": 308.3,
-          "volume": 5785300
-        },
         {
           "date": "2024-12-10",
           "open": 307.36,
@@ -230566,6 +230548,14 @@ window.MARKET_SNAPSHOT = {
           "low": 432.24,
           "close": 437.47,
           "volume": 4532300
+        },
+        {
+          "date": "2026-12-09",
+          "open": 436.13,
+          "high": 441.49,
+          "low": 434.78,
+          "close": 439.72,
+          "volume": 6023200
         }
       ]
     },
@@ -230580,11 +230570,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Mastercard Incorporated",
       "exchangeName": "NYQ",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:02.000Z",
-      "price": 677.43,
-      "previousClose": 674.55,
+      "lastMarketTime": "2026-12-09T21:00:02.000Z",
+      "price": 676.7,
+      "previousClose": 677.43,
       "history": [
-        522.82,
         529.01,
         534.45,
         532.41,
@@ -231084,10 +231073,10 @@ window.MARKET_SNAPSHOT = {
         666.83,
         668.06,
         674.55,
-        677.43
+        677.43,
+        676.7
       ],
       "volumeHistory": [
-        2942000,
         2003200,
         2181100,
         1860400,
@@ -231587,17 +231576,10 @@ window.MARKET_SNAPSHOT = {
         2412600,
         2337400,
         2615000,
-        1895900
+        1895900,
+        2227900
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 529.02,
-          "high": 531.59,
-          "low": 521.88,
-          "close": 522.82,
-          "volume": 2942000
-        },
         {
           "date": "2024-12-10",
           "open": 522.51,
@@ -235597,6 +235579,14 @@ window.MARKET_SNAPSHOT = {
           "low": 672,
           "close": 677.43,
           "volume": 1895900
+        },
+        {
+          "date": "2026-12-09",
+          "open": 674.71,
+          "high": 681.54,
+          "low": 672.96,
+          "close": 676.7,
+          "volume": 2227900
         }
       ]
     },
@@ -235611,11 +235601,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "ExxonMobil Holdings Corporation",
       "exchangeName": "NYQ",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:04:15.000Z",
-      "price": 162.74,
-      "previousClose": 162.15,
+      "lastMarketTime": "2026-12-09T21:02:42.000Z",
+      "price": 163.31,
+      "previousClose": 162.74,
       "history": [
-        112.9,
         112.67,
         111.92,
         111.82,
@@ -236115,10 +236104,10 @@ window.MARKET_SNAPSHOT = {
         161.37,
         162.3,
         162.15,
-        162.74
+        162.74,
+        163.31
       ],
       "volumeHistory": [
-        17412600,
         20990900,
         32392200,
         14543300,
@@ -236618,17 +236607,10 @@ window.MARKET_SNAPSHOT = {
         10185300,
         11132900,
         9700500,
-        9478100
+        9478100,
+        11764000
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 114.64,
-          "high": 114.94,
-          "low": 112.75,
-          "close": 112.9,
-          "volume": 17412600
-        },
         {
           "date": "2024-12-10",
           "open": 113.59,
@@ -240628,6 +240610,14 @@ window.MARKET_SNAPSHOT = {
           "low": 161.76,
           "close": 162.74,
           "volume": 9478100
+        },
+        {
+          "date": "2026-12-09",
+          "open": 162.89,
+          "high": 164.3,
+          "low": 161.66,
+          "close": 163.31,
+          "volume": 11764000
         }
       ]
     },
@@ -240642,11 +240632,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Costco Wholesale Corporation",
       "exchangeName": "NMS",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:01.000Z",
-      "price": 1085.86,
-      "previousClose": 1096.73,
+      "lastMarketTime": "2026-12-09T21:00:01.000Z",
+      "price": 1081.25,
+      "previousClose": 1085.86,
       "history": [
-        987.86,
         993.4,
         994.69,
         988.39,
@@ -241146,10 +241135,10 @@ window.MARKET_SNAPSHOT = {
         1095.26,
         1105.04,
         1096.73,
-        1085.86
+        1085.86,
+        1081.25
       ],
       "volumeHistory": [
-        1855500,
         1556800,
         1903600,
         2344300,
@@ -241649,17 +241638,10 @@ window.MARKET_SNAPSHOT = {
         2010600,
         2375900,
         1773000,
-        1578200
+        1578200,
+        1868600
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 997.01,
-          "high": 997.01,
-          "low": 980.5,
-          "close": 987.86,
-          "volume": 1855500
-        },
         {
           "date": "2024-12-10",
           "open": 989.73,
@@ -245659,6 +245641,14 @@ window.MARKET_SNAPSHOT = {
           "low": 1082.8199,
           "close": 1085.86,
           "volume": 1578200
+        },
+        {
+          "date": "2026-12-09",
+          "open": 1085.48,
+          "high": 1086.59,
+          "low": 1075.37,
+          "close": 1081.25,
+          "volume": 1868600
         }
       ]
     },
@@ -245673,11 +245663,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Walmart Inc.",
       "exchangeName": "NMS",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:00.000Z",
-      "price": 126.31,
-      "previousClose": 125.72,
+      "lastMarketTime": "2026-12-09T21:00:01.000Z",
+      "price": 126.22,
+      "previousClose": 126.31,
       "history": [
-        93.83,
         94.55,
         94.96,
         94.09,
@@ -246177,10 +246166,10 @@ window.MARKET_SNAPSHOT = {
         126.04,
         126.76,
         125.72,
-        126.31
+        126.31,
+        126.22
       ],
       "volumeHistory": [
-        20931100,
         13164500,
         19682100,
         14298600,
@@ -246680,17 +246669,10 @@ window.MARKET_SNAPSHOT = {
         14914900,
         20195800,
         21898700,
-        17915800
+        17915800,
+        14892000
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 95.66,
-          "high": 95.94,
-          "low": 93.6,
-          "close": 93.83,
-          "volume": 20931100
-        },
         {
           "date": "2024-12-10",
           "open": 94.05,
@@ -250690,6 +250672,14 @@ window.MARKET_SNAPSHOT = {
           "low": 124.87,
           "close": 126.31,
           "volume": 17915800
+        },
+        {
+          "date": "2026-12-09",
+          "open": 126.25,
+          "high": 126.4,
+          "low": 124.27,
+          "close": 126.22,
+          "volume": 14892000
         }
       ]
     },
@@ -250704,11 +250694,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "The Home Depot, Inc.",
       "exchangeName": "NYQ",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:02.000Z",
-      "price": 348.43,
-      "previousClose": 352.2,
+      "lastMarketTime": "2026-12-09T21:00:02.000Z",
+      "price": 350.62,
+      "previousClose": 348.43,
       "history": [
-        429.18,
         422.59,
         421.38,
         414.42,
@@ -251208,10 +251197,10 @@ window.MARKET_SNAPSHOT = {
         354.87,
         356.79,
         352.2,
-        348.43
+        348.43,
+        350.62
       ],
       "volumeHistory": [
-        3426000,
         3354900,
         4211200,
         3673600,
@@ -251711,17 +251700,10 @@ window.MARKET_SNAPSHOT = {
         3184300,
         3465900,
         4676800,
-        3060500
+        3060500,
+        4142700
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 432.35,
-          "high": 436.36,
-          "low": 428.03,
-          "close": 429.18,
-          "volume": 3426000
-        },
         {
           "date": "2024-12-10",
           "open": 426.9,
@@ -255721,6 +255703,14 @@ window.MARKET_SNAPSHOT = {
           "low": 347.82,
           "close": 348.43,
           "volume": 3060500
+        },
+        {
+          "date": "2026-12-09",
+          "open": 350.22,
+          "high": 351.91,
+          "low": 345.75,
+          "close": 350.62,
+          "volume": 4142700
         }
       ]
     },
@@ -255735,11 +255725,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "The Procter & Gamble Company",
       "exchangeName": "NYQ",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:02:34.000Z",
-      "price": 177.08,
-      "previousClose": 176.77,
+      "lastMarketTime": "2026-12-09T21:03:03.000Z",
+      "price": 176.53,
+      "previousClose": 177.08,
       "history": [
-        170.79,
         172.28,
         170.63,
         170.85,
@@ -256239,10 +256228,10 @@ window.MARKET_SNAPSHOT = {
         175.15,
         175.88,
         176.77,
-        177.08
+        177.08,
+        176.53
       ],
       "volumeHistory": [
-        7164300,
         6219900,
         5237500,
         4072800,
@@ -256742,17 +256731,10 @@ window.MARKET_SNAPSHOT = {
         10835100,
         8894800,
         6631500,
-        6617300
+        6617300,
+        6933500
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 173.64,
-          "high": 173.76,
-          "low": 170.43,
-          "close": 170.79,
-          "volume": 7164300
-        },
         {
           "date": "2024-12-10",
           "open": 170.42,
@@ -260752,6 +260734,14 @@ window.MARKET_SNAPSHOT = {
           "low": 175.13,
           "close": 177.08,
           "volume": 6617300
+        },
+        {
+          "date": "2026-12-09",
+          "open": 176.6,
+          "high": 177.27,
+          "low": 175.4,
+          "close": 176.53,
+          "volume": 6933500
         }
       ]
     },
@@ -260766,11 +260756,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Johnson & Johnson",
       "exchangeName": "NYQ",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:02.000Z",
-      "price": 267.84,
-      "previousClose": 267.91,
+      "lastMarketTime": "2026-12-09T21:00:03.000Z",
+      "price": 266.58,
+      "previousClose": 267.84,
       "history": [
-        149.6,
         149.23,
         146.64,
         146.24,
@@ -261270,10 +261259,10 @@ window.MARKET_SNAPSHOT = {
         264.38,
         268.29,
         267.91,
-        267.84
+        267.84,
+        266.58
       ],
       "volumeHistory": [
-        8410300,
         9398700,
         13446700,
         6176300,
@@ -261773,17 +261762,10 @@ window.MARKET_SNAPSHOT = {
         5773200,
         7336300,
         5757800,
-        5844900
+        5844900,
+        8249600
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 149.29,
-          "high": 150.89,
-          "low": 148.44,
-          "close": 149.6,
-          "volume": 8410300
-        },
         {
           "date": "2024-12-10",
           "open": 149.93,
@@ -265783,6 +265765,14 @@ window.MARKET_SNAPSHOT = {
           "low": 265.01,
           "close": 267.84,
           "volume": 5844900
+        },
+        {
+          "date": "2026-12-09",
+          "open": 267.27,
+          "high": 268.1,
+          "low": 263.12,
+          "close": 266.58,
+          "volume": 8249600
         }
       ]
     },
@@ -265797,11 +265787,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Oracle Corporation",
       "exchangeName": "NYQ",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:03:21.000Z",
-      "price": 97.18,
-      "previousClose": 94.8,
+      "lastMarketTime": "2026-12-09T21:04:24.000Z",
+      "price": 99.35,
+      "previousClose": 97.18,
       "history": [
-        190.45,
         177.74,
         178.58,
         175.32,
@@ -266301,10 +266290,10 @@ window.MARKET_SNAPSHOT = {
         107.69,
         97.52,
         94.8,
-        97.18
+        97.18,
+        99.35
       ],
       "volumeHistory": [
-        20158000,
         26502000,
         13188700,
         8154200,
@@ -266804,17 +266793,10 @@ window.MARKET_SNAPSHOT = {
         26880700,
         56804000,
         38976700,
-        32808200
+        32896900,
+        28298300
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 196.3,
-          "high": 198.31,
-          "low": 188.93,
-          "close": 190.45,
-          "volume": 20158000
-        },
         {
           "date": "2024-12-10",
           "open": 173.46,
@@ -270813,7 +270795,15 @@ window.MARKET_SNAPSHOT = {
           "high": 97.98,
           "low": 93.93,
           "close": 97.18,
-          "volume": 32808200
+          "volume": 32896900
+        },
+        {
+          "date": "2026-12-09",
+          "open": 97.36,
+          "high": 100.73,
+          "low": 97.13,
+          "close": 99.35,
+          "volume": 28298300
         }
       ]
     },
@@ -270828,11 +270818,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Netflix, Inc.",
       "exchangeName": "NMS",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:00.000Z",
-      "price": 59.46,
-      "previousClose": 58.98,
+      "lastMarketTime": "2026-12-09T21:00:01.000Z",
+      "price": 59.94,
+      "previousClose": 59.46,
       "history": [
-        91.369,
         91.335,
         93.656,
         92.555,
@@ -271332,10 +271321,10 @@ window.MARKET_SNAPSHOT = {
         59.78,
         57.98,
         58.98,
-        59.46
+        59.46,
+        59.94
       ],
       "volumeHistory": [
-        33501000,
         23886000,
         35017000,
         24862000,
@@ -271835,17 +271824,10 @@ window.MARKET_SNAPSHOT = {
         32980100,
         40148600,
         36495300,
-        29266900
+        29290900,
+        27365900
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 92.8,
-          "high": 93.03,
-          "low": 90.259,
-          "close": 91.369,
-          "volume": 33501000
-        },
         {
           "date": "2024-12-10",
           "open": 91.376,
@@ -275844,7 +275826,15 @@ window.MARKET_SNAPSHOT = {
           "high": 60.68,
           "low": 58.79,
           "close": 59.46,
-          "volume": 29266900
+          "volume": 29290900
+        },
+        {
+          "date": "2026-12-09",
+          "open": 59.86,
+          "high": 60.64,
+          "low": 59.11,
+          "close": 59.94,
+          "volume": 27365900
         }
       ]
     },
@@ -275859,11 +275849,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Salesforce, Inc.",
       "exchangeName": "NYQ",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:02.000Z",
-      "price": 183.38,
-      "previousClose": 180.21,
+      "lastMarketTime": "2026-12-09T21:00:02.000Z",
+      "price": 174.77,
+      "previousClose": 183.38,
       "history": [
-        351.57,
         348.82,
         354.85,
         358.03,
@@ -276363,10 +276352,10 @@ window.MARKET_SNAPSHOT = {
         182.88,
         180.23,
         180.21,
-        183.38
+        183.38,
+        174.77
       ],
       "volumeHistory": [
-        6475000,
         6033000,
         7546600,
         5422000,
@@ -276866,17 +276855,10 @@ window.MARKET_SNAPSHOT = {
         25216600,
         10971800,
         6816800,
-        5615200
+        5615200,
+        7559800
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 361.7,
-          "high": 361.7,
-          "low": 350.79,
-          "close": 351.57,
-          "volume": 6475000
-        },
         {
           "date": "2024-12-10",
           "open": 351.35,
@@ -280876,6 +280858,14 @@ window.MARKET_SNAPSHOT = {
           "low": 180.6,
           "close": 183.38,
           "volume": 5615200
+        },
+        {
+          "date": "2026-12-09",
+          "open": 181.95,
+          "high": 182.39,
+          "low": 173.41,
+          "close": 174.77,
+          "volume": 7559800
         }
       ]
     },
@@ -280890,11 +280880,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Bank of America Corporation",
       "exchangeName": "NYQ",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:02.000Z",
-      "price": 46.54,
+      "lastMarketTime": "2026-12-09T21:00:02.000Z",
+      "price": 46.44,
       "previousClose": 46.54,
       "history": [
-        45.91,
         45.75,
         46.08,
         46.08,
@@ -281394,10 +281383,10 @@ window.MARKET_SNAPSHOT = {
         47.49,
         46.8,
         46.54,
-        46.54
+        46.54,
+        46.44
       ],
       "volumeHistory": [
-        34660900,
         35665800,
         36790500,
         24017300,
@@ -281897,17 +281886,10 @@ window.MARKET_SNAPSHOT = {
         39763600,
         41991300,
         35316200,
-        54681600
+        54696900,
+        61804900
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 46.56,
-          "high": 46.75,
-          "low": 45.9,
-          "close": 45.91,
-          "volume": 34660900
-        },
         {
           "date": "2024-12-10",
           "open": 45.91,
@@ -285906,7 +285888,15 @@ window.MARKET_SNAPSHOT = {
           "high": 46.81,
           "low": 45.96,
           "close": 46.54,
-          "volume": 54681600
+          "volume": 54696900
+        },
+        {
+          "date": "2026-12-09",
+          "open": 46.53,
+          "high": 47.03,
+          "low": 45.95,
+          "close": 46.44,
+          "volume": 61804900
         }
       ]
     },
@@ -285921,11 +285911,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "The Coca-Cola Company",
       "exchangeName": "NYQ",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:02.000Z",
-      "price": 97.05,
-      "previousClose": 96.34,
+      "lastMarketTime": "2026-12-09T21:00:02.000Z",
+      "price": 96.08,
+      "previousClose": 97.05,
       "history": [
-        62.6,
         62.91,
         62.64,
         63.84,
@@ -286425,10 +286414,10 @@ window.MARKET_SNAPSHOT = {
         94.85,
         95.72,
         96.34,
-        97.05
+        97.05,
+        96.08
       ],
       "volumeHistory": [
-        22348300,
         14949400,
         32819000,
         17542100,
@@ -286928,17 +286917,10 @@ window.MARKET_SNAPSHOT = {
         14525700,
         21301700,
         19582000,
-        15499900
+        15499900,
+        17034300
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 62.69,
-          "high": 62.93,
-          "low": 61.9,
-          "close": 62.6,
-          "volume": 22348300
-        },
         {
           "date": "2024-12-10",
           "open": 62.7,
@@ -290938,6 +290920,14 @@ window.MARKET_SNAPSHOT = {
           "low": 95.66,
           "close": 97.05,
           "volume": 15499900
+        },
+        {
+          "date": "2026-12-09",
+          "open": 97.15,
+          "high": 97.19,
+          "low": 95.3,
+          "close": 96.08,
+          "volume": 17034300
         }
       ]
     },
@@ -290952,11 +290942,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "PepsiCo, Inc.",
       "exchangeName": "NMS",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:00.000Z",
-      "price": 137.1,
-      "previousClose": 137.65,
+      "lastMarketTime": "2026-12-09T21:00:01.000Z",
+      "price": 136.46,
+      "previousClose": 137.1,
       "history": [
-        159.47,
         159.84,
         156.77,
         158.9,
@@ -291456,10 +291445,10 @@ window.MARKET_SNAPSHOT = {
         139.51,
         138.17,
         137.65,
-        137.1
+        137.1,
+        136.46
       ],
       "volumeHistory": [
-        8380400,
         5329400,
         7925900,
         6849500,
@@ -291959,17 +291948,10 @@ window.MARKET_SNAPSHOT = {
         7231300,
         7197400,
         9964900,
-        7939500
+        7939500,
+        6249700
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 157.91,
-          "high": 161.5,
-          "low": 157.14,
-          "close": 159.47,
-          "volume": 8380400
-        },
         {
           "date": "2024-12-10",
           "open": 159,
@@ -295969,6 +295951,14 @@ window.MARKET_SNAPSHOT = {
           "low": 136.23,
           "close": 137.1,
           "volume": 7939500
+        },
+        {
+          "date": "2026-12-09",
+          "open": 137.06,
+          "high": 137.44,
+          "low": 134.75,
+          "close": 136.46,
+          "volume": 6249700
         }
       ]
     },
@@ -295983,11 +295973,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "McDonald's Corporation",
       "exchangeName": "NYQ",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:02.000Z",
-      "price": 283.35,
-      "previousClose": 284.07,
+      "lastMarketTime": "2026-12-09T21:00:02.000Z",
+      "price": 282.3,
+      "previousClose": 283.35,
       "history": [
-        301.37,
         300.71,
         296.1,
         296.63,
@@ -296487,10 +296476,10 @@ window.MARKET_SNAPSHOT = {
         281,
         284.64,
         284.07,
-        283.35
+        283.35,
+        282.3
       ],
       "volumeHistory": [
-        2391600,
         3523000,
         3037600,
         2040700,
@@ -296990,17 +296979,10 @@ window.MARKET_SNAPSHOT = {
         4972200,
         3653200,
         4059800,
-        2690700
+        2690700,
+        2863100
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 297.58,
-          "high": 302.62,
-          "low": 297.09,
-          "close": 301.37,
-          "volume": 2391600
-        },
         {
           "date": "2024-12-10",
           "open": 300.13,
@@ -301000,6 +300982,14 @@ window.MARKET_SNAPSHOT = {
           "low": 281.22,
           "close": 283.35,
           "volume": 2690700
+        },
+        {
+          "date": "2026-12-09",
+          "open": 283.11,
+          "high": 284.02,
+          "low": 281.37,
+          "close": 282.3,
+          "volume": 2863100
         }
       ]
     },
@@ -301014,11 +301004,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Cisco Systems, Inc.",
       "exchangeName": "NMS",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:01.000Z",
-      "price": 117.01,
-      "previousClose": 110.64,
+      "lastMarketTime": "2026-12-09T21:00:00.000Z",
+      "price": 120.57,
+      "previousClose": 117.01,
       "history": [
-        58.95,
         58.72,
         58.59,
         58.85,
@@ -301518,10 +301507,10 @@ window.MARKET_SNAPSHOT = {
         109.06,
         109.46,
         110.64,
-        117.01
+        117.01,
+        120.57
       ],
       "volumeHistory": [
-        16517500,
         14480200,
         26842900,
         17704600,
@@ -302021,17 +302010,10 @@ window.MARKET_SNAPSHOT = {
         34236700,
         23099700,
         24660500,
-        34006900
+        34027500,
+        28866600
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 59.83,
-          "high": 59.88,
-          "low": 58.86,
-          "close": 58.95,
-          "volume": 16517500
-        },
         {
           "date": "2024-12-10",
           "open": 58.5,
@@ -306030,7 +306012,15 @@ window.MARKET_SNAPSHOT = {
           "high": 119.62,
           "low": 111.7,
           "close": 117.01,
-          "volume": 34006900
+          "volume": 34027500
+        },
+        {
+          "date": "2026-12-09",
+          "open": 116.68,
+          "high": 121,
+          "low": 116.68,
+          "close": 120.57,
+          "volume": 28866600
         }
       ]
     },
@@ -306045,11 +306035,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Adobe Inc.",
       "exchangeName": "NMS",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:01.000Z",
-      "price": 220.58,
-      "previousClose": 214.91,
+      "lastMarketTime": "2026-12-09T21:00:01.000Z",
+      "price": 208.1,
+      "previousClose": 220.58,
       "history": [
-        547.93,
         547.05,
         549.93,
         474.63,
@@ -306549,10 +306538,10 @@ window.MARKET_SNAPSHOT = {
         217.81,
         218.6,
         214.91,
-        220.58
+        220.58,
+        208.1
       ],
       "volumeHistory": [
-        3588700,
         2762900,
         6690600,
         17344900,
@@ -307052,17 +307041,10 @@ window.MARKET_SNAPSHOT = {
         4023700,
         4568900,
         4340700,
-        3852200
+        3852200,
+        12628700
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 556.1,
-          "high": 557.9,
-          "low": 546.11,
-          "close": 547.93,
-          "volume": 3588700
-        },
         {
           "date": "2024-12-10",
           "open": 547.35,
@@ -311062,6 +311044,14 @@ window.MARKET_SNAPSHOT = {
           "low": 214,
           "close": 220.58,
           "volume": 3852200
+        },
+        {
+          "date": "2026-12-09",
+          "open": 217.85,
+          "high": 218.55,
+          "low": 206.65,
+          "close": 208.1,
+          "volume": 12628700
         }
       ]
     },
@@ -311076,11 +311066,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "QUALCOMM Incorporated",
       "exchangeName": "NMS",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:00.000Z",
-      "price": 156.7,
-      "previousClose": 155.93,
+      "lastMarketTime": "2026-12-09T21:00:00.000Z",
+      "price": 160.97,
+      "previousClose": 156.7,
       "history": [
-        160.74,
         156.46,
         159.83,
         158.24,
@@ -311580,10 +311569,10 @@ window.MARKET_SNAPSHOT = {
         169.03,
         161.97,
         155.93,
-        156.7
+        156.7,
+        160.97
       ],
       "volumeHistory": [
-        9481200,
         8683600,
         7081800,
         5796100,
@@ -312083,17 +312072,10 @@ window.MARKET_SNAPSHOT = {
         8632400,
         11150500,
         10762300,
-        6419400
+        6419400,
+        7345600
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 157.48,
-          "high": 162.93,
-          "low": 157.47,
-          "close": 160.74,
-          "volume": 9481200
-        },
         {
           "date": "2024-12-10",
           "open": 160.77,
@@ -316093,6 +316075,14 @@ window.MARKET_SNAPSHOT = {
           "low": 155.06,
           "close": 156.7,
           "volume": 6419400
+        },
+        {
+          "date": "2026-12-09",
+          "open": 155.84,
+          "high": 161.08,
+          "low": 153.5,
+          "close": 160.97,
+          "volume": 7345600
         }
       ]
     },
@@ -316107,11 +316097,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Texas Instruments Incorporated",
       "exchangeName": "NMS",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:00.000Z",
-      "price": 276.17,
-      "previousClose": 274.31,
+      "lastMarketTime": "2026-12-09T21:00:01.000Z",
+      "price": 284.52,
+      "previousClose": 276.17,
       "history": [
-        193.45,
         190.18,
         191.7,
         191.71,
@@ -316611,10 +316600,10 @@ window.MARKET_SNAPSHOT = {
         294.63,
         282.19,
         274.31,
-        276.17
+        276.17,
+        284.52
       ],
       "volumeHistory": [
-        3880300,
         6064200,
         6057800,
         4025600,
@@ -317114,17 +317103,10 @@ window.MARKET_SNAPSHOT = {
         5569100,
         7013500,
         6687400,
-        5420100
+        5420100,
+        5626100
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 192.03,
-          "high": 197.81,
-          "low": 191.6,
-          "close": 193.45,
-          "volume": 3880300
-        },
         {
           "date": "2024-12-10",
           "open": 193.33,
@@ -321124,6 +321106,14 @@ window.MARKET_SNAPSHOT = {
           "low": 274.9,
           "close": 276.17,
           "volume": 5420100
+        },
+        {
+          "date": "2026-12-09",
+          "open": 275.53,
+          "high": 284.67,
+          "low": 274.56,
+          "close": 284.52,
+          "volume": 5626100
         }
       ]
     },
@@ -321138,11 +321128,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Intuit Inc.",
       "exchangeName": "NMS",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:01.000Z",
-      "price": 283,
-      "previousClose": 273.77,
+      "lastMarketTime": "2026-12-09T21:00:01.000Z",
+      "price": 284.44,
+      "previousClose": 283,
       "history": [
-        646.58,
         647.07,
         670.56,
         672.25,
@@ -321642,10 +321631,10 @@ window.MARKET_SNAPSHOT = {
         272.51,
         276.65,
         273.77,
-        283
+        283,
+        284.44
       ],
       "volumeHistory": [
-        1379800,
         1485600,
         1868800,
         1629700,
@@ -322145,17 +322134,10 @@ window.MARKET_SNAPSHOT = {
         3557900,
         4885600,
         3921400,
-        3058600
+        3058600,
+        3007800
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 643.61,
-          "high": 650.78,
-          "low": 640.17,
-          "close": 646.58,
-          "volume": 1379800
-        },
         {
           "date": "2024-12-10",
           "open": 649.29,
@@ -326155,6 +326137,14 @@ window.MARKET_SNAPSHOT = {
           "low": 274.98,
           "close": 283,
           "volume": 3058600
+        },
+        {
+          "date": "2026-12-09",
+          "open": 285.26,
+          "high": 287.71,
+          "low": 279.42,
+          "close": 284.44,
+          "volume": 3007800
         }
       ]
     },
@@ -326169,11 +326159,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Applied Materials, Inc.",
       "exchangeName": "NMS",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:01.000Z",
-      "price": 316.38,
-      "previousClose": 312.06,
+      "lastMarketTime": "2026-12-09T21:00:00.000Z",
+      "price": 325.98,
+      "previousClose": 316.38,
       "history": [
-        171.86,
         168.17,
         171.13,
         169.08,
@@ -326673,10 +326662,10 @@ window.MARKET_SNAPSHOT = {
         344.08,
         321.6,
         312.06,
-        316.38
+        316.38,
+        325.98
       ],
       "volumeHistory": [
-        7647100,
         8230900,
         6698600,
         6108500,
@@ -327176,17 +327165,10 @@ window.MARKET_SNAPSHOT = {
         5990200,
         6937300,
         6356500,
-        5025200
+        5025200,
+        5610000
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 171.97,
-          "high": 174.5,
-          "low": 170.21,
-          "close": 171.86,
-          "volume": 7647100
-        },
         {
           "date": "2024-12-10",
           "open": 173.5,
@@ -331186,6 +331168,14 @@ window.MARKET_SNAPSHOT = {
           "low": 312.71,
           "close": 316.38,
           "volume": 5025200
+        },
+        {
+          "date": "2026-12-09",
+          "open": 311.71,
+          "high": 326.23,
+          "low": 310.7,
+          "close": 325.98,
+          "volume": 5610000
         }
       ]
     },
@@ -331200,11 +331190,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "GE Aerospace",
       "exchangeName": "NYQ",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:02.000Z",
-      "price": 334.71,
-      "previousClose": 332.61,
+      "lastMarketTime": "2026-12-09T21:00:02.000Z",
+      "price": 346.12,
+      "previousClose": 334.71,
       "history": [
-        171.32,
         171.27,
         168.64,
         164.83,
@@ -331704,10 +331693,10 @@ window.MARKET_SNAPSHOT = {
         339.54,
         336.82,
         332.61,
-        334.71
+        334.71,
+        346.12
       ],
       "volumeHistory": [
-        6500800,
         5100300,
         7606400,
         7808600,
@@ -332207,17 +332196,10 @@ window.MARKET_SNAPSHOT = {
         5106000,
         3517600,
         3340000,
-        3581300
+        3581300,
+        4080700
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 175,
-          "high": 176.37,
-          "low": 170.77,
-          "close": 171.32,
-          "volume": 6500800
-        },
         {
           "date": "2024-12-10",
           "open": 171.01,
@@ -336217,6 +336199,14 @@ window.MARKET_SNAPSHOT = {
           "low": 324.41,
           "close": 334.71,
           "volume": 3581300
+        },
+        {
+          "date": "2026-12-09",
+          "open": 336.42,
+          "high": 346.82,
+          "low": 335.42,
+          "close": 346.12,
+          "volume": 4080700
         }
       ]
     },
@@ -336231,11 +336221,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Caterpillar Inc.",
       "exchangeName": "NYQ",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:02.000Z",
-      "price": 563.4,
-      "previousClose": 563.69,
+      "lastMarketTime": "2026-12-09T21:00:02.000Z",
+      "price": 574.87,
+      "previousClose": 563.4,
       "history": [
-        399.26,
         388.39,
         388.87,
         380.78,
@@ -336735,10 +336724,10 @@ window.MARKET_SNAPSHOT = {
         596.11,
         586.44,
         563.69,
-        563.4
+        563.4,
+        574.87
       ],
       "volumeHistory": [
-        1739800,
         2251000,
         1651600,
         1804600,
@@ -337238,17 +337227,10 @@ window.MARKET_SNAPSHOT = {
         3441400,
         2989400,
         2817800,
-        2550300
+        2550300,
+        2202100
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 402.54,
-          "high": 409.71,
-          "low": 398.44,
-          "close": 399.26,
-          "volume": 1739800
-        },
         {
           "date": "2024-12-10",
           "open": 390.72,
@@ -341248,6 +341230,14 @@ window.MARKET_SNAPSHOT = {
           "low": 552.52,
           "close": 563.4,
           "volume": 2550300
+        },
+        {
+          "date": "2026-12-09",
+          "open": 561.41,
+          "high": 575.57,
+          "low": 561.41,
+          "close": 574.87,
+          "volume": 2202100
         }
       ]
     },
@@ -341262,11 +341252,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "The Walt Disney Company",
       "exchangeName": "NYQ",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:03:00.000Z",
-      "price": 133.07,
-      "previousClose": 132.94,
+      "lastMarketTime": "2026-12-09T21:01:31.000Z",
+      "price": 133.17,
+      "previousClose": 133.07,
       "history": [
-        114.61,
         114.73,
         114.61,
         114.9,
@@ -341766,10 +341755,10 @@ window.MARKET_SNAPSHOT = {
         129.95,
         130.03,
         132.94,
-        133.07
+        133.07,
+        133.17
       ],
       "volumeHistory": [
-        8666100,
         7526400,
         6426800,
         5285100,
@@ -342269,17 +342258,10 @@ window.MARKET_SNAPSHOT = {
         12281600,
         9799200,
         10491600,
-        12898800
+        12898800,
+        10883900
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 116.39,
-          "high": 117.18,
-          "low": 113.91,
-          "close": 114.61,
-          "volume": 8666100
-        },
         {
           "date": "2024-12-10",
           "open": 114.65,
@@ -346279,6 +346261,14 @@ window.MARKET_SNAPSHOT = {
           "low": 132.5,
           "close": 133.07,
           "volume": 12898800
+        },
+        {
+          "date": "2026-12-09",
+          "open": 133.75,
+          "high": 133.89,
+          "low": 131.9,
+          "close": 133.17,
+          "volume": 10883900
         }
       ]
     },
@@ -346293,11 +346283,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "NIKE, Inc.",
       "exchangeName": "NYQ",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:02.000Z",
-      "price": 34.38,
-      "previousClose": 34.19,
+      "lastMarketTime": "2026-12-09T21:00:02.000Z",
+      "price": 35.25,
+      "previousClose": 34.38,
       "history": [
-        77.64,
         76.74,
         78.85,
         77.96,
@@ -346797,10 +346786,10 @@ window.MARKET_SNAPSHOT = {
         36.07,
         34.74,
         34.19,
-        34.38
+        34.38,
+        35.25
       ],
       "volumeHistory": [
-        12043400,
         12193100,
         12033200,
         6983200,
@@ -347300,17 +347289,10 @@ window.MARKET_SNAPSHOT = {
         22496100,
         17882700,
         20538300,
-        19763500
+        19775400,
+        23510100
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 79.44,
-          "high": 79.45,
-          "low": 77.52,
-          "close": 77.64,
-          "volume": 12043400
-        },
         {
           "date": "2024-12-10",
           "open": 77.5,
@@ -351309,7 +351291,15 @@ window.MARKET_SNAPSHOT = {
           "high": 34.54,
           "low": 33.88,
           "close": 34.38,
-          "volume": 19763500
+          "volume": 19775400
+        },
+        {
+          "date": "2026-12-09",
+          "open": 34.3,
+          "high": 35.38,
+          "low": 34.3,
+          "close": 35.25,
+          "volume": 23510100
         }
       ]
     },
@@ -351324,11 +351314,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Thermo Fisher Scientific Inc.",
       "exchangeName": "NYQ",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:02.000Z",
-      "price": 714.15,
-      "previousClose": 709.34,
+      "lastMarketTime": "2026-12-09T21:00:02.000Z",
+      "price": 696.4,
+      "previousClose": 714.15,
       "history": [
-        537.23,
         535.85,
         534.36,
         525,
@@ -351828,10 +351817,10 @@ window.MARKET_SNAPSHOT = {
         694.51,
         705.92,
         709.34,
-        714.15
+        714.15,
+        696.4
       ],
       "volumeHistory": [
-        2106600,
         1938000,
         1389200,
         2539200,
@@ -352331,17 +352320,10 @@ window.MARKET_SNAPSHOT = {
         2118500,
         1804600,
         1729500,
-        1629300
+        1629300,
+        1716500
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 529.69,
-          "high": 538.09,
-          "low": 526.64,
-          "close": 537.23,
-          "volume": 2106600
-        },
         {
           "date": "2024-12-10",
           "open": 539.53,
@@ -356341,6 +356323,14 @@ window.MARKET_SNAPSHOT = {
           "low": 705.65,
           "close": 714.15,
           "volume": 1629300
+        },
+        {
+          "date": "2026-12-09",
+          "open": 709.33,
+          "high": 709.43,
+          "low": 688.77,
+          "close": 696.4,
+          "volume": 1716500
         }
       ]
     },
@@ -356355,11 +356345,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Pfizer Inc.",
       "exchangeName": "NYQ",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:01:23.000Z",
-      "price": 28.73,
-      "previousClose": 28.92,
+      "lastMarketTime": "2026-12-09T21:03:21.000Z",
+      "price": 28.37,
+      "previousClose": 28.73,
       "history": [
-        26.1,
         25.57,
         25.23,
         25.37,
@@ -356859,10 +356848,10 @@ window.MARKET_SNAPSHOT = {
         28.32,
         28.86,
         28.92,
-        28.73
+        28.73,
+        28.37
       ],
       "volumeHistory": [
-        37464800,
         43280500,
         39569400,
         38705100,
@@ -357362,17 +357351,10 @@ window.MARKET_SNAPSHOT = {
         20766900,
         32571400,
         31704500,
-        26422100
+        26422100,
+        23840400
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 25.76,
-          "high": 26.44,
-          "low": 25.58,
-          "close": 26.1,
-          "volume": 37464800
-        },
         {
           "date": "2024-12-10",
           "open": 26.1,
@@ -361372,6 +361354,14 @@ window.MARKET_SNAPSHOT = {
           "low": 28.7,
           "close": 28.73,
           "volume": 26422100
+        },
+        {
+          "date": "2026-12-09",
+          "open": 28.65,
+          "high": 28.81,
+          "low": 28.22,
+          "close": 28.37,
+          "volume": 23840400
         }
       ]
     },
@@ -361386,11 +361376,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Merck & Co., Inc.",
       "exchangeName": "NYQ",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:02:43.000Z",
-      "price": 143.85,
-      "previousClose": 143.05,
+      "lastMarketTime": "2026-12-09T21:03:06.000Z",
+      "price": 141.91,
+      "previousClose": 143.85,
       "history": [
-        103.79,
         101,
         99.75,
         101.25,
@@ -361890,10 +361879,10 @@ window.MARKET_SNAPSHOT = {
         142.75,
         144.56,
         143.05,
-        143.85
+        143.85,
+        141.91
       ],
       "volumeHistory": [
-        19162500,
         11359400,
         21613000,
         9554400,
@@ -362393,17 +362382,10 @@ window.MARKET_SNAPSHOT = {
         7395800,
         11317800,
         13088700,
-        11205200
+        11205200,
+        7417100
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 102.86,
-          "high": 105.07,
-          "low": 102.33,
-          "close": 103.79,
-          "volume": 19162500
-        },
         {
           "date": "2024-12-10",
           "open": 103.77,
@@ -366403,6 +366385,14 @@ window.MARKET_SNAPSHOT = {
           "low": 141.66,
           "close": 143.85,
           "volume": 11205200
+        },
+        {
+          "date": "2026-12-09",
+          "open": 143.09,
+          "high": 144.07,
+          "low": 141.54,
+          "close": 141.91,
+          "volume": 7417100
         }
       ]
     },
@@ -366417,11 +366407,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Alibaba Group Holding Limited",
       "exchangeName": "NYQ",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:02:04.000Z",
-      "price": 86.95,
-      "previousClose": 86.44,
+      "lastMarketTime": "2026-12-09T21:02:27.000Z",
+      "price": 87.55,
+      "previousClose": 86.95,
       "history": [
-        92.32,
         89.83,
         88.98,
         89.23,
@@ -366921,10 +366910,10 @@ window.MARKET_SNAPSHOT = {
         87.26,
         85.38,
         86.44,
-        86.95
+        86.95,
+        87.55
       ],
       "volumeHistory": [
-        32767300,
         13859200,
         9866000,
         9951200,
@@ -367424,17 +367413,10 @@ window.MARKET_SNAPSHOT = {
         7215000,
         7536600,
         7373600,
-        5683300
+        5711700,
+        8464800
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 92.01,
-          "high": 94.12,
-          "low": 91.83,
-          "close": 92.32,
-          "volume": 32767300
-        },
         {
           "date": "2024-12-10",
           "open": 89.785,
@@ -371433,7 +371415,15 @@ window.MARKET_SNAPSHOT = {
           "high": 87.84,
           "low": 86.13,
           "close": 86.95,
-          "volume": 5683300
+          "volume": 5711700
+        },
+        {
+          "date": "2026-12-09",
+          "open": 87.78,
+          "high": 88.63,
+          "low": 86.41,
+          "close": 87.55,
+          "volume": 8464800
         }
       ]
     },
@@ -371448,11 +371438,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Toyota Motor Corporation",
       "exchangeName": "NYQ",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:02.000Z",
-      "price": 211.45,
-      "previousClose": 216.81,
+      "lastMarketTime": "2026-12-09T21:00:02.000Z",
+      "price": 209.02,
+      "previousClose": 211.45,
       "history": [
-        177.01,
         175.71,
         178.15,
         176.9,
@@ -371952,10 +371941,10 @@ window.MARKET_SNAPSHOT = {
         212.1,
         217.22,
         216.81,
-        211.45
+        211.45,
+        209.02
       ],
       "volumeHistory": [
-        376000,
         237100,
         290100,
         214100,
@@ -372455,17 +372444,10 @@ window.MARKET_SNAPSHOT = {
         222100,
         278300,
         260100,
-        265000
+        265000,
+        231500
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 176.35,
-          "high": 178.6,
-          "low": 176.21,
-          "close": 177.01,
-          "volume": 376000
-        },
         {
           "date": "2024-12-10",
           "open": 177.01,
@@ -376465,6 +376447,14 @@ window.MARKET_SNAPSHOT = {
           "low": 210.68,
           "close": 211.45,
           "volume": 265000
+        },
+        {
+          "date": "2026-12-09",
+          "open": 209.72,
+          "high": 210.05,
+          "low": 207.77,
+          "close": 209.02,
+          "volume": 231500
         }
       ]
     },
@@ -376479,11 +376469,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "ASML Holding N.V.",
       "exchangeName": "NMS",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:01.000Z",
-      "price": 1329.5699,
-      "previousClose": 1333.5699,
+      "lastMarketTime": "2026-12-09T21:00:01.000Z",
+      "price": 1309.24,
+      "previousClose": 1329.5699,
       "history": [
-        706.52,
         705.27,
         714.43,
         713.1,
@@ -376983,10 +376972,10 @@ window.MARKET_SNAPSHOT = {
         1368.22,
         1323.35,
         1333.5699,
-        1329.5699
+        1329.5699,
+        1309.24
       ],
       "volumeHistory": [
-        1267500,
         1214700,
         1217600,
         868700,
@@ -377486,17 +377475,10 @@ window.MARKET_SNAPSHOT = {
         1776800,
         1986800,
         2046400,
-        1354800
+        1354800,
+        2102100
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 713.25,
-          "high": 723.21,
-          "low": 705.65,
-          "close": 706.52,
-          "volume": 1267500
-        },
         {
           "date": "2024-12-10",
           "open": 716.62,
@@ -381496,6 +381478,14 @@ window.MARKET_SNAPSHOT = {
           "low": 1324.0601,
           "close": 1329.5699,
           "volume": 1354800
+        },
+        {
+          "date": "2026-12-09",
+          "open": 1297.2,
+          "high": 1315.62,
+          "low": 1277.96,
+          "close": 1309.24,
+          "volume": 2102100
         }
       ]
     },
@@ -381510,11 +381500,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "SAP SE",
       "exchangeName": "NYQ",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:02.000Z",
-      "price": 209.07,
-      "previousClose": 205.39,
+      "lastMarketTime": "2026-12-09T21:00:02.000Z",
+      "price": 207.5,
+      "previousClose": 209.07,
       "history": [
-        252.54,
         251.33,
         249.53,
         253.63,
@@ -382014,10 +382003,10 @@ window.MARKET_SNAPSHOT = {
         202.2,
         204.46,
         205.39,
-        209.07
+        209.07,
+        207.5
       ],
       "volumeHistory": [
-        728000,
         532500,
         1138400,
         965200,
@@ -382517,17 +382506,10 @@ window.MARKET_SNAPSHOT = {
         1631300,
         1134100,
         1181700,
-        1089800
+        1089800,
+        1461800
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 254.2,
-          "high": 254.83,
-          "low": 251.86,
-          "close": 252.54,
-          "volume": 728000
-        },
         {
           "date": "2024-12-10",
           "open": 253.58,
@@ -386527,6 +386509,14 @@ window.MARKET_SNAPSHOT = {
           "low": 206.47,
           "close": 209.07,
           "volume": 1089800
+        },
+        {
+          "date": "2026-12-09",
+          "open": 210.71,
+          "high": 210.95,
+          "low": 206.3,
+          "close": 207.5,
+          "volume": 1461800
         }
       ]
     },
@@ -386541,11 +386531,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Rio Tinto Group",
       "exchangeName": "NYQ",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:02.000Z",
-      "price": 80.05,
-      "previousClose": 79.92,
+      "lastMarketTime": "2026-12-09T21:00:02.000Z",
+      "price": 81.4,
+      "previousClose": 80.05,
       "history": [
-        64.89,
         64.82,
         64.98,
         63.45,
@@ -387045,10 +387034,10 @@ window.MARKET_SNAPSHOT = {
         80.15,
         80.27,
         79.92,
-        80.05
+        80.05,
+        81.4
       ],
       "volumeHistory": [
-        5649100,
         2674200,
         1895500,
         8124600,
@@ -387548,17 +387537,10 @@ window.MARKET_SNAPSHOT = {
         2097800,
         1806600,
         1824500,
-        2133100
+        2133100,
+        2406800
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 65.34,
-          "high": 65.91,
-          "low": 64.88,
-          "close": 64.89,
-          "volume": 5649100
-        },
         {
           "date": "2024-12-10",
           "open": 65.15,
@@ -391558,6 +391540,14 @@ window.MARKET_SNAPSHOT = {
           "low": 79.47,
           "close": 80.05,
           "volume": 2133100
+        },
+        {
+          "date": "2026-12-09",
+          "open": 80.85,
+          "high": 81.5,
+          "low": 79.65,
+          "close": 81.4,
+          "volume": 2406800
         }
       ]
     },
@@ -391572,11 +391562,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Vale S.A.",
       "exchangeName": "NYQ",
       "timezone": "America/New_York",
-      "lastMarketTime": "2026-12-08T21:00:02.000Z",
-      "price": 10.21,
-      "previousClose": 10.22,
+      "lastMarketTime": "2026-12-09T21:00:02.000Z",
+      "price": 10.26,
+      "previousClose": 10.21,
       "history": [
-        9.85,
         9.88,
         9.83,
         9.47,
@@ -392076,10 +392065,10 @@ window.MARKET_SNAPSHOT = {
         10.23,
         10.23,
         10.22,
-        10.21
+        10.21,
+        10.26
       ],
       "volumeHistory": [
-        49368200,
         24468900,
         35413100,
         31687400,
@@ -392579,17 +392568,10 @@ window.MARKET_SNAPSHOT = {
         21778700,
         21199600,
         31246700,
-        19960100
+        19960100,
+        24756700
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 9.71,
-          "high": 9.95,
-          "low": 9.7,
-          "close": 9.85,
-          "volume": 49368200
-        },
         {
           "date": "2024-12-10",
           "open": 9.84,
@@ -396589,6 +396571,14 @@ window.MARKET_SNAPSHOT = {
           "low": 10.01,
           "close": 10.21,
           "volume": 19960100
+        },
+        {
+          "date": "2026-12-09",
+          "open": 10.23,
+          "high": 10.33,
+          "low": 10.05,
+          "close": 10.26,
+          "volume": 24756700
         }
       ]
     },
@@ -396603,9 +396593,9 @@ window.MARKET_SNAPSHOT = {
       "longName": "Naspers Limited",
       "exchangeName": "JNB",
       "timezone": "Africa/Johannesburg",
-      "lastMarketTime": "2026-12-09T10:21:22.000Z",
-      "price": 65946,
-      "previousClose": 66249,
+      "lastMarketTime": "2026-12-09T15:00:01.000Z",
+      "price": 66249,
+      "previousClose": 65812,
       "history": [
         88604.6016,
         87390,
@@ -397105,8 +397095,7 @@ window.MARKET_SNAPSHOT = {
         64672,
         65304,
         65812,
-        66249,
-        65946
+        66249
       ],
       "volumeHistory": [
         2378610,
@@ -397607,8 +397596,7 @@ window.MARKET_SNAPSHOT = {
         1509339,
         1103566,
         915063,
-        2203000,
-        303681
+        2203000
       ],
       "ohlcv": [
         {
@@ -401602,14 +401590,6 @@ window.MARKET_SNAPSHOT = {
           "low": 66249,
           "close": 66249,
           "volume": 2203000
-        },
-        {
-          "date": "2026-12-09",
-          "open": 64916,
-          "high": 66471,
-          "low": 64794,
-          "close": 65946,
-          "volume": 303681
         }
       ]
     },
@@ -401624,8 +401604,8 @@ window.MARKET_SNAPSHOT = {
       "longName": "Saudi Arabian Oil Company",
       "exchangeName": "SAU",
       "timezone": "Asia/Riyadh",
-      "lastMarketTime": "2026-12-09T10:21:10.000Z",
-      "price": 26.68,
+      "lastMarketTime": "2026-12-09T12:19:47.000Z",
+      "price": 26.78,
       "previousClose": 26.78,
       "history": [
         28.3,
@@ -402126,8 +402106,7 @@ window.MARKET_SNAPSHOT = {
         26.98,
         26.9,
         26.78,
-        26.78,
-        26.68
+        26.78
       ],
       "volumeHistory": [
         21826396,
@@ -402628,8 +402607,7 @@ window.MARKET_SNAPSHOT = {
         4073137,
         2061442,
         6468248,
-        4188175,
-        1454473
+        4188175
       ],
       "ohlcv": [
         {
@@ -406623,14 +406601,6 @@ window.MARKET_SNAPSHOT = {
           "low": 26.68,
           "close": 26.78,
           "volume": 4188175
-        },
-        {
-          "date": "2026-12-09",
-          "open": 26.76,
-          "high": 26.78,
-          "low": 26.68,
-          "close": 26.68,
-          "volume": 1454473
         }
       ]
     },
@@ -406645,11 +406615,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Meituan",
       "exchangeName": "HKG",
       "timezone": "Asia/Hong_Kong",
-      "lastMarketTime": "2026-12-09T08:08:34.000Z",
-      "price": 67.2,
-      "previousClose": 67.8,
+      "lastMarketTime": "2026-12-10T02:26:50.000Z",
+      "price": 68.15,
+      "previousClose": 67.2,
       "history": [
-        171.7,
         171.8,
         167,
         168.9,
@@ -407141,10 +407110,10 @@ window.MARKET_SNAPSHOT = {
         63.95,
         66.05,
         67.8,
-        67.2
+        67.2,
+        68.15
       ],
       "volumeHistory": [
-        58871653,
         70828812,
         29501888,
         39912261,
@@ -407636,17 +407605,10 @@ window.MARKET_SNAPSHOT = {
         52187273,
         43318556,
         33839467,
-        20903285
+        20892985,
+        6280061
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 159,
-          "high": 172.5,
-          "low": 158.9,
-          "close": 171.7,
-          "volume": 58871653
-        },
         {
           "date": "2024-12-10",
           "open": 182,
@@ -411581,7 +411543,15 @@ window.MARKET_SNAPSHOT = {
           "high": 67.6,
           "low": 66.1,
           "close": 67.2,
-          "volume": 20903285
+          "volume": 20892985
+        },
+        {
+          "date": "2026-12-10",
+          "open": 66.6,
+          "high": 68.9,
+          "low": 65.8,
+          "close": 68.15,
+          "volume": 6280061
         }
       ]
     },
@@ -411596,11 +411566,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "JD.com, Inc.",
       "exchangeName": "HKG",
       "timezone": "Asia/Hong_Kong",
-      "lastMarketTime": "2026-12-09T08:08:34.000Z",
-      "price": 103.7,
-      "previousClose": 102.3,
+      "lastMarketTime": "2026-12-10T02:26:51.000Z",
+      "price": 105,
+      "previousClose": 103.7,
       "history": [
-        152.2,
         153.3,
         149,
         147.8,
@@ -412092,10 +412061,10 @@ window.MARKET_SNAPSHOT = {
         99.1,
         101.8,
         102.3,
-        103.7
+        103.7,
+        105
       ],
       "volumeHistory": [
-        18060947,
         20477627,
         10428396,
         15938415,
@@ -412587,17 +412556,10 @@ window.MARKET_SNAPSHOT = {
         25935170,
         19877731,
         6595071,
-        6304050
+        6340200,
+        1374253
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 145.1,
-          "high": 153,
-          "low": 142.3,
-          "close": 152.2,
-          "volume": 18060947
-        },
         {
           "date": "2024-12-10",
           "open": 160.9,
@@ -416532,7 +416494,15 @@ window.MARKET_SNAPSHOT = {
           "high": 103.7,
           "low": 100.9,
           "close": 103.7,
-          "volume": 6304050
+          "volume": 6340200
+        },
+        {
+          "date": "2026-12-10",
+          "open": 103,
+          "high": 105.4,
+          "low": 102.1,
+          "close": 105,
+          "volume": 1374253
         }
       ]
     },
@@ -416547,11 +416517,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Xiaomi Corporation",
       "exchangeName": "HKG",
       "timezone": "Asia/Hong_Kong",
-      "lastMarketTime": "2026-12-09T08:08:34.000Z",
-      "price": 24.66,
-      "previousClose": 24.96,
+      "lastMarketTime": "2026-12-10T02:26:44.000Z",
+      "price": 24.5,
+      "previousClose": 24.66,
       "history": [
-        30.95,
         30.95,
         30.45,
         31.6,
@@ -417043,10 +417012,10 @@ window.MARKET_SNAPSHOT = {
         24.02,
         24.2,
         24.96,
-        24.66
+        24.66,
+        24.5
       ],
       "volumeHistory": [
-        223798144,
         193229427,
         123085951,
         145098808,
@@ -417538,17 +417507,10 @@ window.MARKET_SNAPSHOT = {
         258593674,
         201846970,
         176629048,
-        104436183
+        104596583,
+        21144346
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 29.95,
-          "high": 31,
-          "low": 29.45,
-          "close": 30.95,
-          "volume": 223798144
-        },
         {
           "date": "2024-12-10",
           "open": 32.15,
@@ -421483,7 +421445,15 @@ window.MARKET_SNAPSHOT = {
           "high": 25.38,
           "low": 24.64,
           "close": 24.66,
-          "volume": 104436183
+          "volume": 104596583
+        },
+        {
+          "date": "2026-12-10",
+          "open": 24.52,
+          "high": 24.66,
+          "low": 24.24,
+          "close": 24.5,
+          "volume": 21144346
         }
       ]
     },
@@ -421498,11 +421468,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "AIA Group Limited",
       "exchangeName": "HKG",
       "timezone": "Asia/Hong_Kong",
-      "lastMarketTime": "2026-12-09T08:08:34.000Z",
-      "price": 77.1,
-      "previousClose": 76.25,
+      "lastMarketTime": "2026-12-10T02:26:51.000Z",
+      "price": 74.7,
+      "previousClose": 77.1,
       "history": [
-        58.2,
         59.3,
         58.15,
         57.8,
@@ -421994,10 +421963,10 @@ window.MARKET_SNAPSHOT = {
         74.9,
         74.8,
         76.25,
-        77.1
+        77.1,
+        74.7
       ],
       "volumeHistory": [
-        36598659,
         56254541,
         27603336,
         24705846,
@@ -422489,17 +422458,10 @@ window.MARKET_SNAPSHOT = {
         19585699,
         17647383,
         23510636,
-        25035599
+        25264399,
+        6476169
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 56.6,
-          "high": 58.25,
-          "low": 56.3,
-          "close": 58.2,
-          "volume": 36598659
-        },
         {
           "date": "2024-12-10",
           "open": 60.3,
@@ -426434,7 +426396,15 @@ window.MARKET_SNAPSHOT = {
           "high": 77.9,
           "low": 75.95,
           "close": 77.1,
-          "volume": 25035599
+          "volume": 25264399
+        },
+        {
+          "date": "2026-12-10",
+          "open": 75.5,
+          "high": 76.2,
+          "low": 74.7,
+          "close": 74.7,
+          "volume": 6476169
         }
       ]
     },
@@ -426449,11 +426419,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "China Construction Bank Corporation",
       "exchangeName": "HKG",
       "timezone": "Asia/Hong_Kong",
-      "lastMarketTime": "2026-12-09T08:08:34.000Z",
-      "price": 9.81,
+      "lastMarketTime": "2026-12-10T02:26:50.000Z",
+      "price": 9.78,
       "previousClose": 9.81,
       "history": [
-        6.26,
         6.25,
         6.23,
         6.31,
@@ -426945,10 +426914,10 @@ window.MARKET_SNAPSHOT = {
         10.04,
         9.835,
         9.81,
-        9.81
+        9.81,
+        9.78
       ],
       "volumeHistory": [
-        433226185,
         546258724,
         213226669,
         352484140,
@@ -427440,17 +427409,10 @@ window.MARKET_SNAPSHOT = {
         302799570,
         332568413,
         212144004,
-        228367637
+        229330637,
+        56221328
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 6.11,
-          "high": 6.26,
-          "low": 6.09,
-          "close": 6.26,
-          "volume": 433226185
-        },
         {
           "date": "2024-12-10",
           "open": 6.32,
@@ -431385,7 +431347,15 @@ window.MARKET_SNAPSHOT = {
           "high": 9.875,
           "low": 9.61,
           "close": 9.81,
-          "volume": 228367637
+          "volume": 229330637
+        },
+        {
+          "date": "2026-12-10",
+          "open": 9.745,
+          "high": 9.82,
+          "low": 9.71,
+          "close": 9.78,
+          "volume": 56221328
         }
       ]
     },
@@ -431400,11 +431370,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Industrial and Commercial Bank of China Limited",
       "exchangeName": "HKG",
       "timezone": "Asia/Hong_Kong",
-      "lastMarketTime": "2026-12-09T08:08:34.000Z",
-      "price": 7.51,
-      "previousClose": 7.56,
+      "lastMarketTime": "2026-12-10T02:26:49.000Z",
+      "price": 7.485,
+      "previousClose": 7.51,
       "history": [
-        4.82,
         4.82,
         4.79,
         4.84,
@@ -431896,10 +431865,10 @@ window.MARKET_SNAPSHOT = {
         7.775,
         7.615,
         7.56,
-        7.51
+        7.51,
+        7.485
       ],
       "volumeHistory": [
-        325811590,
         344197912,
         164284563,
         188294947,
@@ -432391,17 +432360,10 @@ window.MARKET_SNAPSHOT = {
         149023265,
         214914638,
         163474851,
-        181229463
+        182050463,
+        26675870
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 4.73,
-          "high": 4.83,
-          "low": 4.7,
-          "close": 4.82,
-          "volume": 325811590
-        },
         {
           "date": "2024-12-10",
           "open": 4.88,
@@ -436336,7 +436298,15 @@ window.MARKET_SNAPSHOT = {
           "high": 7.595,
           "low": 7.37,
           "close": 7.51,
-          "volume": 181229463
+          "volume": 182050463
+        },
+        {
+          "date": "2026-12-10",
+          "open": 7.47,
+          "high": 7.505,
+          "low": 7.41,
+          "close": 7.485,
+          "volume": 26675870
         }
       ]
     },
@@ -436351,11 +436321,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Bank of China Limited",
       "exchangeName": "HKG",
       "timezone": "Asia/Hong_Kong",
-      "lastMarketTime": "2026-12-09T08:08:34.000Z",
-      "price": 5.675,
-      "previousClose": 5.695,
+      "lastMarketTime": "2026-12-10T02:26:48.000Z",
+      "price": 5.67,
+      "previousClose": 5.675,
       "history": [
-        3.83,
         3.85,
         3.82,
         3.89,
@@ -436847,10 +436816,10 @@ window.MARKET_SNAPSHOT = {
         5.875,
         5.78,
         5.695,
-        5.675
+        5.675,
+        5.67
       ],
       "volumeHistory": [
-        387239441,
         459684392,
         177563427,
         291713720,
@@ -437342,17 +437311,10 @@ window.MARKET_SNAPSHOT = {
         159827631,
         201625451,
         204012368,
-        188672959
+        188659959,
+        30087939
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 3.72,
-          "high": 3.83,
-          "low": 3.7,
-          "close": 3.83,
-          "volume": 387239441
-        },
         {
           "date": "2024-12-10",
           "open": 3.9,
@@ -441287,7 +441249,15 @@ window.MARKET_SNAPSHOT = {
           "high": 5.755,
           "low": 5.58,
           "close": 5.675,
-          "volume": 188672959
+          "volume": 188659959
+        },
+        {
+          "date": "2026-12-10",
+          "open": 5.67,
+          "high": 5.68,
+          "low": 5.62,
+          "close": 5.67,
+          "volume": 30087939
         }
       ]
     },
@@ -441302,11 +441272,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "HSBC Holdings plc",
       "exchangeName": "HKG",
       "timezone": "Asia/Hong_Kong",
-      "lastMarketTime": "2026-12-09T08:08:34.000Z",
+      "lastMarketTime": "2026-12-10T02:26:14.000Z",
       "price": 127.5,
-      "previousClose": 129,
+      "previousClose": 127.5,
       "history": [
-        74.3,
         74.2,
         74.4,
         74.9,
@@ -441798,10 +441767,10 @@ window.MARKET_SNAPSHOT = {
         129.2,
         128.5,
         129,
+        127.5,
         127.5
       ],
       "volumeHistory": [
-        17252778,
         18387826,
         10394553,
         10718800,
@@ -442293,17 +442262,10 @@ window.MARKET_SNAPSHOT = {
         24004316,
         14805100,
         5092426,
-        12317980
+        12387980,
+        1301667
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 73.6,
-          "high": 74.45,
-          "low": 73.25,
-          "close": 74.3,
-          "volume": 17252778
-        },
         {
           "date": "2024-12-10",
           "open": 74.55,
@@ -446238,7 +446200,15 @@ window.MARKET_SNAPSHOT = {
           "high": 128,
           "low": 124.5,
           "close": 127.5,
-          "volume": 12317980
+          "volume": 12387980
+        },
+        {
+          "date": "2026-12-10",
+          "open": 127.5,
+          "high": 128.2,
+          "low": 127,
+          "close": 127.5,
+          "volume": 1301667
         }
       ]
     },
@@ -446253,11 +446223,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Hong Kong Exchanges and Clearing Limited",
       "exchangeName": "HKG",
       "timezone": "Asia/Hong_Kong",
-      "lastMarketTime": "2026-12-09T08:08:34.000Z",
-      "price": 368.2,
-      "previousClose": 368.4,
+      "lastMarketTime": "2026-12-10T02:26:37.000Z",
+      "price": 363,
+      "previousClose": 368.2,
       "history": [
-        311.6,
         308.4,
         306,
         310.6,
@@ -446749,10 +446718,10 @@ window.MARKET_SNAPSHOT = {
         362.2,
         363,
         368.4,
-        368.2
+        368.2,
+        363
       ],
       "volumeHistory": [
-        10062663,
         17694528,
         4676923,
         5990381,
@@ -447244,17 +447213,10 @@ window.MARKET_SNAPSHOT = {
         3264008,
         3113207,
         3791436,
-        2743456
+        2742656,
+        674971
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 294.6,
-          "high": 311.6,
-          "low": 291.4,
-          "close": 311.6,
-          "volume": 10062663
-        },
         {
           "date": "2024-12-10",
           "open": 330,
@@ -451189,7 +451151,15 @@ window.MARKET_SNAPSHOT = {
           "high": 369.2,
           "low": 363.8,
           "close": 368.2,
-          "volume": 2743456
+          "volume": 2742656
+        },
+        {
+          "date": "2026-12-10",
+          "open": 361.8,
+          "high": 365.4,
+          "low": 361.8,
+          "close": 363,
+          "volume": 674971
         }
       ]
     },
@@ -451204,11 +451174,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Ping An Insurance (Group) Company of China, Ltd.",
       "exchangeName": "HKG",
       "timezone": "Asia/Hong_Kong",
-      "lastMarketTime": "2026-12-09T08:08:34.000Z",
-      "price": 51.55,
-      "previousClose": 51.9,
+      "lastMarketTime": "2026-12-10T02:26:50.000Z",
+      "price": 51.9,
+      "previousClose": 51.55,
       "history": [
-        48.55,
         48.05,
         47,
         47.75,
@@ -451700,10 +451669,10 @@ window.MARKET_SNAPSHOT = {
         51.45,
         51.55,
         51.9,
-        51.55
+        51.55,
+        51.9
       ],
       "volumeHistory": [
-        49559849,
         81561553,
         30009855,
         35207456,
@@ -452195,17 +452164,10 @@ window.MARKET_SNAPSHOT = {
         30484562,
         21746629,
         19886646,
-        14605296
+        14598796,
+        3970315
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 46.4,
-          "high": 48.6,
-          "low": 46,
-          "close": 48.55,
-          "volume": 49559849
-        },
         {
           "date": "2024-12-10",
           "open": 50.95,
@@ -456140,7 +456102,15 @@ window.MARKET_SNAPSHOT = {
           "high": 51.8,
           "low": 51.1,
           "close": 51.55,
-          "volume": 14605296
+          "volume": 14598796
+        },
+        {
+          "date": "2026-12-10",
+          "open": 51.3,
+          "high": 52.2,
+          "low": 51.2,
+          "close": 51.9,
+          "volume": 3970315
         }
       ]
     },
@@ -456155,11 +456125,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "CNOOC Limited",
       "exchangeName": "HKG",
       "timezone": "Asia/Hong_Kong",
-      "lastMarketTime": "2026-12-09T08:08:34.000Z",
-      "price": 21.52,
-      "previousClose": 21.34,
+      "lastMarketTime": "2026-12-10T02:26:44.000Z",
+      "price": 21.36,
+      "previousClose": 21.52,
       "history": [
-        18.04,
         17.74,
         17.86,
         17.98,
@@ -456651,10 +456620,10 @@ window.MARKET_SNAPSHOT = {
         21.14,
         21.3,
         21.34,
-        21.52
+        21.52,
+        21.36
       ],
       "volumeHistory": [
-        78976149,
         94248184,
         60752763,
         60805902,
@@ -457146,17 +457115,10 @@ window.MARKET_SNAPSHOT = {
         44046811,
         22517550,
         30304478,
-        35776265
+        36346265,
+        5626190
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 17.72,
-          "high": 18.06,
-          "low": 17.54,
-          "close": 18.04,
-          "volume": 78976149
-        },
         {
           "date": "2024-12-10",
           "open": 18.34,
@@ -461088,10 +461050,18 @@ window.MARKET_SNAPSHOT = {
         {
           "date": "2026-12-09",
           "open": 21.36,
-          "high": 21.54,
+          "high": 21.56,
           "low": 21.22,
           "close": 21.52,
-          "volume": 35776265
+          "volume": 36346265
+        },
+        {
+          "date": "2026-12-10",
+          "open": 21.48,
+          "high": 21.54,
+          "low": 21.3,
+          "close": 21.36,
+          "volume": 5626190
         }
       ]
     },
@@ -461106,11 +461076,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "China Mobile Limited",
       "exchangeName": "HKG",
       "timezone": "Asia/Hong_Kong",
-      "lastMarketTime": "2026-12-09T08:08:34.000Z",
+      "lastMarketTime": "2026-12-10T02:26:33.000Z",
       "price": 77.65,
-      "previousClose": 77.5,
+      "previousClose": 77.65,
       "history": [
-        74,
         73.8,
         74.1,
         74.55,
@@ -461602,10 +461571,10 @@ window.MARKET_SNAPSHOT = {
         77.05,
         77.55,
         77.5,
+        77.65,
         77.65
       ],
       "volumeHistory": [
-        24990093,
         26684799,
         19222178,
         15627760,
@@ -462097,17 +462066,10 @@ window.MARKET_SNAPSHOT = {
         17898098,
         8923455,
         6367068,
-        11087428
+        11083928,
+        2503560
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 72.95,
-          "high": 74.2,
-          "low": 72.75,
-          "close": 74,
-          "volume": 24990093
-        },
         {
           "date": "2024-12-10",
           "open": 75,
@@ -466042,7 +466004,15 @@ window.MARKET_SNAPSHOT = {
           "high": 77.8,
           "low": 77.1,
           "close": 77.65,
-          "volume": 11087428
+          "volume": 11083928
+        },
+        {
+          "date": "2026-12-10",
+          "open": 77.7,
+          "high": 77.85,
+          "low": 77.4,
+          "close": 77.65,
+          "volume": 2503560
         }
       ]
     },
@@ -466057,11 +466027,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "BYD Company Limited",
       "exchangeName": "HKG",
       "timezone": "Asia/Hong_Kong",
-      "lastMarketTime": "2026-12-09T08:08:34.000Z",
-      "price": 53.45,
-      "previousClose": 55,
+      "lastMarketTime": "2026-12-10T02:26:42.000Z",
+      "price": 54.4,
+      "previousClose": 53.45,
       "history": [
-        91.2667,
         90.8,
         91.1333,
         93.3333,
@@ -466553,10 +466522,10 @@ window.MARKET_SNAPSHOT = {
         54.75,
         56.45,
         55,
-        53.45
+        53.45,
+        54.4
       ],
       "volumeHistory": [
-        16295874,
         32459640,
         16788003,
         19817526,
@@ -467048,17 +467017,10 @@ window.MARKET_SNAPSHOT = {
         43654306,
         30424426,
         29269622,
-        35934952
+        35921552,
+        7038642
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 88.3333,
-          "high": 91.5333,
-          "low": 87.9333,
-          "close": 91.2667,
-          "volume": 16295874
-        },
         {
           "date": "2024-12-10",
           "open": 95.6,
@@ -470993,7 +470955,15 @@ window.MARKET_SNAPSHOT = {
           "high": 54.55,
           "low": 52.45,
           "close": 53.45,
-          "volume": 35934952
+          "volume": 35921552
+        },
+        {
+          "date": "2026-12-10",
+          "open": 53,
+          "high": 54.6,
+          "low": 52.5,
+          "close": 54.4,
+          "volume": 7038642
         }
       ]
     },
@@ -471008,11 +470978,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "ANTA Sports Products Limited",
       "exchangeName": "HKG",
       "timezone": "Asia/Hong_Kong",
-      "lastMarketTime": "2026-12-09T08:08:34.000Z",
-      "price": 80.4,
-      "previousClose": 80.75,
+      "lastMarketTime": "2026-12-10T02:26:31.000Z",
+      "price": 81.6,
+      "previousClose": 80.4,
       "history": [
-        83.75,
         83,
         82.45,
         84.5,
@@ -471504,10 +471473,10 @@ window.MARKET_SNAPSHOT = {
         80.65,
         81.2,
         80.75,
-        80.4
+        80.4,
+        81.6
       ],
       "volumeHistory": [
-        14734805,
         18232475,
         6452192,
         9859947,
@@ -471999,17 +471968,10 @@ window.MARKET_SNAPSHOT = {
         8858072,
         7137964,
         4118849,
-        5865819
+        5859619,
+        1267738
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 79.75,
-          "high": 84.45,
-          "low": 79.55,
-          "close": 83.75,
-          "volume": 14734805
-        },
         {
           "date": "2024-12-10",
           "open": 90,
@@ -475944,7 +475906,15 @@ window.MARKET_SNAPSHOT = {
           "high": 81,
           "low": 80.1,
           "close": 80.4,
-          "volume": 5865819
+          "volume": 5859619
+        },
+        {
+          "date": "2026-12-10",
+          "open": 80.25,
+          "high": 81.9,
+          "low": 79.95,
+          "close": 81.6,
+          "volume": 1267738
         }
       ]
     },
@@ -475959,11 +475929,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Kuaishou Technology",
       "exchangeName": "HKG",
       "timezone": "Asia/Hong_Kong",
-      "lastMarketTime": "2026-12-09T08:08:34.000Z",
-      "price": 20.62,
-      "previousClose": 20.9,
+      "lastMarketTime": "2026-12-10T02:26:51.000Z",
+      "price": 20.82,
+      "previousClose": 20.62,
       "history": [
-        48.45,
         47.15,
         46.6,
         47.75,
@@ -476455,10 +476424,10 @@ window.MARKET_SNAPSHOT = {
         20.82,
         20.7,
         20.9,
-        20.62
+        20.62,
+        20.82
       ],
       "volumeHistory": [
-        87807322,
         73358238,
         42187979,
         42901499,
@@ -476950,17 +476919,10 @@ window.MARKET_SNAPSHOT = {
         79659137,
         52178703,
         39108938,
-        36809485
+        36807185,
+        6390579
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 46.9,
-          "high": 48.45,
-          "low": 45.7,
-          "close": 48.45,
-          "volume": 87807322
-        },
         {
           "date": "2024-12-10",
           "open": 50.1,
@@ -480895,7 +480857,15 @@ window.MARKET_SNAPSHOT = {
           "high": 21.06,
           "low": 20.32,
           "close": 20.62,
-          "volume": 36809485
+          "volume": 36807185
+        },
+        {
+          "date": "2026-12-10",
+          "open": 20.54,
+          "high": 21.02,
+          "low": 20.32,
+          "close": 20.82,
+          "volume": 6390579
         }
       ]
     },
@@ -480910,11 +480880,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "NetEase, Inc.",
       "exchangeName": "HKG",
       "timezone": "Asia/Hong_Kong",
-      "lastMarketTime": "2026-12-09T08:08:34.000Z",
-      "price": 166.7,
-      "previousClose": 165.5,
+      "lastMarketTime": "2026-12-10T02:26:50.000Z",
+      "price": 170.9,
+      "previousClose": 166.7,
       "history": [
-        150.9,
         151.2,
         149.8,
         151.5,
@@ -481406,10 +481375,10 @@ window.MARKET_SNAPSHOT = {
         162.8,
         161.8,
         165.5,
-        166.7
+        166.7,
+        170.9
       ],
       "volumeHistory": [
-        12525092,
         14370044,
         6366906,
         6945322,
@@ -481901,17 +481870,10 @@ window.MARKET_SNAPSHOT = {
         18796022,
         9292047,
         8339338,
-        7174965
+        7173565,
+        1219235
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 142.2,
-          "high": 151.2,
-          "low": 140.9,
-          "close": 150.9,
-          "volume": 12525092
-        },
         {
           "date": "2024-12-10",
           "open": 159,
@@ -485846,7 +485808,15 @@ window.MARKET_SNAPSHOT = {
           "high": 167.1,
           "low": 162.9,
           "close": 166.7,
-          "volume": 7174965
+          "volume": 7173565
+        },
+        {
+          "date": "2026-12-10",
+          "open": 164.3,
+          "high": 171,
+          "low": 163.7,
+          "close": 170.9,
+          "volume": 1219235
         }
       ]
     },
@@ -485861,11 +485831,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "XPeng Inc.",
       "exchangeName": "HKG",
       "timezone": "Asia/Hong_Kong",
-      "lastMarketTime": "2026-12-09T08:08:34.000Z",
-      "price": 31.3,
-      "previousClose": 31.92,
+      "lastMarketTime": "2026-12-10T02:26:32.000Z",
+      "price": 32.28,
+      "previousClose": 31.3,
       "history": [
-        52.45,
         51.5,
         50.7,
         50.8,
@@ -486357,10 +486326,10 @@ window.MARKET_SNAPSHOT = {
         32.04,
         32.24,
         31.92,
-        31.3
+        31.3,
+        32.28
       ],
       "volumeHistory": [
-        22981454,
         24189055,
         10867888,
         14707240,
@@ -486852,17 +486821,10 @@ window.MARKET_SNAPSHOT = {
         33213447,
         11496558,
         13149634,
-        11233328
+        11266828,
+        3579341
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 49,
-          "high": 52.55,
-          "low": 48.3,
-          "close": 52.45,
-          "volume": 22981454
-        },
         {
           "date": "2024-12-10",
           "open": 55.7,
@@ -490797,7 +490759,15 @@ window.MARKET_SNAPSHOT = {
           "high": 31.44,
           "low": 30.72,
           "close": 31.3,
-          "volume": 11233328
+          "volume": 11266828
+        },
+        {
+          "date": "2026-12-10",
+          "open": 31.26,
+          "high": 32.52,
+          "low": 31.16,
+          "close": 32.28,
+          "volume": 3579341
         }
       ]
     },
@@ -490812,11 +490782,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Semiconductor Manufacturing International Corporation",
       "exchangeName": "HKG",
       "timezone": "Asia/Hong_Kong",
-      "lastMarketTime": "2026-12-09T08:08:34.000Z",
+      "lastMarketTime": "2026-12-10T02:26:45.000Z",
       "price": 52,
-      "previousClose": 51.9,
+      "previousClose": 52,
       "history": [
-        27.55,
         27,
         26.8,
         27.1,
@@ -491308,10 +491277,10 @@ window.MARKET_SNAPSHOT = {
         50.85,
         51.6,
         51.9,
+        52,
         52
       ],
       "volumeHistory": [
-        68835940,
         114096700,
         34424994,
         43149783,
@@ -491803,17 +491772,10 @@ window.MARKET_SNAPSHOT = {
         147886597,
         64010792,
         74043196,
-        43422672
+        43448172,
+        13760083
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 26.6,
-          "high": 27.6,
-          "low": 25.9,
-          "close": 27.55,
-          "volume": 68835940
-        },
         {
           "date": "2024-12-10",
           "open": 28.4,
@@ -495748,7 +495710,15 @@ window.MARKET_SNAPSHOT = {
           "high": 52.75,
           "low": 51.05,
           "close": 52,
-          "volume": 43422672
+          "volume": 43448172
+        },
+        {
+          "date": "2026-12-10",
+          "open": 52.55,
+          "high": 53.1,
+          "low": 51.4,
+          "close": 52,
+          "volume": 13760083
         }
       ]
     },
@@ -495763,11 +495733,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Contemporary Amperex Technology Co., Limited",
       "exchangeName": "SHZ",
       "timezone": "Asia/Shanghai",
-      "lastMarketTime": "2026-12-09T07:04:19.000Z",
-      "price": 199.58,
-      "previousClose": 201.25,
+      "lastMarketTime": "2026-12-10T02:26:49.000Z",
+      "price": 203.36,
+      "previousClose": 199.58,
       "history": [
-        268.05,
         270.57,
         267.1,
         273.71,
@@ -496252,10 +496221,10 @@ window.MARKET_SNAPSHOT = {
         205.02,
         205.8,
         201.25,
-        199.58
+        199.58,
+        203.36
       ],
       "volumeHistory": [
-        22456090,
         32904436,
         19400821,
         22329514,
@@ -496740,17 +496709,10 @@ window.MARKET_SNAPSHOT = {
         48559582,
         41243677,
         43113540,
-        39531103
+        39531103,
+        19875276
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 266.99,
-          "high": 269.66,
-          "low": 264.41,
-          "close": 268.05,
-          "volume": 22456090
-        },
         {
           "date": "2024-12-10",
           "open": 281.28,
@@ -500625,11 +500587,19 @@ window.MARKET_SNAPSHOT = {
         },
         {
           "date": "2026-12-09",
-          "open": 211,
+          "open": 199,
           "high": 202.35,
           "low": 197.66,
           "close": 199.58,
           "volume": 39531103
+        },
+        {
+          "date": "2026-12-10",
+          "open": 211,
+          "high": 204.98,
+          "low": 200,
+          "close": 203.36,
+          "volume": 19875276
         }
       ]
     },
@@ -500644,11 +500614,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "BYD Company Limited",
       "exchangeName": "SHZ",
       "timezone": "Asia/Shanghai",
-      "lastMarketTime": "2026-12-09T07:04:33.000Z",
-      "price": 71.56,
-      "previousClose": 72.89,
+      "lastMarketTime": "2026-12-10T02:26:51.000Z",
+      "price": 72.99,
+      "previousClose": 71.56,
       "history": [
-        93.4967,
         94.1833,
         93.59,
         94.56,
@@ -501133,10 +501102,10 @@ window.MARKET_SNAPSHOT = {
         72.2,
         73.63,
         72.89,
-        71.56
+        71.56,
+        72.99
       ],
       "volumeHistory": [
-        27645804,
         52778745,
         28007964,
         30040185,
@@ -501621,17 +501590,10 @@ window.MARKET_SNAPSHOT = {
         34075815,
         31575738,
         23055287,
-        28803763
+        28491163,
+        15166711
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 93.0767,
-          "high": 94.6633,
-          "low": 92.56,
-          "close": 93.4967,
-          "volume": 27645804
-        },
         {
           "date": "2024-12-10",
           "open": 97.6667,
@@ -505506,11 +505468,19 @@ window.MARKET_SNAPSHOT = {
         },
         {
           "date": "2026-12-09",
-          "open": 73.2,
+          "open": 72.69,
           "high": 72.7,
           "low": 71.36,
           "close": 71.56,
-          "volume": 28803763
+          "volume": 28491163
+        },
+        {
+          "date": "2026-12-10",
+          "open": 73.2,
+          "high": 73.29,
+          "low": 71.34,
+          "close": 72.99,
+          "volume": 15166711
         }
       ]
     },
@@ -505525,11 +505495,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Ping An Insurance (Group) Company of China, Ltd.",
       "exchangeName": "SHH",
       "timezone": "Asia/Shanghai",
-      "lastMarketTime": "2026-12-09T07:00:01.000Z",
-      "price": 55,
-      "previousClose": 55.9,
+      "lastMarketTime": "2026-12-10T02:26:50.000Z",
+      "price": 55.63,
+      "previousClose": 55,
       "history": [
-        54.83,
         55.62,
         54.9,
         55.58,
@@ -506014,10 +505983,10 @@ window.MARKET_SNAPSHOT = {
         55.13,
         55.61,
         55.9,
-        55
+        55,
+        55.63
       ],
       "volumeHistory": [
-        51046345,
         100098350,
         50478424,
         52633585,
@@ -506502,17 +506471,10 @@ window.MARKET_SNAPSHOT = {
         66115923,
         44405493,
         43560129,
-        49195978
+        49195978,
+        22018982
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 54.95,
-          "high": 55.3,
-          "low": 54.45,
-          "close": 54.83,
-          "volume": 51046345
-        },
         {
           "date": "2024-12-10",
           "open": 56.9,
@@ -510392,6 +510354,14 @@ window.MARKET_SNAPSHOT = {
           "low": 54.74,
           "close": 55,
           "volume": 49195978
+        },
+        {
+          "date": "2026-12-10",
+          "open": 55.05,
+          "high": 55.83,
+          "low": 54.71,
+          "close": 55.63,
+          "volume": 22018982
         }
       ]
     },
@@ -510406,11 +510376,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Industrial and Commercial Bank of China Limited",
       "exchangeName": "SHH",
       "timezone": "Asia/Shanghai",
-      "lastMarketTime": "2026-12-09T07:00:01.000Z",
-      "price": 8.81,
-      "previousClose": 8.9,
+      "lastMarketTime": "2026-12-10T02:26:50.000Z",
+      "price": 8.83,
+      "previousClose": 8.81,
       "history": [
-        6.32,
         6.42,
         6.31,
         6.42,
@@ -510895,10 +510864,10 @@ window.MARKET_SNAPSHOT = {
         9.16,
         9.05,
         8.9,
-        8.81
+        8.81,
+        8.83
       ],
       "volumeHistory": [
-        312743296,
         437294605,
         387000336,
         290184474,
@@ -511383,17 +511352,10 @@ window.MARKET_SNAPSHOT = {
         512567269,
         401800813,
         459926895,
-        362704560
+        362704560,
+        117902554
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 6.3,
-          "high": 6.37,
-          "low": 6.28,
-          "close": 6.32,
-          "volume": 312743296
-        },
         {
           "date": "2024-12-10",
           "open": 6.35,
@@ -515273,6 +515235,14 @@ window.MARKET_SNAPSHOT = {
           "low": 8.71,
           "close": 8.81,
           "volume": 362704560
+        },
+        {
+          "date": "2026-12-10",
+          "open": 8.76,
+          "high": 8.84,
+          "low": 8.72,
+          "close": 8.83,
+          "volume": 117902554
         }
       ]
     },
@@ -515287,11 +515257,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "China Merchants Bank Co., Ltd.",
       "exchangeName": "SHH",
       "timezone": "Asia/Shanghai",
-      "lastMarketTime": "2026-12-09T07:00:00.000Z",
-      "price": 42.56,
-      "previousClose": 42.27,
+      "lastMarketTime": "2026-12-10T02:26:48.000Z",
+      "price": 42.54,
+      "previousClose": 42.56,
       "history": [
-        37.7,
         38.6,
         38.3,
         38.8,
@@ -515776,10 +515745,10 @@ window.MARKET_SNAPSHOT = {
         42.18,
         42.44,
         42.27,
-        42.56
+        42.56,
+        42.54
       ],
       "volumeHistory": [
-        49299535,
         103895319,
         51770936,
         58688876,
@@ -516264,17 +516233,10 @@ window.MARKET_SNAPSHOT = {
         123347601,
         107153236,
         92160213,
-        103828550
+        103828550,
+        24462569
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 37.59,
-          "high": 37.99,
-          "low": 37.35,
-          "close": 37.7,
-          "volume": 49299535
-        },
         {
           "date": "2024-12-10",
           "open": 38.8,
@@ -520154,6 +520116,14 @@ window.MARKET_SNAPSHOT = {
           "low": 41.86,
           "close": 42.56,
           "volume": 103828550
+        },
+        {
+          "date": "2026-12-10",
+          "open": 42.52,
+          "high": 42.57,
+          "low": 42.29,
+          "close": 42.54,
+          "volume": 24462569
         }
       ]
     },
@@ -520168,11 +520138,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Wuliangye Yibin Co.,Ltd.",
       "exchangeName": "SHZ",
       "timezone": "Asia/Shanghai",
-      "lastMarketTime": "2026-12-09T07:04:15.000Z",
-      "price": 77,
-      "previousClose": 76.59,
+      "lastMarketTime": "2026-12-10T02:26:51.000Z",
+      "price": 79.17,
+      "previousClose": 77,
       "history": [
-        145.76,
         149.1,
         149.4,
         151.82,
@@ -520657,10 +520626,10 @@ window.MARKET_SNAPSHOT = {
         74.46,
         76.84,
         76.59,
-        77
+        77,
+        79.17
       ],
       "volumeHistory": [
-        14542425,
         46326278,
         19999335,
         25365291,
@@ -521145,17 +521114,10 @@ window.MARKET_SNAPSHOT = {
         31095573,
         52875639,
         36593653,
-        28451611
+        28243911,
+        21946205
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 146.45,
-          "high": 147.41,
-          "low": 145.15,
-          "close": 145.76,
-          "volume": 14542425
-        },
         {
           "date": "2024-12-10",
           "open": 153,
@@ -525030,11 +524992,19 @@ window.MARKET_SNAPSHOT = {
         },
         {
           "date": "2026-12-09",
-          "open": 73.85,
+          "open": 76.57,
           "high": 77.46,
           "low": 76.36,
           "close": 77,
-          "volume": 28451611
+          "volume": 28243911
+        },
+        {
+          "date": "2026-12-10",
+          "open": 73.85,
+          "high": 79.37,
+          "low": 76.58,
+          "close": 79.17,
+          "volume": 21946205
         }
       ]
     },
@@ -525049,11 +525019,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Midea Group Co., Ltd.",
       "exchangeName": "SHZ",
       "timezone": "Asia/Shanghai",
-      "lastMarketTime": "2026-12-09T07:04:45.000Z",
-      "price": 92.6,
-      "previousClose": 92.72,
+      "lastMarketTime": "2026-12-10T02:26:51.000Z",
+      "price": 93.33,
+      "previousClose": 92.6,
       "history": [
-        73.13,
         73.84,
         75.1,
         75.56,
@@ -525538,10 +525507,10 @@ window.MARKET_SNAPSHOT = {
         93.56,
         94.21,
         92.72,
-        92.6
+        92.6,
+        93.33
       ],
       "volumeHistory": [
-        41321923,
         55513289,
         33543390,
         28639814,
@@ -526026,17 +525995,10 @@ window.MARKET_SNAPSHOT = {
         43500626,
         36320895,
         28733811,
-        21624295
+        21373395,
+        7645889
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 72.01,
-          "high": 73.88,
-          "low": 71.31,
-          "close": 73.13,
-          "volume": 41321923
-        },
         {
           "date": "2024-12-10",
           "open": 76.51,
@@ -529911,11 +529873,19 @@ window.MARKET_SNAPSHOT = {
         },
         {
           "date": "2026-12-09",
-          "open": 90.76,
+          "open": 92.76,
           "high": 93.5,
           "low": 92.22,
           "close": 92.6,
-          "volume": 21624295
+          "volume": 21373395
+        },
+        {
+          "date": "2026-12-10",
+          "open": 90.76,
+          "high": 93.35,
+          "low": 92.1,
+          "close": 93.33,
+          "volume": 7645889
         }
       ]
     },
@@ -529930,11 +529900,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Luxshare Precision Industry Co., Ltd.",
       "exchangeName": "SHZ",
       "timezone": "Asia/Shanghai",
-      "lastMarketTime": "2026-12-09T07:04:00.000Z",
-      "price": 46.19,
-      "previousClose": 47.23,
+      "lastMarketTime": "2026-12-10T02:26:51.000Z",
+      "price": 46.09,
+      "previousClose": 46.19,
       "history": [
-        39.88,
         40.89,
         41.25,
         41.37,
@@ -530419,10 +530388,10 @@ window.MARKET_SNAPSHOT = {
         47.9,
         46.93,
         47.23,
-        46.19
+        46.19,
+        46.09
       ],
       "volumeHistory": [
-        42567215,
         131004166,
         95806317,
         70657387,
@@ -530907,17 +530876,10 @@ window.MARKET_SNAPSHOT = {
         89531332,
         52110289,
         57973721,
-        51761231
+        51135331,
+        16319551
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 40.21,
-          "high": 40.59,
-          "low": 39.65,
-          "close": 39.88,
-          "volume": 42567215
-        },
         {
           "date": "2024-12-10",
           "open": 41.25,
@@ -534792,11 +534754,19 @@ window.MARKET_SNAPSHOT = {
         },
         {
           "date": "2026-12-09",
-          "open": 50.04,
+          "open": 46.71,
           "high": 47.26,
           "low": 46,
           "close": 46.19,
-          "volume": 51761231
+          "volume": 51135331
+        },
+        {
+          "date": "2026-12-10",
+          "open": 50.04,
+          "high": 46.86,
+          "low": 45.8,
+          "close": 46.09,
+          "volume": 16319551
         }
       ]
     },
@@ -534811,11 +534781,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "East Money Information Co.,Ltd.",
       "exchangeName": "SHZ",
       "timezone": "Asia/Shanghai",
-      "lastMarketTime": "2026-12-09T07:04:13.000Z",
-      "price": 18.26,
-      "previousClose": 18.33,
+      "lastMarketTime": "2026-12-10T02:26:49.000Z",
+      "price": 18.37,
+      "previousClose": 18.26,
       "history": [
-        27.54,
         28,
         27.65,
         27.91,
@@ -535300,10 +535269,10 @@ window.MARKET_SNAPSHOT = {
         18.08,
         18.24,
         18.33,
-        18.26
+        18.26,
+        18.37
       ],
       "volumeHistory": [
-        574058500,
         1389798910,
         647546909,
         657822981,
@@ -535788,17 +535757,10 @@ window.MARKET_SNAPSHOT = {
         214574085,
         178847297,
         130263602,
-        127784386
+        127784386,
+        44879595
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 27.57,
-          "high": 28.14,
-          "low": 27.2,
-          "close": 27.54,
-          "volume": 574058500
-        },
         {
           "date": "2024-12-10",
           "open": 30,
@@ -539673,11 +539635,19 @@ window.MARKET_SNAPSHOT = {
         },
         {
           "date": "2026-12-09",
-          "open": 18.53,
+          "open": 18.22,
           "high": 18.39,
           "low": 18.11,
           "close": 18.26,
           "volume": 127784386
+        },
+        {
+          "date": "2026-12-10",
+          "open": 18.53,
+          "high": 18.44,
+          "low": 18.23,
+          "close": 18.37,
+          "volume": 44879595
         }
       ]
     },
@@ -539692,11 +539662,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Zijin Mining Group Company Limited",
       "exchangeName": "SHH",
       "timezone": "Asia/Shanghai",
-      "lastMarketTime": "2026-12-09T07:00:01.000Z",
-      "price": 24.8,
-      "previousClose": 24.85,
+      "lastMarketTime": "2026-12-10T02:26:50.000Z",
+      "price": 24.87,
+      "previousClose": 24.8,
       "history": [
-        15.88,
         16.06,
         16.12,
         16.24,
@@ -540181,10 +540150,10 @@ window.MARKET_SNAPSHOT = {
         24.05,
         24.35,
         24.85,
-        24.8
+        24.8,
+        24.87
       ],
       "volumeHistory": [
-        138620472,
         191717269,
         146859489,
         100504477,
@@ -540669,17 +540638,10 @@ window.MARKET_SNAPSHOT = {
         238345620,
         166560674,
         238050545,
-        155721253
+        155721253,
+        63648335
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 15.74,
-          "high": 16.05,
-          "low": 15.67,
-          "close": 15.88,
-          "volume": 138620472
-        },
         {
           "date": "2024-12-10",
           "open": 16.38,
@@ -544559,6 +544521,14 @@ window.MARKET_SNAPSHOT = {
           "low": 24.37,
           "close": 24.8,
           "volume": 155721253
+        },
+        {
+          "date": "2026-12-10",
+          "open": 24.8,
+          "high": 25.08,
+          "low": 24.68,
+          "close": 24.87,
+          "volume": 63648335
         }
       ]
     },
@@ -544573,11 +544543,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "PetroChina Company Limited",
       "exchangeName": "SHH",
       "timezone": "Asia/Shanghai",
-      "lastMarketTime": "2026-12-09T07:00:01.000Z",
-      "price": 12.82,
-      "previousClose": 12.54,
+      "lastMarketTime": "2026-12-10T02:26:51.000Z",
+      "price": 12.39,
+      "previousClose": 12.82,
       "history": [
-        8.43,
         8.36,
         8.45,
         8.45,
@@ -545062,10 +545031,10 @@ window.MARKET_SNAPSHOT = {
         12.46,
         12.66,
         12.54,
-        12.82
+        12.82,
+        12.39
       ],
       "volumeHistory": [
-        212659243,
         191423022,
         150390914,
         139217788,
@@ -545550,17 +545519,10 @@ window.MARKET_SNAPSHOT = {
         115646286,
         111445214,
         98109852,
-        118386823
+        118386823,
+        64723573
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 8.29,
-          "high": 8.48,
-          "low": 8.24,
-          "close": 8.43,
-          "volume": 212659243
-        },
         {
           "date": "2024-12-10",
           "open": 8.53,
@@ -549440,6 +549402,14 @@ window.MARKET_SNAPSHOT = {
           "low": 12.5,
           "close": 12.82,
           "volume": 118386823
+        },
+        {
+          "date": "2026-12-10",
+          "open": 12.78,
+          "high": 12.83,
+          "low": 12.38,
+          "close": 12.39,
+          "volume": 64723573
         }
       ]
     },
@@ -549454,11 +549424,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "CNOOC Limited",
       "exchangeName": "SHH",
       "timezone": "Asia/Shanghai",
-      "lastMarketTime": "2026-12-09T07:00:01.000Z",
-      "price": 30.4,
-      "previousClose": 30.03,
+      "lastMarketTime": "2026-12-10T02:26:49.000Z",
+      "price": 29.93,
+      "previousClose": 30.4,
       "history": [
-        27.24,
         27.03,
         27.23,
         27.36,
@@ -549943,10 +549912,10 @@ window.MARKET_SNAPSHOT = {
         29.96,
         30.24,
         30.03,
-        30.4
+        30.4,
+        29.93
       ],
       "volumeHistory": [
-        45304283,
         45039227,
         29989915,
         26600615,
@@ -550431,17 +550400,10 @@ window.MARKET_SNAPSHOT = {
         41231822,
         26893796,
         29077864,
-        30914192
+        30914192,
+        14078100
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 26.9,
-          "high": 27.4,
-          "low": 26.71,
-          "close": 27.24,
-          "volume": 45304283
-        },
         {
           "date": "2024-12-10",
           "open": 27.5,
@@ -554321,6 +554283,14 @@ window.MARKET_SNAPSHOT = {
           "low": 29.92,
           "close": 30.4,
           "volume": 30914192
+        },
+        {
+          "date": "2026-12-10",
+          "open": 30.24,
+          "high": 30.29,
+          "low": 29.85,
+          "close": 29.93,
+          "volume": 14078100
         }
       ]
     },
@@ -554335,11 +554305,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "LONGi Green Energy Technology Co., Ltd.",
       "exchangeName": "SHH",
       "timezone": "Asia/Shanghai",
-      "lastMarketTime": "2026-12-09T07:00:00.000Z",
-      "price": 10.7,
-      "previousClose": 10.82,
+      "lastMarketTime": "2026-12-10T02:26:49.000Z",
+      "price": 10.79,
+      "previousClose": 10.7,
       "history": [
-        17.63,
         17.62,
         17.69,
         17.78,
@@ -554824,10 +554793,10 @@ window.MARKET_SNAPSHOT = {
         10.76,
         10.76,
         10.82,
-        10.7
+        10.7,
+        10.79
       ],
       "volumeHistory": [
-        71200924,
         93592783,
         55553522,
         61791364,
@@ -555312,17 +555281,10 @@ window.MARKET_SNAPSHOT = {
         71022045,
         50462319,
         54439642,
-        49488283
+        49488283,
+        24767961
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 17.86,
-          "high": 17.9,
-          "low": 17.55,
-          "close": 17.63,
-          "volume": 71200924
-        },
         {
           "date": "2024-12-10",
           "open": 18.16,
@@ -559202,6 +559164,14 @@ window.MARKET_SNAPSHOT = {
           "low": 10.67,
           "close": 10.7,
           "volume": 49488283
+        },
+        {
+          "date": "2026-12-10",
+          "open": 10.75,
+          "high": 10.83,
+          "low": 10.64,
+          "close": 10.79,
+          "volume": 24767961
         }
       ]
     },
@@ -559216,11 +559186,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Jiangsu Hengrui Pharmaceuticals Co.,Ltd",
       "exchangeName": "SHH",
       "timezone": "Asia/Shanghai",
-      "lastMarketTime": "2026-12-09T07:00:01.000Z",
-      "price": 48.75,
-      "previousClose": 48.8,
+      "lastMarketTime": "2026-12-10T02:26:49.000Z",
+      "price": 49.14,
+      "previousClose": 48.75,
       "history": [
-        49.38,
         48.13,
         48.15,
         48.04,
@@ -559705,10 +559674,10 @@ window.MARKET_SNAPSHOT = {
         47.81,
         48.83,
         48.8,
-        48.75
+        48.75,
+        49.14
       ],
       "volumeHistory": [
-        27661358,
         102210021,
         42944859,
         36160892,
@@ -560193,17 +560162,10 @@ window.MARKET_SNAPSHOT = {
         38063230,
         50081537,
         33631276,
-        25439182
+        25439182,
+        13358174
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 49.98,
-          "high": 50.09,
-          "low": 49.06,
-          "close": 49.38,
-          "volume": 27661358
-        },
         {
           "date": "2024-12-10",
           "open": 50.25,
@@ -564083,6 +564045,14 @@ window.MARKET_SNAPSHOT = {
           "low": 48.33,
           "close": 48.75,
           "volume": 25439182
+        },
+        {
+          "date": "2026-12-10",
+          "open": 48.75,
+          "high": 49.25,
+          "low": 48.23,
+          "close": 49.14,
+          "volume": 13358174
         }
       ]
     },
@@ -564097,11 +564067,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Shenzhen Mindray Bio-Medical Electronics Co., Ltd.",
       "exchangeName": "SHZ",
       "timezone": "Asia/Shanghai",
-      "lastMarketTime": "2026-12-09T07:04:37.000Z",
-      "price": 186.38,
-      "previousClose": 188.21,
+      "lastMarketTime": "2026-12-10T02:26:49.000Z",
+      "price": 186.65,
+      "previousClose": 186.38,
       "history": [
-        259.85,
         262.98,
         262.3,
         269.28,
@@ -564586,10 +564555,10 @@ window.MARKET_SNAPSHOT = {
         184,
         188.6,
         188.21,
-        186.38
+        186.38,
+        186.65
       ],
       "volumeHistory": [
-        4453386,
         8825207,
         5435368,
         7819952,
@@ -565074,17 +565043,10 @@ window.MARKET_SNAPSHOT = {
         11567443,
         13553836,
         7594708,
-        6383723
+        6383723,
+        2362815
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 262.81,
-          "high": 263.52,
-          "low": 258.18,
-          "close": 259.85,
-          "volume": 4453386
-        },
         {
           "date": "2024-12-10",
           "open": 270,
@@ -568959,11 +568921,19 @@ window.MARKET_SNAPSHOT = {
         },
         {
           "date": "2026-12-09",
-          "open": 177.48,
+          "open": 188.6,
           "high": 188.6,
           "low": 184.7,
           "close": 186.38,
           "volume": 6383723
+        },
+        {
+          "date": "2026-12-10",
+          "open": 177.48,
+          "high": 187.99,
+          "low": 184.35,
+          "close": 186.65,
+          "volume": 2362815
         }
       ]
     },
@@ -568978,11 +568948,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "CITIC Securities Company Limited",
       "exchangeName": "SHH",
       "timezone": "Asia/Shanghai",
-      "lastMarketTime": "2026-12-09T07:00:01.000Z",
-      "price": 25.3,
-      "previousClose": 25.35,
+      "lastMarketTime": "2026-12-10T02:26:51.000Z",
+      "price": 25.54,
+      "previousClose": 25.3,
       "history": [
-        31.12,
         31.48,
         31.34,
         31.66,
@@ -569467,10 +569436,10 @@ window.MARKET_SNAPSHOT = {
         25.25,
         25.36,
         25.35,
-        25.3
+        25.3,
+        25.54
       ],
       "volumeHistory": [
-        125857170,
         306678393,
         131147987,
         169464117,
@@ -569955,17 +569924,10 @@ window.MARKET_SNAPSHOT = {
         90552823,
         67220307,
         60702418,
-        47013116
+        47013116,
+        27300600
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 31.15,
-          "high": 31.38,
-          "low": 30.75,
-          "close": 31.12,
-          "volume": 125857170
-        },
         {
           "date": "2024-12-10",
           "open": 33,
@@ -573845,6 +573807,14 @@ window.MARKET_SNAPSHOT = {
           "low": 25.17,
           "close": 25.3,
           "volume": 47013116
+        },
+        {
+          "date": "2026-12-10",
+          "open": 25.39,
+          "high": 25.58,
+          "low": 25.29,
+          "close": 25.54,
+          "volume": 27300600
         }
       ]
     },
@@ -573859,11 +573829,10 @@ window.MARKET_SNAPSHOT = {
       "longName": "Inner Mongolia Yili Industrial Group Co., Ltd.",
       "exchangeName": "SHH",
       "timezone": "Asia/Shanghai",
-      "lastMarketTime": "2026-12-09T07:00:00.000Z",
-      "price": 34.41,
-      "previousClose": 34.6,
+      "lastMarketTime": "2026-12-10T02:26:49.000Z",
+      "price": 34.69,
+      "previousClose": 34.41,
       "history": [
-        28.82,
         29.52,
         29.77,
         30.23,
@@ -574348,10 +574317,10 @@ window.MARKET_SNAPSHOT = {
         33.39,
         34.95,
         34.6,
-        34.41
+        34.41,
+        34.69
       ],
       "volumeHistory": [
-        52747886,
         80771890,
         47434251,
         68199214,
@@ -574836,17 +574805,10 @@ window.MARKET_SNAPSHOT = {
         75939263,
         120075351,
         62832037,
-        58775260
+        58775260,
+        18434006
       ],
       "ohlcv": [
-        {
-          "date": "2024-12-09",
-          "open": 29.22,
-          "high": 29.26,
-          "low": 28.58,
-          "close": 28.82,
-          "volume": 52747886
-        },
         {
           "date": "2024-12-10",
           "open": 29.5,
@@ -578726,6 +578688,14 @@ window.MARKET_SNAPSHOT = {
           "low": 34.27,
           "close": 34.41,
           "volume": 58775260
+        },
+        {
+          "date": "2026-12-10",
+          "open": 34.36,
+          "high": 34.8,
+          "low": 34.02,
+          "close": 34.69,
+          "volume": 18434006
         }
       ]
     }
@@ -578736,19 +578706,14 @@ window.MARKET_SNAPSHOT = {
       "method": "equal_weight_above_ma20",
       "sourceUrl": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "benchmarkCode": "SPY",
-      "generatedAt": "2026-12-09T10:36:32.641Z",
+      "generatedAt": "2026-12-10T02:42:02.077Z",
       "coverage": {
         "total": 503,
         "effective": 503,
-        "aboveMa20": 237,
+        "aboveMa20": 255,
         "missing": 0
       },
       "series": [
-        {
-          "value": 65.4,
-          "above": 327,
-          "effective": 500
-        },
         {
           "value": 65.2,
           "above": 326,
@@ -579943,10 +579908,14 @@ window.MARKET_SNAPSHOT = {
           "value": 47.1,
           "above": 237,
           "effective": 503
+        },
+        {
+          "value": 50.7,
+          "above": 255,
+          "effective": 503
         }
       ],
       "benchmarkSeries": [
-        39.7,
         39.7,
         38,
         37.4,
@@ -580185,14 +580154,15 @@ window.MARKET_SNAPSHOT = {
         72.9,
         65.3,
         60.6,
-        62.8
+        62.8,
+        63.1
       ],
       "sectorBreadth": [
         {
           "sector": "Industrials",
           "total": 83,
           "effective": 83,
-          "aboveMa20": 42,
+          "aboveMa20": 57,
           "missing": 0,
           "weightCovered": 0,
           "weightMissing": 0,
@@ -580204,14 +580174,14 @@ window.MARKET_SNAPSHOT = {
             "rule_infer": 0,
             "unknown": 0
           },
-          "breadth": 50.6,
+          "breadth": 68.7,
           "weightedBreadth": null
         },
         {
           "sector": "Financials",
           "total": 77,
           "effective": 77,
-          "aboveMa20": 24,
+          "aboveMa20": 22,
           "missing": 0,
           "weightCovered": 0,
           "weightMissing": 0,
@@ -580223,14 +580193,14 @@ window.MARKET_SNAPSHOT = {
             "rule_infer": 0,
             "unknown": 0
           },
-          "breadth": 31.2,
+          "breadth": 28.6,
           "weightedBreadth": null
         },
         {
           "sector": "Information Technology",
           "total": 76,
           "effective": 76,
-          "aboveMa20": 32,
+          "aboveMa20": 42,
           "missing": 0,
           "weightCovered": 0,
           "weightMissing": 0,
@@ -580242,14 +580212,14 @@ window.MARKET_SNAPSHOT = {
             "rule_infer": 0,
             "unknown": 0
           },
-          "breadth": 42.1,
+          "breadth": 55.3,
           "weightedBreadth": null
         },
         {
           "sector": "Health Care",
           "total": 59,
           "effective": 59,
-          "aboveMa20": 36,
+          "aboveMa20": 28,
           "missing": 0,
           "weightCovered": 0,
           "weightMissing": 0,
@@ -580261,14 +580231,14 @@ window.MARKET_SNAPSHOT = {
             "rule_infer": 0,
             "unknown": 0
           },
-          "breadth": 61,
+          "breadth": 47.5,
           "weightedBreadth": null
         },
         {
           "sector": "Consumer Discretionary",
           "total": 48,
           "effective": 48,
-          "aboveMa20": 24,
+          "aboveMa20": 25,
           "missing": 0,
           "weightCovered": 0,
           "weightMissing": 0,
@@ -580280,14 +580250,14 @@ window.MARKET_SNAPSHOT = {
             "rule_infer": 0,
             "unknown": 0
           },
-          "breadth": 50,
+          "breadth": 52.1,
           "weightedBreadth": null
         },
         {
           "sector": "Consumer Staples",
           "total": 33,
           "effective": 33,
-          "aboveMa20": 20,
+          "aboveMa20": 15,
           "missing": 0,
           "weightCovered": 0,
           "weightMissing": 0,
@@ -580299,14 +580269,14 @@ window.MARKET_SNAPSHOT = {
             "rule_infer": 0,
             "unknown": 0
           },
-          "breadth": 60.6,
+          "breadth": 45.5,
           "weightedBreadth": null
         },
         {
           "sector": "Real Estate",
           "total": 30,
           "effective": 30,
-          "aboveMa20": 17,
+          "aboveMa20": 20,
           "missing": 0,
           "weightCovered": 0,
           "weightMissing": 0,
@@ -580318,14 +580288,14 @@ window.MARKET_SNAPSHOT = {
             "rule_infer": 0,
             "unknown": 0
           },
-          "breadth": 56.7,
+          "breadth": 66.7,
           "weightedBreadth": null
         },
         {
           "sector": "Utilities",
           "total": 30,
           "effective": 30,
-          "aboveMa20": 13,
+          "aboveMa20": 10,
           "missing": 0,
           "weightCovered": 0,
           "weightMissing": 0,
@@ -580337,14 +580307,14 @@ window.MARKET_SNAPSHOT = {
             "rule_infer": 0,
             "unknown": 0
           },
-          "breadth": 43.3,
+          "breadth": 33.3,
           "weightedBreadth": null
         },
         {
           "sector": "Materials",
           "total": 24,
           "effective": 24,
-          "aboveMa20": 6,
+          "aboveMa20": 12,
           "missing": 0,
           "weightCovered": 0,
           "weightMissing": 0,
@@ -580356,14 +580326,14 @@ window.MARKET_SNAPSHOT = {
             "rule_infer": 0,
             "unknown": 0
           },
-          "breadth": 25,
+          "breadth": 50,
           "weightedBreadth": null
         },
         {
           "sector": "Communication Services",
           "total": 22,
           "effective": 22,
-          "aboveMa20": 17,
+          "aboveMa20": 16,
           "missing": 0,
           "weightCovered": 0,
           "weightMissing": 0,
@@ -580375,14 +580345,14 @@ window.MARKET_SNAPSHOT = {
             "rule_infer": 0,
             "unknown": 0
           },
-          "breadth": 77.3,
+          "breadth": 72.7,
           "weightedBreadth": null
         },
         {
           "sector": "Energy",
           "total": 21,
           "effective": 21,
-          "aboveMa20": 8,
+          "aboveMa20": 12,
           "missing": 0,
           "weightCovered": 0,
           "weightMissing": 0,
@@ -580394,14 +580364,14 @@ window.MARKET_SNAPSHOT = {
             "rule_infer": 0,
             "unknown": 0
           },
-          "breadth": 38.1,
+          "breadth": 57.1,
           "weightedBreadth": null
         }
       ],
       "divergence": {
         "type": "neutral",
         "label": "宽度同步",
-        "detail": "近21个交易日宽度变化 -12.7 个百分点，未触发背离或修复。"
+        "detail": "近21个交易日宽度变化 -18.5 个百分点，未触发背离或修复。"
       },
       "samples": [
         {
@@ -580411,10 +580381,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "MMM",
-          "price": 191.49,
-          "ma20": 186.96,
+          "price": 192.73,
+          "ma20": 187.13,
           "status": "MA20上方",
-          "weight": 0.15813865786421633
+          "weight": 0.15772229534011895
         },
         {
           "symbol": "AOS",
@@ -580423,10 +580393,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "AOS",
-          "price": 65.19,
-          "ma20": 65.11,
+          "price": 65.47,
+          "ma20": 65.16,
           "status": "MA20上方",
-          "weight": 0.01146836145479905
+          "weight": 0.011268814578860156
         },
         {
           "symbol": "ABT",
@@ -580435,10 +580405,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ABT",
-          "price": 107.67,
-          "ma20": 106.05,
-          "status": "MA20上方",
-          "weight": 0.29609688986720334
+          "price": 105.08,
+          "ma20": 105.78,
+          "status": "MA20下方",
+          "weight": 0.2980084588601135
         },
         {
           "symbol": "ABBV",
@@ -580447,10 +580417,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ABBV",
-          "price": 290.91,
-          "ma20": 290.71,
+          "price": 291.54,
+          "ma20": 290.59,
           "status": "MA20上方",
-          "weight": 0.8212842762056697
+          "weight": 0.8217200741032589
         },
         {
           "symbol": "ACN",
@@ -580459,10 +580429,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ACN",
-          "price": 251.95,
-          "ma20": 240.57,
+          "price": 243.7,
+          "ma20": 239.83,
           "status": "MA20上方",
-          "weight": 0.2437112034771976
+          "weight": 0.24646308216426674
         },
         {
           "symbol": "ADBE",
@@ -580471,10 +580441,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ADBE",
-          "price": 220.58,
-          "ma20": 228.55,
+          "price": 208.1,
+          "ma20": 227.12,
           "status": "MA20下方",
-          "weight": 0.13712502616552089
+          "weight": 0.14007159582537082
         },
         {
           "symbol": "AMD",
@@ -580483,10 +580453,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "AMD",
-          "price": 418.96,
-          "ma20": 473.73,
+          "price": 437.85,
+          "ma20": 469.86,
           "status": "MA20下方",
-          "weight": 1.124272410021014
+          "weight": 1.093519189330362
         },
         {
           "symbol": "AFL",
@@ -580495,10 +580465,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "AFL",
-          "price": 125.01,
-          "ma20": 125.84,
+          "price": 124.53,
+          "ma20": 125.74,
           "status": "MA20下方",
-          "weight": 0.08955408638383343
+          "weight": 0.08922005485232601
         },
         {
           "symbol": "A",
@@ -580507,10 +580477,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "A",
-          "price": 184.04,
-          "ma20": 178.41,
+          "price": 182.74,
+          "ma20": 178.65,
           "status": "MA20上方",
-          "weight": 0.08370460039613474
+          "weight": 0.08289532112481914
         },
         {
           "symbol": "APD",
@@ -580519,10 +580489,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "APD",
-          "price": 310.55,
-          "ma20": 312.84,
+          "price": 309.02,
+          "ma20": 312.68,
           "status": "MA20下方",
-          "weight": 0.11214890413028356
+          "weight": 0.11037703113389273
         },
         {
           "symbol": "ABNB",
@@ -580531,10 +580501,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ABNB",
-          "price": 185.76,
-          "ma20": 180.23,
+          "price": 189.58,
+          "ma20": 180.37,
           "status": "MA20上方",
-          "weight": 0.124059436191969
+          "weight": 0.12452746979849395
         },
         {
           "symbol": "AKAM",
@@ -580543,10 +580513,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "AKAM",
-          "price": 113.62,
-          "ma20": 92.71,
+          "price": 113.8,
+          "ma20": 94.21,
           "status": "MA20上方",
-          "weight": 0.024491839941980804
+          "weight": 0.025830340882693772
         },
         {
           "symbol": "ALB",
@@ -580555,10 +580525,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ALB",
-          "price": 79.71,
-          "ma20": 85.76,
+          "price": 81.84,
+          "ma20": 85.1,
           "status": "MA20下方",
-          "weight": 0.016023420563834902
+          "weight": 0.015056836776469702
         },
         {
           "symbol": "ARE",
@@ -580567,10 +580537,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ARE",
-          "price": 39.17,
-          "ma20": 42.09,
+          "price": 38.14,
+          "ma20": 41.77,
           "status": "MA20下方",
-          "weight": 0.009638517106573114
+          "weight": 0.009817976008203456
         },
         {
           "symbol": "ALGN",
@@ -580579,10 +580549,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ALGN",
-          "price": 155.02,
-          "ma20": 162.49,
+          "price": 153.87,
+          "ma20": 161.47,
           "status": "MA20下方",
-          "weight": 0.016576885813270912
+          "weight": 0.016375325180349145
         },
         {
           "symbol": "ALLE",
@@ -580591,10 +580561,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ALLE",
-          "price": 188.11,
-          "ma20": 189.88,
+          "price": 188.63,
+          "ma20": 189.83,
           "status": "MA20下方",
-          "weight": 0.0260720233352981
+          "weight": 0.025624797063077586
         },
         {
           "symbol": "LNT",
@@ -580603,10 +580573,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "LNT",
-          "price": 72.47,
-          "ma20": 72.8,
+          "price": 72.49,
+          "ma20": 72.76,
           "status": "MA20下方",
-          "weight": 0.030330296730868272
+          "weight": 0.029855991788835207
         },
         {
           "symbol": "ALL",
@@ -580615,10 +580585,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ALL",
-          "price": 266.73,
-          "ma20": 266.84,
+          "price": 265.14,
+          "ma20": 267.05,
           "status": "MA20下方",
-          "weight": 0.10864964014381313
+          "weight": 0.10765984210384459
         },
         {
           "symbol": "GOOGL",
@@ -580627,10 +580597,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "GOOGL",
-          "price": 284.55,
-          "ma20": 285.25,
+          "price": 282.54,
+          "ma20": 285.01,
           "status": "MA20下方",
-          "weight": 2.71253419014032
+          "weight": 2.669588089383365
         },
         {
           "symbol": "GOOG",
@@ -580639,10 +580609,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "GOOG",
-          "price": 280.06,
-          "ma20": 282.32,
+          "price": 278.59,
+          "ma20": 282,
           "status": "MA20下方",
-          "weight": 2.168636269345829
+          "weight": 2.1285105280145986
         },
         {
           "symbol": "MO",
@@ -580651,10 +580621,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "MO",
-          "price": 78.95,
-          "ma20": 76.91,
+          "price": 78.56,
+          "ma20": 77.02,
           "status": "MA20上方",
-          "weight": 0.21273920790640355
+          "weight": 0.21100526930130642
         },
         {
           "symbol": "AMZN",
@@ -580663,10 +580633,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "AMZN",
-          "price": 259.43,
-          "ma20": 258.83,
-          "status": "MA20上方",
-          "weight": 4.025062992015693
+          "price": 257.55,
+          "ma20": 258.17,
+          "status": "MA20下方",
+          "weight": 4.071324748165703
         },
         {
           "symbol": "AMCR",
@@ -580675,10 +580645,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "AMCR",
-          "price": 43.95,
-          "ma20": 44.29,
+          "price": 43.86,
+          "ma20": 44.22,
           "status": "MA20下方",
-          "weight": 0.03308859908811186
+          "weight": 0.0323636263881527
         },
         {
           "symbol": "AEE",
@@ -580687,10 +580657,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "AEE",
-          "price": 111.82,
-          "ma20": 113.47,
+          "price": 110.55,
+          "ma20": 113.31,
           "status": "MA20下方",
-          "weight": 0.05018887051769727
+          "weight": 0.04962228866646214
         },
         {
           "symbol": "AEP",
@@ -580699,10 +580669,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "AEP",
-          "price": 126.19,
-          "ma20": 127.83,
+          "price": 127.67,
+          "ma20": 127.82,
           "status": "MA20下方",
-          "weight": 0.11205565726760684
+          "weight": 0.10963707338327446
         },
         {
           "symbol": "AXP",
@@ -580711,10 +580681,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "AXP",
-          "price": 309.88,
-          "ma20": 314.19,
+          "price": 311.72,
+          "ma20": 313.6,
           "status": "MA20下方",
-          "weight": 0.261101242039187
+          "weight": 0.2610797543709242
         },
         {
           "symbol": "AIG",
@@ -580723,10 +580693,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "AIG",
-          "price": 79.28,
-          "ma20": 81.17,
+          "price": 78.79,
+          "ma20": 80.99,
           "status": "MA20下方",
-          "weight": 0.06642986709444451
+          "weight": 0.06630643090262486
         },
         {
           "symbol": "AMT",
@@ -580735,10 +580705,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "AMT",
-          "price": 186.76,
-          "ma20": 185.63,
+          "price": 190.65,
+          "ma20": 185.64,
           "status": "MA20上方",
-          "weight": 0.14117274212924039
+          "weight": 0.13895163267165725
         },
         {
           "symbol": "AWK",
@@ -580747,10 +580717,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "AWK",
-          "price": 157.53,
-          "ma20": 151.73,
+          "price": 157.17,
+          "ma20": 152.07,
           "status": "MA20上方",
-          "weight": 0.0507844472535034
+          "weight": 0.05007548772239637
         },
         {
           "symbol": "AMP",
@@ -580759,10 +580729,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "AMP",
-          "price": 494.81,
-          "ma20": 503.23,
+          "price": 490.1,
+          "ma20": 501.74,
           "status": "MA20下方",
-          "weight": 0.0697927700774307
+          "weight": 0.06972347157214667
         },
         {
           "symbol": "AME",
@@ -580771,10 +580741,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "AME",
-          "price": 235.65,
-          "ma20": 235.75,
-          "status": "MA20下方",
-          "weight": 0.08665240444204393
+          "price": 236.94,
+          "ma20": 235.69,
+          "status": "MA20上方",
+          "weight": 0.08618201693312091
         },
         {
           "symbol": "AMGN",
@@ -580783,10 +580753,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "AMGN",
-          "price": 481.12,
-          "ma20": 465.59,
+          "price": 481.92,
+          "ma20": 466.42,
           "status": "MA20上方",
-          "weight": 0.4182262162672081
+          "weight": 0.4161139376115749
         },
         {
           "symbol": "APH",
@@ -580795,10 +580765,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "APH",
-          "price": 76.95,
-          "ma20": 77.46,
+          "price": 77.32,
+          "ma20": 77.32,
           "status": "MA20下方",
-          "weight": 0.30153528753557457
+          "weight": 0.3032513302394942
         },
         {
           "symbol": "ADI",
@@ -580807,10 +580777,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ADI",
-          "price": 338.2,
-          "ma20": 365.89,
+          "price": 345.51,
+          "ma20": 363.51,
           "status": "MA20下方",
-          "weight": 0.2653444756181964
+          "weight": 0.26325551090051996
         },
         {
           "symbol": "AON",
@@ -580819,10 +580789,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "AON",
-          "price": 336.02,
-          "ma20": 337.67,
+          "price": 332.96,
+          "ma20": 337.5,
           "status": "MA20下方",
-          "weight": 0.11474978974085785
+          "weight": 0.11378805588674282
         },
         {
           "symbol": "APA",
@@ -580831,10 +580801,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "APA",
-          "price": 44.69,
-          "ma20": 45.99,
+          "price": 44.89,
+          "ma20": 45.98,
           "status": "MA20下方",
-          "weight": 0.02476656725782404
+          "weight": 0.024825682798520994
         },
         {
           "symbol": "APO",
@@ -580843,10 +580813,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "APO",
-          "price": 118.29,
-          "ma20": 120.21,
+          "price": 119.11,
+          "ma20": 120.03,
           "status": "MA20下方",
-          "weight": 0.0895560916927082
+          "weight": 0.0893864952135762
         },
         {
           "symbol": "AAPL",
@@ -580855,10 +580825,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "AAPL",
-          "price": 354.05,
-          "ma20": 351.69,
+          "price": 352.27,
+          "ma20": 351.88,
           "status": "MA20上方",
-          "weight": 8.192668352122094
+          "weight": 8.260724895499509
         },
         {
           "symbol": "AMAT",
@@ -580867,10 +580837,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "AMAT",
-          "price": 316.38,
-          "ma20": 340.94,
+          "price": 325.98,
+          "ma20": 338.61,
           "status": "MA20下方",
-          "weight": 0.39792647452792995
+          "weight": 0.401511302543818
         },
         {
           "symbol": "APP",
@@ -580879,10 +580849,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "APP",
-          "price": 433.38,
-          "ma20": 396.92,
+          "price": 437,
+          "ma20": 399,
           "status": "MA20上方",
-          "weight": 0.16942754417472364
+          "weight": 0.18783697154583695
         },
         {
           "symbol": "APTV",
@@ -580891,10 +580861,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "APTV",
-          "price": 36.36,
-          "ma20": 37.84,
+          "price": 36.8,
+          "ma20": 37.71,
           "status": "MA20下方",
-          "weight": 0.012082988624915489
+          "weight": 0.011887451343265949
         },
         {
           "symbol": "ACGL",
@@ -580903,10 +580873,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ACGL",
-          "price": 104.79,
-          "ma20": 108.12,
+          "price": 103.64,
+          "ma20": 107.84,
           "status": "MA20下方",
-          "weight": 0.057183387872888576
+          "weight": 0.05673711278351807
         },
         {
           "symbol": "ADM",
@@ -580915,10 +580885,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ADM",
-          "price": 64.34,
-          "ma20": 67.87,
+          "price": 63.76,
+          "ma20": 67.59,
           "status": "MA20下方",
-          "weight": 0.05029916250580952
+          "weight": 0.04973458577766708
         },
         {
           "symbol": "ARES",
@@ -580927,10 +580897,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ARES",
-          "price": 133.01,
-          "ma20": 133.32,
-          "status": "MA20下方",
-          "weight": 0.04750877520656963
+          "price": 134.47,
+          "ma20": 133.07,
+          "status": "MA20上方",
+          "weight": 0.047649067998146735
         },
         {
           "symbol": "ANET",
@@ -580939,10 +580909,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ANET",
-          "price": 193.62,
-          "ma20": 187.73,
+          "price": 195,
+          "ma20": 188.23,
           "status": "MA20上方",
-          "weight": 0.32167660987374597
+          "weight": 0.3241957441319944
         },
         {
           "symbol": "AJG",
@@ -580951,10 +580921,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "AJG",
-          "price": 289.47,
-          "ma20": 284.98,
-          "status": "MA20上方",
-          "weight": 0.11987435657032787
+          "price": 283.75,
+          "ma20": 285.04,
+          "status": "MA20下方",
+          "weight": 0.11866796696026469
         },
         {
           "symbol": "AIZ",
@@ -580963,10 +580933,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "AIZ",
-          "price": 314.42,
-          "ma20": 319.9,
+          "price": 313.22,
+          "ma20": 319.46,
           "status": "MA20下方",
-          "weight": 0.02511348569315893
+          "weight": 0.025002149687557332
         },
         {
           "symbol": "T",
@@ -580975,10 +580945,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "T",
-          "price": 22.89,
-          "ma20": 22.56,
-          "status": "MA20上方",
-          "weight": 0.25278923675327303
+          "price": 22.33,
+          "ma20": 22.58,
+          "status": "MA20下方",
+          "weight": 0.25059902487605584
         },
         {
           "symbol": "ATO",
@@ -580987,10 +580957,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ATO",
-          "price": 170.59,
-          "ma20": 172.55,
+          "price": 169.62,
+          "ma20": 172.27,
           "status": "MA20下方",
-          "weight": 0.046781850739466176
+          "weight": 0.046115009246864944
         },
         {
           "symbol": "ADSK",
@@ -580999,10 +580969,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ADSK",
-          "price": 240.1,
-          "ma20": 250.42,
+          "price": 237.44,
+          "ma20": 249.28,
           "status": "MA20下方",
-          "weight": 0.08042892834920096
+          "weight": 0.08081180865085602
         },
         {
           "symbol": "ADP",
@@ -581011,10 +580981,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ADP",
-          "price": 321.71,
-          "ma20": 311.56,
+          "price": 321.89,
+          "ma20": 312.38,
           "status": "MA20上方",
-          "weight": 0.20468488481089725
+          "weight": 0.2044419042124891
         },
         {
           "symbol": "AZO",
@@ -581023,10 +580993,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "AZO",
-          "price": 3018.95,
-          "ma20": 3251.14,
+          "price": 3080.5,
+          "ma20": 3244.3,
           "status": "MA20下方",
-          "weight": 0.08481453885831891
+          "weight": 0.07873030148245014
         },
         {
           "symbol": "AVY",
@@ -581035,10 +581005,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "AVY",
-          "price": 184.31,
-          "ma20": 186.78,
+          "price": 184.68,
+          "ma20": 186.56,
           "status": "MA20下方",
-          "weight": 0.02231808512173213
+          "weight": 0.022136568046274094
         },
         {
           "symbol": "AXON",
@@ -581047,10 +581017,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "AXON",
-          "price": 397.42,
-          "ma20": 332.81,
+          "price": 409.9,
+          "ma20": 338.18,
           "status": "MA20上方",
-          "weight": 0.049676514100194
+          "weight": 0.05164263401537247
         },
         {
           "symbol": "BKR",
@@ -581059,10 +581029,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "BKR",
-          "price": 48.16,
-          "ma20": 47.81,
+          "price": 48.72,
+          "ma20": 47.86,
           "status": "MA20上方",
-          "weight": 0.07624886199974676
+          "weight": 0.07664979696682288
         },
         {
           "symbol": "BALL",
@@ -581071,10 +581041,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "BALL",
-          "price": 66.02,
-          "ma20": 65.68,
-          "status": "MA20上方",
-          "weight": 0.028114430424249465
+          "price": 65.54,
+          "ma20": 65.62,
+          "status": "MA20下方",
+          "weight": 0.027740394425956393
         },
         {
           "symbol": "BAC",
@@ -581083,10 +581053,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "BAC",
-          "price": 46.54,
-          "ma20": 48.72,
+          "price": 46.44,
+          "ma20": 48.51,
           "status": "MA20下方",
-          "weight": 0.48633252158095874
+          "weight": 0.4840155890849771
         },
         {
           "symbol": "BAX",
@@ -581095,10 +581065,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "BAX",
-          "price": 26.24,
-          "ma20": 26.21,
-          "status": "MA20上方",
-          "weight": 0.022559724841141687
+          "price": 25.91,
+          "ma20": 26.19,
+          "status": "MA20下方",
+          "weight": 0.02183677486546804
         },
         {
           "symbol": "BDX",
@@ -581107,10 +581077,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "BDX",
-          "price": 214.56,
-          "ma20": 216.18,
+          "price": 211.51,
+          "ma20": 216.12,
           "status": "MA20下方",
-          "weight": 0.0960232128138355
+          "weight": 0.09324069249457437
         },
         {
           "symbol": "BRK.B",
@@ -581119,10 +581089,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "BRK-B",
-          "price": 577.37,
-          "ma20": 579.71,
+          "price": 571.49,
+          "ma20": 579.12,
           "status": "MA20下方",
-          "weight": 1.7242848890581415
+          "weight": 1.719313891922692
         },
         {
           "symbol": "BBY",
@@ -581131,10 +581101,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "BBY",
-          "price": 101.75,
-          "ma20": 102.2,
+          "price": 100.92,
+          "ma20": 102.04,
           "status": "MA20下方",
-          "weight": 0.03255217896411138
+          "weight": 0.032103939318491266
         },
         {
           "symbol": "BIIB",
@@ -581143,10 +581113,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "BIIB",
-          "price": 300.06,
-          "ma20": 264.68,
+          "price": 302.15,
+          "ma20": 267.12,
           "status": "MA20上方",
-          "weight": 0.06979577804074286
+          "weight": 0.07065694130903774
         },
         {
           "symbol": "BLK",
@@ -581155,10 +581125,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "BLK",
-          "price": 1135.08,
-          "ma20": 1167.14,
+          "price": 1139.51,
+          "ma20": 1163.01,
           "status": "MA20下方",
-          "weight": 0.2611513747610562
+          "weight": 0.26147078895458425
         },
         {
           "symbol": "BX",
@@ -581167,10 +581137,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "BX",
-          "price": 120.23,
-          "ma20": 119.3,
-          "status": "MA20上方",
-          "weight": 0.14422482223663752
+          "price": 118.93,
+          "ma20": 119.12,
+          "status": "MA20下方",
+          "weight": 0.14435392584283782
         },
         {
           "symbol": "XYZ",
@@ -581179,10 +581149,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "XYZ",
-          "price": 77.84,
-          "ma20": 78.58,
+          "price": 77.52,
+          "ma20": 78.18,
           "status": "MA20下方",
-          "weight": 0.06768619310448676
+          "weight": 0.06733816061182027
         },
         {
           "symbol": "BE",
@@ -581191,10 +581161,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "BE",
-          "price": 188.74,
-          "ma20": 186.68,
+          "price": 193.59,
+          "ma20": 187.09,
           "status": "MA20上方",
-          "weight": 0.09242969931025097
+          "weight": 0.08891324310206968
         },
         {
           "symbol": "BNY",
@@ -581203,10 +581173,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "BNY",
-          "price": 147.08,
-          "ma20": 148.38,
+          "price": 142.43,
+          "ma20": 147.95,
           "status": "MA20下方",
-          "weight": 0.15638702056210635
+          "weight": 0.15942379710542953
         },
         {
           "symbol": "BA",
@@ -581215,10 +581185,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "BA",
-          "price": 163.92,
-          "ma20": 167.33,
+          "price": 162.4,
+          "ma20": 166.78,
           "status": "MA20下方",
-          "weight": 0.20958285173751845
+          "weight": 0.20723128424259754
         },
         {
           "symbol": "BKNG",
@@ -581227,10 +581197,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "BKNG",
-          "price": 151.32,
-          "ma20": 151.99,
-          "status": "MA20下方",
-          "weight": 0.17937888946576058
+          "price": 155.42,
+          "ma20": 151.79,
+          "status": "MA20上方",
+          "weight": 0.1816816861379161
         },
         {
           "symbol": "BSX",
@@ -581239,10 +581209,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "BSX",
-          "price": 44.07,
-          "ma20": 44.05,
-          "status": "MA20上方",
-          "weight": 0.10274200019874619
+          "price": 43.87,
+          "ma20": 44.01,
+          "status": "MA20下方",
+          "weight": 0.10195073718240763
         },
         {
           "symbol": "BMY",
@@ -581251,10 +581221,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "BMY",
-          "price": 62.08,
-          "ma20": 61.93,
+          "price": 62.35,
+          "ma20": 61.91,
           "status": "MA20上方",
-          "weight": 0.21248252837043322
+          "weight": 0.20293892769734437
         },
         {
           "symbol": "AVGO",
@@ -581263,10 +581233,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "AVGO",
-          "price": 312.04,
-          "ma20": 329.33,
+          "price": 316.37,
+          "ma20": 328.55,
           "status": "MA20下方",
-          "weight": 2.3709809586998722
+          "weight": 2.3735277848721013
         },
         {
           "symbol": "BR",
@@ -581275,10 +581245,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "BR",
-          "price": 196.54,
-          "ma20": 186.63,
+          "price": 196.15,
+          "ma20": 186.79,
           "status": "MA20上方",
-          "weight": 0.03422460656566802
+          "weight": 0.03584684214106311
         },
         {
           "symbol": "BRO",
@@ -581287,10 +581257,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "BRO",
-          "price": 76,
-          "ma20": 74.25,
+          "price": 74.8,
+          "ma20": 74.39,
           "status": "MA20上方",
-          "weight": 0.03498461862920515
+          "weight": 0.034979547487560665
         },
         {
           "symbol": "BF.B",
@@ -581299,10 +581269,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "BF-B",
-          "price": 29.23,
-          "ma20": 29.81,
+          "price": 28.95,
+          "ma20": 29.72,
           "status": "MA20下方",
-          "weight": 0.008462403451521593
+          "weight": 0.00828090929858582
         },
         {
           "symbol": "BG",
@@ -581311,10 +581281,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "BG",
-          "price": 88.39,
-          "ma20": 93.16,
+          "price": 88.12,
+          "ma20": 92.59,
           "status": "MA20下方",
-          "weight": 0.022629910651758574
+          "weight": 0.022272928824165806
         },
         {
           "symbol": "BXP",
@@ -581323,10 +581293,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "BXP",
-          "price": 61.83,
-          "ma20": 63.05,
-          "status": "MA20下方",
-          "weight": 0.01623197268681079
+          "price": 63.26,
+          "ma20": 63.03,
+          "status": "MA20上方",
+          "weight": 0.015788773304859054
         },
         {
           "symbol": "CHRW",
@@ -581335,10 +581305,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CHRW",
-          "price": 145,
-          "ma20": 140.17,
+          "price": 146.51,
+          "ma20": 141.04,
           "status": "MA20上方",
-          "weight": 0.027363442250648795
+          "weight": 0.026866081203003635
         },
         {
           "symbol": "CDNS",
@@ -581347,10 +581317,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CDNS",
-          "price": 307,
-          "ma20": 307.38,
-          "status": "MA20下方",
-          "weight": 0.12841195910465328
+          "price": 311.87,
+          "ma20": 306.39,
+          "status": "MA20上方",
+          "weight": 0.13522677759910048
         },
         {
           "symbol": "CPT",
@@ -581359,10 +581329,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CPT",
-          "price": 98.05,
-          "ma20": 98.2,
+          "price": 96.92,
+          "ma20": 98.05,
           "status": "MA20下方",
-          "weight": 0.015917139193472193
+          "weight": 0.015805818402095516
         },
         {
           "symbol": "COF",
@@ -581371,10 +581341,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "COF",
-          "price": 176.17,
-          "ma20": 184.75,
+          "price": 173.66,
+          "ma20": 183.64,
           "status": "MA20下方",
-          "weight": 0.17502235593532678
+          "weight": 0.17264978990814725
         },
         {
           "symbol": "CAH",
@@ -581383,10 +581353,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CAH",
-          "price": 269.39,
-          "ma20": 275.41,
+          "price": 267.46,
+          "ma20": 274.94,
           "status": "MA20下方",
-          "weight": 0.09992754919300909
+          "weight": 0.09996347937519164
         },
         {
           "symbol": "CCL",
@@ -581395,10 +581365,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CCL",
-          "price": 29.01,
-          "ma20": 28.82,
+          "price": 29.8,
+          "ma20": 28.77,
           "status": "MA20上方",
-          "weight": 0.058181029038085724
+          "weight": 0.05910638129938662
         },
         {
           "symbol": "CARR",
@@ -581407,10 +581377,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CARR",
-          "price": 53.56,
-          "ma20": 53.41,
+          "price": 54.17,
+          "ma20": 53.47,
           "status": "MA20上方",
-          "weight": 0.07132783402106573
+          "weight": 0.07061884050345035
         },
         {
           "symbol": "CVNA",
@@ -581419,10 +581389,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CVNA",
-          "price": 77.5,
-          "ma20": 71,
+          "price": 75.94,
+          "ma20": 71.15,
           "status": "MA20上方",
-          "weight": 0.08598764455005829
+          "weight": 0.08904759857440414
         },
         {
           "symbol": "CASY",
@@ -581431,10 +581401,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CASY",
-          "price": 720.5,
-          "ma20": 703.22,
+          "price": 737.91,
+          "ma20": 705.19,
           "status": "MA20上方",
-          "weight": 0.042856458617107525
+          "weight": 0.042770159577403474
         },
         {
           "symbol": "CAT",
@@ -581443,10 +581413,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CAT",
-          "price": 563.4,
-          "ma20": 569.54,
-          "status": "MA20下方",
-          "weight": 0.4161447056551987
+          "price": 574.87,
+          "ma20": 569.05,
+          "status": "MA20上方",
+          "weight": 0.4139472049569866
         },
         {
           "symbol": "CBOE",
@@ -581455,10 +581425,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CBOE",
-          "price": 388.74,
-          "ma20": 366.3,
+          "price": 383.82,
+          "ma20": 367.25,
           "status": "MA20上方",
-          "weight": 0.06415484417602005
+          "weight": 0.06471923155407645
         },
         {
           "symbol": "CBRE",
@@ -581467,10 +581437,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CBRE",
-          "price": 138.83,
-          "ma20": 134.12,
+          "price": 140.47,
+          "ma20": 134.41,
           "status": "MA20上方",
-          "weight": 0.06244030508809328
+          "weight": 0.06308189956659727
         },
         {
           "symbol": "CDW",
@@ -581479,10 +581449,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CDW",
-          "price": 184.17,
-          "ma20": 172.6,
+          "price": 183.67,
+          "ma20": 173.32,
           "status": "MA20上方",
-          "weight": 0.03672221876919175
+          "weight": 0.03657276275278077
         },
         {
           "symbol": "COR",
@@ -581491,10 +581461,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "COR",
-          "price": 363.36,
-          "ma20": 350.68,
+          "price": 359.64,
+          "ma20": 351.23,
           "status": "MA20上方",
-          "weight": 0.10975055471606086
+          "weight": 0.11090041588433003
         },
         {
           "symbol": "CNC",
@@ -581503,10 +581473,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CNC",
-          "price": 61.53,
-          "ma20": 66.7,
+          "price": 64.36,
+          "ma20": 66.4,
           "status": "MA20下方",
-          "weight": 0.049741686638623966
+          "weight": 0.04861963588784659
         },
         {
           "symbol": "CNP",
@@ -581515,10 +581485,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CNP",
-          "price": 41.4,
-          "ma20": 40.65,
+          "price": 41.73,
+          "ma20": 40.68,
           "status": "MA20上方",
-          "weight": 0.04409273153840209
+          "weight": 0.04343090775851113
         },
         {
           "symbol": "CF",
@@ -581527,10 +581497,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CF",
-          "price": 116.58,
-          "ma20": 119.24,
+          "price": 117.16,
+          "ma20": 118.98,
           "status": "MA20下方",
-          "weight": 0.028643831967188258
+          "weight": 0.028221667759691857
         },
         {
           "symbol": "CRL",
@@ -581539,10 +581509,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CRL",
-          "price": 341.69,
-          "ma20": 340.85,
+          "price": 341.34,
+          "ma20": 340.63,
           "status": "MA20上方",
-          "weight": 0.02617830470566082
+          "weight": 0.025877465563288703
         },
         {
           "symbol": "SCHW",
@@ -581551,10 +581521,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "SCHW",
-          "price": 94.17,
-          "ma20": 92.47,
+          "price": 93.41,
+          "ma20": 92.49,
           "status": "MA20上方",
-          "weight": 0.23799306522079622
+          "weight": 0.24457207902379782
         },
         {
           "symbol": "CHTR",
@@ -581563,10 +581533,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CHTR",
-          "price": 178.39,
-          "ma20": 143.7,
+          "price": 182.07,
+          "ma20": 146.1,
           "status": "MA20上方",
-          "weight": 0.028756129264175277
+          "weight": 0.03190441141554677
         },
         {
           "symbol": "CVX",
@@ -581575,10 +581545,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CVX",
-          "price": 212.45,
-          "ma20": 212.17,
+          "price": 212.37,
+          "ma20": 212.23,
           "status": "MA20上方",
-          "weight": 0.6731992343851037
+          "weight": 0.6713512342415063
         },
         {
           "symbol": "CMG",
@@ -581587,10 +581557,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CMG",
-          "price": 38.15,
-          "ma20": 36.95,
+          "price": 40.8,
+          "ma20": 37.2,
           "status": "MA20上方",
-          "weight": 0.07798144886754645
+          "weight": 0.07698368034210186
         },
         {
           "symbol": "CB",
@@ -581599,10 +581569,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CB",
-          "price": 378.93,
-          "ma20": 374.92,
-          "status": "MA20上方",
-          "weight": 0.21327161741265446
+          "price": 372.12,
+          "ma20": 375.07,
+          "status": "MA20下方",
+          "weight": 0.2125182723442373
         },
         {
           "symbol": "CHD",
@@ -581611,10 +581581,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CHD",
-          "price": 112.83,
-          "ma20": 112.33,
-          "status": "MA20上方",
-          "weight": 0.04326253366424807
+          "price": 112.03,
+          "ma20": 112.34,
+          "status": "MA20下方",
+          "weight": 0.04277216488296071
         },
         {
           "symbol": "CIEN",
@@ -581623,10 +581593,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CIEN",
-          "price": 263.74,
-          "ma20": 270.07,
+          "price": 264.25,
+          "ma20": 269.68,
           "status": "MA20下方",
-          "weight": 0.0614817674459541
+          "weight": 0.05968290664709056
         },
         {
           "symbol": "CI",
@@ -581635,10 +581605,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CI",
-          "price": 267.6,
-          "ma20": 279.95,
+          "price": 268.19,
+          "ma20": 278.2,
           "status": "MA20下方",
-          "weight": 0.11451216063919784
+          "weight": 0.11310825730284149
         },
         {
           "symbol": "CINF",
@@ -581647,10 +581617,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CINF",
-          "price": 187.26,
-          "ma20": 189.18,
+          "price": 185.53,
+          "ma20": 188.96,
           "status": "MA20下方",
-          "weight": 0.046138146590665605
+          "weight": 0.04597463785785877
         },
         {
           "symbol": "CTAS",
@@ -581659,10 +581629,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CTAS",
-          "price": 221.75,
-          "ma20": 223.78,
-          "status": "MA20下方",
-          "weight": 0.12176235487592209
+          "price": 224.02,
+          "ma20": 223.71,
+          "status": "MA20上方",
+          "weight": 0.12206796253255003
         },
         {
           "symbol": "CSCO",
@@ -581671,10 +581641,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CSCO",
-          "price": 117.01,
-          "ma20": 99.91,
+          "price": 120.57,
+          "ma20": 101.03,
           "status": "MA20上方",
-          "weight": 0.7007712287587282
+          "weight": 0.7375864767968494
         },
         {
           "symbol": "C",
@@ -581683,10 +581653,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "C",
-          "price": 113.36,
-          "ma20": 117.72,
+          "price": 112.55,
+          "ma20": 117.23,
           "status": "MA20下方",
-          "weight": 0.31040376603423675
+          "weight": 0.3038840041428006
         },
         {
           "symbol": "CFG",
@@ -581695,10 +581665,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CFG",
-          "price": 58.53,
-          "ma20": 61.81,
+          "price": 57.89,
+          "ma20": 61.47,
           "status": "MA20下方",
-          "weight": 0.03929603270995667
+          "weight": 0.03922878996333336
         },
         {
           "symbol": "CLX",
@@ -581707,10 +581677,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CLX",
-          "price": 113.39,
-          "ma20": 109.08,
+          "price": 114.94,
+          "ma20": 109.5,
           "status": "MA20上方",
-          "weight": 0.022270960363175076
+          "weight": 0.022110499074030086
         },
         {
           "symbol": "CME",
@@ -581719,10 +581689,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CME",
-          "price": 322.59,
-          "ma20": 314.55,
+          "price": 323.36,
+          "ma20": 315.26,
           "status": "MA20上方",
-          "weight": 0.18481728713413179
+          "weight": 0.18529725205760378
         },
         {
           "symbol": "CMS",
@@ -581731,10 +581701,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CMS",
-          "price": 70.71,
-          "ma20": 70.52,
-          "status": "MA20上方",
-          "weight": 0.03611761814344915
+          "price": 70.42,
+          "ma20": 70.55,
+          "status": "MA20下方",
+          "weight": 0.03546483143241059
         },
         {
           "symbol": "KO",
@@ -581743,10 +581713,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "KO",
-          "price": 97.05,
-          "ma20": 96.88,
-          "status": "MA20上方",
-          "weight": 0.599478064222002
+          "price": 96.08,
+          "ma20": 96.84,
+          "status": "MA20下方",
+          "weight": 0.60101915243274
         },
         {
           "symbol": "CTSH",
@@ -581755,10 +581725,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CTSH",
-          "price": 64.3,
-          "ma20": 62.3,
+          "price": 63.59,
+          "ma20": 62.23,
           "status": "MA20上方",
-          "weight": 0.04624442796102832
+          "weight": 0.04632656898315283
         },
         {
           "symbol": "COHR",
@@ -581767,10 +581737,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "COHR",
-          "price": 230.5,
-          "ma20": 225.68,
+          "price": 240.76,
+          "ma20": 226.99,
           "status": "MA20上方",
-          "weight": 0.07533143318954033
+          "weight": 0.07232234757431817
         },
         {
           "symbol": "COIN",
@@ -581779,10 +581749,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "COIN",
-          "price": 98.67,
-          "ma20": 110.62,
+          "price": 107.39,
+          "ma20": 109.38,
           "status": "MA20下方",
-          "weight": 0.03532953175566527
+          "weight": 0.03520313905719193
         },
         {
           "symbol": "CL",
@@ -581791,10 +581761,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CL",
-          "price": 99.05,
-          "ma20": 98.75,
+          "price": 99.47,
+          "ma20": 98.82,
           "status": "MA20上方",
-          "weight": 0.12644475109850573
+          "weight": 0.12630116256386487
         },
         {
           "symbol": "CMCSA",
@@ -581803,10 +581773,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CMCSA",
-          "price": 27.31,
-          "ma20": 25.28,
+          "price": 27.17,
+          "ma20": 25.4,
           "status": "MA20上方",
-          "weight": 0.14288828387160454
+          "weight": 0.1543593979206424
         },
         {
           "symbol": "FIX",
@@ -581815,10 +581785,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "FIX",
-          "price": 1137.95,
-          "ma20": 1138.72,
-          "status": "MA20下方",
-          "weight": 0.06444862192617358
+          "price": 1159.88,
+          "ma20": 1141.41,
+          "status": "MA20上方",
+          "weight": 0.0641015974424493
         },
         {
           "symbol": "COP",
@@ -581827,10 +581797,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "COP",
-          "price": 136.75,
-          "ma20": 137.34,
+          "price": 136.12,
+          "ma20": 137.36,
           "status": "MA20下方",
-          "weight": 0.26260321838638834
+          "weight": 0.26277423756678453
         },
         {
           "symbol": "ED",
@@ -581839,10 +581809,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ED",
-          "price": 119.95,
-          "ma20": 119.79,
-          "status": "MA20上方",
-          "weight": 0.07197554878761583
+          "price": 118.89,
+          "ma20": 119.77,
+          "status": "MA20下方",
+          "weight": 0.07092364694814947
         },
         {
           "symbol": "STZ",
@@ -581851,10 +581821,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "STZ",
-          "price": 146.05,
-          "ma20": 143.24,
+          "price": 145.15,
+          "ma20": 143.22,
           "status": "MA20上方",
-          "weight": 0.03535860873434941
+          "weight": 0.03510387643210899
         },
         {
           "symbol": "CEG",
@@ -581863,10 +581833,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CEG",
-          "price": 240.12,
-          "ma20": 256.11,
+          "price": 242.32,
+          "ma20": 254.84,
           "status": "MA20下方",
-          "weight": 0.12881001291629474
+          "weight": 0.12655784167519046
         },
         {
           "symbol": "COO",
@@ -581875,10 +581845,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "COO",
-          "price": 59.94,
-          "ma20": 60.98,
-          "status": "MA20下方",
-          "weight": 0.019419411143254767
+          "price": 61.13,
+          "ma20": 60.86,
+          "status": "MA20上方",
+          "weight": 0.018754620224003846
         },
         {
           "symbol": "CPRT",
@@ -581887,10 +581857,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CPRT",
-          "price": 29.68,
-          "ma20": 31.09,
+          "price": 30.58,
+          "ma20": 31.01,
           "status": "MA20下方",
-          "weight": 0.038541033918606464
+          "weight": 0.03979127817213668
         },
         {
           "symbol": "GLW",
@@ -581899,10 +581869,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "GLW",
-          "price": 106.85,
-          "ma20": 109.69,
+          "price": 108.51,
+          "ma20": 109.51,
           "status": "MA20下方",
-          "weight": 0.13640712558835388
+          "weight": 0.1354403426409456
         },
         {
           "symbol": "CPAY",
@@ -581911,10 +581881,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CPAY",
-          "price": 462.34,
-          "ma20": 454.73,
+          "price": 460.93,
+          "ma20": 454.8,
           "status": "MA20上方",
-          "weight": 0.04895159494196532
+          "weight": 0.04847926449884041
         },
         {
           "symbol": "CSGP",
@@ -581923,10 +581893,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CSGP",
-          "price": 34.59,
-          "ma20": 31.76,
+          "price": 33.68,
+          "ma20": 31.93,
           "status": "MA20上方",
-          "weight": 0.021436751871271524
+          "weight": 0.022200737824105487
         },
         {
           "symbol": "COST",
@@ -581935,10 +581905,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "COST",
-          "price": 1085.86,
-          "ma20": 1093.64,
+          "price": 1081.25,
+          "ma20": 1094.4,
           "status": "MA20下方",
-          "weight": 0.7816343064793165
+          "weight": 0.7702017690324345
         },
         {
           "symbol": "CRH",
@@ -581947,10 +581917,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CRH",
-          "price": 92.68,
-          "ma20": 94.03,
-          "status": "MA20下方",
-          "weight": 0.09991250937644831
+          "price": 95.81,
+          "ma20": 93.98,
+          "status": "MA20上方",
+          "weight": 0.09840635961000169
         },
         {
           "symbol": "CRWD",
@@ -581959,10 +581929,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CRWD",
-          "price": 257.23,
-          "ma20": 232.97,
+          "price": 246.37,
+          "ma20": 234,
           "status": "MA20上方",
-          "weight": 0.40142774382327523
+          "weight": 0.4186556624053653
         },
         {
           "symbol": "CCI",
@@ -581971,10 +581941,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CCI",
-          "price": 85.16,
-          "ma20": 85.25,
-          "status": "MA20下方",
-          "weight": 0.05870341199996283
+          "price": 87.26,
+          "ma20": 85.14,
+          "status": "MA20上方",
+          "weight": 0.057953330603978725
         },
         {
           "symbol": "CSX",
@@ -581983,10 +581953,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CSX",
-          "price": 50.78,
-          "ma20": 51.34,
+          "price": 49.7,
+          "ma20": 51.27,
           "status": "MA20下方",
-          "weight": 0.15364275536698613
+          "weight": 0.15024751887554005
         },
         {
           "symbol": "CMI",
@@ -581995,10 +581965,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CMI",
-          "price": 437,
-          "ma20": 437.27,
-          "status": "MA20下方",
-          "weight": 0.09523011315386469
+          "price": 441.97,
+          "ma20": 436.66,
+          "status": "MA20上方",
+          "weight": 0.09606917598304883
         },
         {
           "symbol": "CVS",
@@ -582007,10 +581977,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CVS",
-          "price": 83.31,
-          "ma20": 84.22,
+          "price": 83.76,
+          "ma20": 83.96,
           "status": "MA20下方",
-          "weight": 0.17219186245859153
+          "weight": 0.17043091930907103
         },
         {
           "symbol": "DHR",
@@ -582019,10 +581989,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "DHR",
-          "price": 235.62,
-          "ma20": 229.61,
+          "price": 230.65,
+          "ma20": 229.33,
           "status": "MA20上方",
-          "weight": 0.23459807729581372
+          "weight": 0.2358028778220262
         },
         {
           "symbol": "DRI",
@@ -582031,10 +582001,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "DRI",
-          "price": 239.6,
-          "ma20": 236.38,
-          "status": "MA20上方",
-          "weight": 0.04349916011147072
+          "price": 233.89,
+          "ma20": 236.64,
+          "status": "MA20下方",
+          "weight": 0.04352014385580791
         },
         {
           "symbol": "DDOG",
@@ -582043,10 +582013,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "DDOG",
-          "price": 188.88,
-          "ma20": 175.16,
+          "price": 184.83,
+          "ma20": 175.48,
           "status": "MA20上方",
-          "weight": 0.09400486943138135
+          "weight": 0.10118571311232398
         },
         {
           "symbol": "DVA",
@@ -582055,10 +582025,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "DVA",
-          "price": 159.78,
-          "ma20": 166.14,
+          "price": 161.08,
+          "ma20": 165.23,
           "status": "MA20下方",
-          "weight": 0.008678976809996554
+          "weight": 0.008647880215559112
         },
         {
           "symbol": "DECK",
@@ -582067,10 +582037,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "DECK",
-          "price": 75.75,
-          "ma20": 82.64,
+          "price": 78.42,
+          "ma20": 82.07,
           "status": "MA20下方",
-          "weight": 0.01643751684647453
+          "weight": 0.016307144791403293
         },
         {
           "symbol": "DE",
@@ -582079,10 +582049,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "DE",
-          "price": 652.69,
-          "ma20": 653.17,
-          "status": "MA20下方",
-          "weight": 0.2665075547655619
+          "price": 663.88,
+          "ma20": 651.98,
+          "status": "MA20上方",
+          "weight": 0.261815701510428
         },
         {
           "symbol": "DELL",
@@ -582091,10 +582061,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "DELL",
-          "price": 341.99,
-          "ma20": 333.05,
+          "price": 354.01,
+          "ma20": 334.03,
           "status": "MA20上方",
-          "weight": 0.16234379057460516
+          "weight": 0.16536551747150527
         },
         {
           "symbol": "DAL",
@@ -582103,10 +582073,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "DAL",
-          "price": 79.44,
-          "ma20": 84.45,
+          "price": 82.14,
+          "ma20": 83.95,
           "status": "MA20下方",
-          "weight": 0.07690259269292118
+          "weight": 0.0754255579241333
         },
         {
           "symbol": "DVN",
@@ -582115,10 +582085,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "DVN",
-          "price": 43.38,
+          "price": 43.45,
           "ma20": 43.45,
-          "status": "MA20下方",
-          "weight": 0.07638622565766838
+          "status": "MA20上方",
+          "weight": 0.07614445996640064
         },
         {
           "symbol": "DXCM",
@@ -582127,10 +582097,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "DXCM",
-          "price": 78.05,
-          "ma20": 80.92,
+          "price": 77.86,
+          "ma20": 80.82,
           "status": "MA20下方",
-          "weight": 0.04605392361792534
+          "weight": 0.046928160650322154
         },
         {
           "symbol": "FANG",
@@ -582139,10 +582109,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "FANG",
-          "price": 181.09,
-          "ma20": 180.09,
+          "price": 182.25,
+          "ma20": 180.3,
           "status": "MA20上方",
-          "weight": 0.0591907020565315
+          "weight": 0.05920965453558402
         },
         {
           "symbol": "DLR",
@@ -582151,10 +582121,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "DLR",
-          "price": 166.61,
-          "ma20": 172.04,
+          "price": 170.56,
+          "ma20": 171.53,
           "status": "MA20下方",
-          "weight": 0.09400988270356826
+          "weight": 0.09367985441160799
         },
         {
           "symbol": "DG",
@@ -582163,10 +582133,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "DG",
-          "price": 136.71,
-          "ma20": 135.81,
-          "status": "MA20上方",
-          "weight": 0.0495882805097042
+          "price": 134.67,
+          "ma20": 135.68,
+          "status": "MA20下方",
+          "weight": 0.048344909026505935
         },
         {
           "symbol": "DLTR",
@@ -582175,10 +582145,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "DLTR",
-          "price": 149.9,
-          "ma20": 144.78,
+          "price": 145.84,
+          "ma20": 145.03,
           "status": "MA20上方",
-          "weight": 0.046380788964512545
+          "weight": 0.04607690844127756
         },
         {
           "symbol": "D",
@@ -582187,10 +582157,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "D",
-          "price": 67.79,
-          "ma20": 67.97,
+          "price": 67.25,
+          "ma20": 67.91,
           "status": "MA20下方",
-          "weight": 0.09703288583228126
+          "weight": 0.095124677065593
         },
         {
           "symbol": "DPZ",
@@ -582199,10 +582169,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "DPZ",
-          "price": 363.31,
-          "ma20": 350.47,
+          "price": 369.92,
+          "ma20": 352.47,
           "status": "MA20上方",
-          "weight": 0.01930911915514252
+          "weight": 0.019220853766060076
         },
         {
           "symbol": "DASH",
@@ -582211,10 +582181,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "DASH",
-          "price": 174.04,
-          "ma20": 169.06,
+          "price": 172.5,
+          "ma20": 168.77,
           "status": "MA20上方",
-          "weight": 0.1092071160109987
+          "weight": 0.10474513047640918
         },
         {
           "symbol": "DOV",
@@ -582223,10 +582193,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "DOV",
-          "price": 206.36,
-          "ma20": 206.69,
-          "status": "MA20下方",
-          "weight": 0.04495401170011501
+          "price": 207.62,
+          "ma20": 206.47,
+          "status": "MA20上方",
+          "weight": 0.04460802212060578
         },
         {
           "symbol": "DOW",
@@ -582235,10 +582205,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "DOW",
-          "price": 28.36,
-          "ma20": 30.26,
+          "price": 28.21,
+          "ma20": 30.1,
           "status": "MA20下方",
-          "weight": 0.033304169792149445
+          "weight": 0.032672443443966276
         },
         {
           "symbol": "DHI",
@@ -582247,10 +582217,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "DHI",
-          "price": 144.98,
-          "ma20": 147.96,
-          "status": "MA20下方",
-          "weight": 0.0607327845812282
+          "price": 148.31,
+          "ma20": 147.89,
+          "status": "MA20上方",
+          "weight": 0.05881160138247365
         },
         {
           "symbol": "DTE",
@@ -582259,10 +582229,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "DTE",
-          "price": 136.62,
-          "ma20": 137.97,
+          "price": 137,
+          "ma20": 137.87,
           "status": "MA20下方",
-          "weight": 0.04629055006514798
+          "weight": 0.04558961919087041
         },
         {
           "symbol": "DUK",
@@ -582271,10 +582241,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "DUK",
-          "price": 130.67,
-          "ma20": 130.39,
-          "status": "MA20上方",
-          "weight": 0.16557133520854447
+          "price": 129.78,
+          "ma20": 130.43,
+          "status": "MA20下方",
+          "weight": 0.16301128874731596
         },
         {
           "symbol": "DD",
@@ -582283,10 +582253,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "DD",
-          "price": 155.98,
-          "ma20": 154.13,
+          "price": 159.39,
+          "ma20": 154.25,
           "status": "MA20上方",
-          "weight": 0.033954892522011705
+          "weight": 0.03347556831963734
         },
         {
           "symbol": "ETN",
@@ -582295,10 +582265,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ETN",
-          "price": 329.02,
-          "ma20": 338.52,
+          "price": 336.56,
+          "ma20": 337.64,
           "status": "MA20下方",
-          "weight": 0.20464578128783928
+          "weight": 0.20417419592059874
         },
         {
           "symbol": "EBAY",
@@ -582307,10 +582277,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "EBAY",
-          "price": 108.15,
-          "ma20": 115.09,
+          "price": 106.58,
+          "ma20": 114.24,
           "status": "MA20下方",
-          "weight": 0.07049362552916216
+          "weight": 0.0692802990439986
         },
         {
           "symbol": "ECHO",
@@ -582319,10 +582289,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ECHO",
-          "price": 94.93,
-          "ma20": 93.85,
+          "price": 96.43,
+          "ma20": 93.46,
           "status": "MA20上方",
-          "weight": 0.02059351948943152
+          "weight": 0.021022620809232218
         },
         {
           "symbol": "ECL",
@@ -582331,10 +582301,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ECL",
-          "price": 309.57,
-          "ma20": 306.87,
+          "price": 309.81,
+          "ma20": 307.05,
           "status": "MA20上方",
-          "weight": 0.1252114861405233
+          "weight": 0.12469892342363723
         },
         {
           "symbol": "EIX",
@@ -582343,10 +582313,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "EIX",
-          "price": 63.45,
-          "ma20": 62.46,
+          "price": 63.73,
+          "ma20": 62.64,
           "status": "MA20上方",
-          "weight": 0.03961387416660742
+          "weight": 0.0391606095743875
         },
         {
           "symbol": "EW",
@@ -582355,10 +582325,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "EW",
-          "price": 107.05,
-          "ma20": 105.57,
+          "price": 106.31,
+          "ma20": 105.68,
           "status": "MA20上方",
-          "weight": 0.10011604822723727
+          "weight": 0.09887259315205792
         },
         {
           "symbol": "ELV",
@@ -582367,10 +582337,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ELV",
-          "price": 383.02,
-          "ma20": 401.65,
+          "price": 387.73,
+          "ma20": 399.55,
           "status": "MA20下方",
-          "weight": 0.133755104601473
+          "weight": 0.13266399709695914
         },
         {
           "symbol": "EME",
@@ -582379,10 +582349,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "EME",
-          "price": 648.67,
-          "ma20": 651.35,
-          "status": "MA20下方",
-          "weight": 0.04620833240128249
+          "price": 667.05,
+          "ma20": 652.44,
+          "status": "MA20上方",
+          "weight": 0.045772101996578426
         },
         {
           "symbol": "EMR",
@@ -582391,10 +582361,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "EMR",
-          "price": 161.98,
-          "ma20": 162.77,
+          "price": 161.46,
+          "ma20": 162.46,
           "status": "MA20下方",
-          "weight": 0.14596543033993625
+          "weight": 0.1442807321899989
         },
         {
           "symbol": "ETR",
@@ -582403,10 +582373,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ETR",
-          "price": 106.31,
-          "ma20": 108.6,
+          "price": 107.02,
+          "ma20": 108.37,
           "status": "MA20下方",
-          "weight": 0.0804961061965057
+          "weight": 0.07935094355241316
         },
         {
           "symbol": "EOG",
@@ -582415,10 +582385,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "EOG",
-          "price": 149.72,
-          "ma20": 151.14,
+          "price": 150.11,
+          "ma20": 151.07,
           "status": "MA20下方",
-          "weight": 0.1261198910607933
+          "weight": 0.12561133745217737
         },
         {
           "symbol": "EQT",
@@ -582427,10 +582397,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "EQT",
-          "price": 50.46,
-          "ma20": 51.05,
-          "status": "MA20下方",
-          "weight": 0.050633046433458416
+          "price": 51.11,
+          "ma20": 51.01,
+          "status": "MA20上方",
+          "weight": 0.05062293613952045
         },
         {
           "symbol": "EFX",
@@ -582439,10 +582409,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "EFX",
-          "price": 182.81,
-          "ma20": 182.21,
-          "status": "MA20上方",
-          "weight": 0.034342919789279336
+          "price": 180.27,
+          "ma20": 181.81,
+          "status": "MA20下方",
+          "weight": 0.03435389215370456
         },
         {
           "symbol": "EQIX",
@@ -582451,10 +582421,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "EQIX",
-          "price": 993.56,
-          "ma20": 1016.33,
-          "status": "MA20下方",
-          "weight": 0.15956142451086433
+          "price": 1015.58,
+          "ma20": 1014.61,
+          "status": "MA20上方",
+          "weight": 0.15654919158913874
         },
         {
           "symbol": "ERIE",
@@ -582463,10 +582433,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ERIE",
-          "price": 275.38,
-          "ma20": 274.62,
-          "status": "MA20上方",
-          "weight": 0.0113079367448176
+          "price": 274.45,
+          "ma20": 274.73,
+          "status": "MA20下方",
+          "weight": 0.011216676634372149
         },
         {
           "symbol": "ESS",
@@ -582475,10 +582445,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ESS",
-          "price": 274.27,
-          "ma20": 274.19,
-          "status": "MA20上方",
-          "weight": 0.0284021922477787
+          "price": 269.07,
+          "ma20": 273.85,
+          "status": "MA20下方",
+          "weight": 0.028258765912500636
         },
         {
           "symbol": "EL",
@@ -582487,10 +582457,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "EL",
-          "price": 115.18,
-          "ma20": 110.39,
+          "price": 112.42,
+          "ma20": 110.34,
           "status": "MA20上方",
-          "weight": 0.04507031961485156
+          "weight": 0.045543497163054086
         },
         {
           "symbol": "EG",
@@ -582499,10 +582469,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "EG",
-          "price": 414.03,
-          "ma20": 424.19,
+          "price": 412.79,
+          "ma20": 423.71,
           "status": "MA20下方",
-          "weight": 0.023839111903243768
+          "weight": 0.0236265100752968
         },
         {
           "symbol": "EVRG",
@@ -582511,10 +582481,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "EVRG",
-          "price": 86.37,
-          "ma20": 87.55,
+          "price": 85.46,
+          "ma20": 87.4,
           "status": "MA20下方",
-          "weight": 0.032367690547632715
+          "weight": 0.031940506915576934
         },
         {
           "symbol": "P",
@@ -582523,10 +582493,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "P",
-          "price": 112.43,
-          "ma20": 105.07,
+          "price": 113.28,
+          "ma20": 105.63,
           "status": "MA20上方",
-          "weight": 0.057803028315191934
+          "weight": 0.0597761533555018
         },
         {
           "symbol": "ES",
@@ -582535,10 +582505,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ES",
-          "price": 71.47,
-          "ma20": 71.73,
+          "price": 71.18,
+          "ma20": 71.81,
           "status": "MA20下方",
-          "weight": 0.04368164321907462
+          "weight": 0.04305190500819444
         },
         {
           "symbol": "EXC",
@@ -582547,10 +582517,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "EXC",
-          "price": 45.35,
-          "ma20": 45.96,
+          "price": 45.16,
+          "ma20": 45.95,
           "status": "MA20下方",
-          "weight": 0.07624986465418415
+          "weight": 0.07487911215978782
         },
         {
           "symbol": "EXE",
@@ -582559,10 +582529,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "EXE",
-          "price": 83.82,
-          "ma20": 85.48,
+          "price": 84.79,
+          "ma20": 85.32,
           "status": "MA20下方",
-          "weight": 0.030889777906928585
+          "weight": 0.03084561008132875
         },
         {
           "symbol": "EXPE",
@@ -582571,10 +582541,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "EXPE",
-          "price": 251.76,
-          "ma20": 249.21,
+          "price": 259.61,
+          "ma20": 249.5,
           "status": "MA20上方",
-          "weight": 0.04695230199382147
+          "weight": 0.04622730635806989
         },
         {
           "symbol": "EXPD",
@@ -582583,10 +582553,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "EXPD",
-          "price": 205.71,
-          "ma20": 198.21,
+          "price": 203.9,
+          "ma20": 198.94,
           "status": "MA20上方",
-          "weight": 0.04315524963944798
+          "weight": 0.04256662106334452
         },
         {
           "symbol": "EXR",
@@ -582595,10 +582565,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "EXR",
-          "price": 160.99,
-          "ma20": 158.89,
+          "price": 159.76,
+          "ma20": 158.93,
           "status": "MA20上方",
-          "weight": 0.05487928797577997
+          "weight": 0.05454731911502172
         },
         {
           "symbol": "XOM",
@@ -582607,10 +582577,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "XOM",
-          "price": 162.74,
-          "ma20": 162.69,
+          "price": 163.31,
+          "ma20": 162.63,
           "status": "MA20上方",
-          "weight": 1.0711216982952843
+          "weight": 1.0698966898661795
         },
         {
           "symbol": "FFIV",
@@ -582619,10 +582589,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "FFIV",
-          "price": 412.53,
-          "ma20": 334.25,
+          "price": 401.31,
+          "ma20": 338.45,
           "status": "MA20上方",
-          "weight": 0.035958196087905084
+          "weight": 0.037290662142269504
         },
         {
           "symbol": "FDS",
@@ -582631,10 +582601,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "FDS",
-          "price": 338.01,
-          "ma20": 324.32,
+          "price": 330.46,
+          "ma20": 324.54,
           "status": "MA20上方",
-          "weight": 0.01873359550808406
+          "weight": 0.01923990416885377
         },
         {
           "symbol": "FICO",
@@ -582643,10 +582613,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "FICO",
-          "price": 644.11,
-          "ma20": 693.84,
+          "price": 643.17,
+          "ma20": 689.46,
           "status": "MA20下方",
-          "weight": 0.022648961086068873
+          "weight": 0.022227809449128107
         },
         {
           "symbol": "FAST",
@@ -582655,10 +582625,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "FAST",
-          "price": 52.89,
-          "ma20": 53.6,
+          "price": 53.44,
+          "ma20": 53.53,
           "status": "MA20下方",
-          "weight": 0.09758033515509297
+          "weight": 0.09684021596980419
         },
         {
           "symbol": "FRT",
@@ -582667,10 +582637,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "FRT",
-          "price": 112.09,
-          "ma20": 112.55,
+          "price": 111.9,
+          "ma20": 112.46,
           "status": "MA20下方",
-          "weight": 0.01425774609960155
+          "weight": 0.01418252355351694
         },
         {
           "symbol": "FDX",
@@ -582679,10 +582649,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "FDX",
-          "price": 308.09,
-          "ma20": 316.92,
+          "price": 307.16,
+          "ma20": 316.31,
           "status": "MA20下方",
-          "weight": 0.10936754072098014
+          "weight": 0.10847399616008041
         },
         {
           "symbol": "FDXF",
@@ -582691,10 +582661,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "FDXF",
-          "price": 122.93,
-          "ma20": 126.76,
+          "price": 123.12,
+          "ma20": 126.42,
           "status": "MA20下方",
-          "weight": 0.023826077395557775
+          "weight": 0.023519226227984934
         },
         {
           "symbol": "FERG",
@@ -582703,10 +582673,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "FERG",
-          "price": 258.29,
-          "ma20": 255.32,
+          "price": 259.82,
+          "ma20": 255.34,
           "status": "MA20上方",
-          "weight": 0.07877555118195463
+          "weight": 0.07992245563622404
         },
         {
           "symbol": "FIS",
@@ -582715,10 +582685,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "FIS",
-          "price": 25.19,
-          "ma20": 27.26,
+          "price": 24.7,
+          "ma20": 27.08,
           "status": "MA20下方",
-          "weight": 0.02147485273989212
+          "weight": 0.020883252073004656
         },
         {
           "symbol": "FITB",
@@ -582727,10 +582697,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "FITB",
-          "price": 49.25,
-          "ma20": 51.58,
+          "price": 48.86,
+          "ma20": 51.31,
           "status": "MA20下方",
-          "weight": 0.07202467885504764
+          "weight": 0.0714209627263428
         },
         {
           "symbol": "FSLR",
@@ -582739,10 +582709,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "FSLR",
-          "price": 145.04,
-          "ma20": 155.07,
+          "price": 146.32,
+          "ma20": 153.34,
           "status": "MA20下方",
-          "weight": 0.025458398819619053
+          "weight": 0.02497608071531333
         },
         {
           "symbol": "FE",
@@ -582751,10 +582721,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "FE",
-          "price": 46.7,
+          "price": 46.42,
           "ma20": 47.1,
           "status": "MA20下方",
-          "weight": 0.03945846272881289
+          "weight": 0.03899517186591594
         },
         {
           "symbol": "FISV",
@@ -582763,10 +582733,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "FISV",
-          "price": 52.33,
-          "ma20": 58.88,
+          "price": 51.58,
+          "ma20": 58.29,
           "status": "MA20下方",
-          "weight": 0.046560264108804296
+          "weight": 0.044322266078700344
         },
         {
           "symbol": "FLEX",
@@ -582775,10 +582745,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "FLEX",
-          "price": 69.98,
-          "ma20": 73.88,
+          "price": 71.66,
+          "ma20": 73.66,
           "status": "MA20下方",
-          "weight": 0.04121711861198456
+          "weight": 0.04127420163170908
         },
         {
           "symbol": "F",
@@ -582787,10 +582757,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "F",
-          "price": 11.79,
-          "ma20": 11.82,
+          "price": 11.52,
+          "ma20": 11.78,
           "status": "MA20下方",
-          "weight": 0.07638722831210577
+          "weight": 0.07401482546462121
         },
         {
           "symbol": "FTNT",
@@ -582799,10 +582769,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "FTNT",
-          "price": 184.56,
-          "ma20": 140.78,
+          "price": 175.81,
+          "ma20": 143.39,
           "status": "MA20上方",
-          "weight": 0.16679256831327827
+          "weight": 0.18193335198534863
         },
         {
           "symbol": "FTV",
@@ -582811,10 +582781,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "FTV",
-          "price": 66.23,
-          "ma20": 66.86,
-          "status": "MA20下方",
-          "weight": 0.032514078095490784
+          "price": 66.92,
+          "ma20": 66.82,
+          "status": "MA20上方",
+          "weight": 0.03179311695712045
         },
         {
           "symbol": "FOXA",
@@ -582824,9 +582794,9 @@ window.MARKET_SNAPSHOT = {
           "sectorMarket": "sp500",
           "sourceSymbol": "FOXA",
           "price": 71.03,
-          "ma20": 66.75,
+          "ma20": 66.93,
           "status": "MA20上方",
-          "weight": 0.03683351341174138
+          "weight": 0.0373036966283915
         },
         {
           "symbol": "FOX",
@@ -582835,10 +582805,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "FOX",
-          "price": 63.73,
-          "ma20": 59.74,
+          "price": 63.72,
+          "ma20": 59.91,
           "status": "MA20上方",
-          "weight": 0.01347768094731674
+          "weight": 0.013697239608667016
         },
         {
           "symbol": "BEN",
@@ -582847,10 +582817,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "BEN",
-          "price": 33.54,
-          "ma20": 34.44,
+          "price": 33.83,
+          "ma20": 34.31,
           "status": "MA20下方",
-          "weight": 0.015703573798309382
+          "weight": 0.015600274582479328
         },
         {
           "symbol": "FCX",
@@ -582859,10 +582829,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "FCX",
-          "price": 52.81,
-          "ma20": 53.27,
-          "status": "MA20下方",
-          "weight": 0.1211066188738729
+          "price": 53.89,
+          "ma20": 52.95,
+          "status": "MA20上方",
+          "weight": 0.12114852993455956
         },
         {
           "symbol": "GRMN",
@@ -582871,10 +582841,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "GRMN",
-          "price": 287.05,
-          "ma20": 283.78,
+          "price": 286.68,
+          "ma20": 283.68,
           "status": "MA20上方",
-          "weight": 0.0764223212174142
+          "weight": 0.07615348384140819
         },
         {
           "symbol": "IT",
@@ -582883,10 +582853,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "IT",
-          "price": 191.17,
-          "ma20": 184.41,
+          "price": 185.69,
+          "ma20": 184.25,
           "status": "MA20上方",
-          "weight": 0.018773701685579423
+          "weight": 0.019099532779847595
         },
         {
           "symbol": "GE",
@@ -582895,10 +582865,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "GE",
-          "price": 334.71,
-          "ma20": 329.11,
+          "price": 346.12,
+          "ma20": 329.52,
           "status": "MA20上方",
-          "weight": 0.5545330764118235
+          "weight": 0.555376392644603
         },
         {
           "symbol": "GEHC",
@@ -582907,10 +582877,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "GEHC",
-          "price": 82.74,
-          "ma20": 82.9,
+          "price": 80.53,
+          "ma20": 82.74,
           "status": "MA20下方",
-          "weight": 0.06115891271711643
+          "weight": 0.05977715600828042
         },
         {
           "symbol": "GEV",
@@ -582919,10 +582889,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "GEV",
-          "price": 739.55,
-          "ma20": 771.08,
+          "price": 741.49,
+          "ma20": 768.31,
           "status": "MA20下方",
-          "weight": 0.31283319773601836
+          "weight": 0.31480189024914534
         },
         {
           "symbol": "GEN",
@@ -582931,10 +582901,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "GEN",
-          "price": 32.81,
-          "ma20": 30.55,
+          "price": 32.66,
+          "ma20": 30.68,
           "status": "MA20上方",
-          "weight": 0.027317320146529125
+          "weight": 0.028272803051401254
         },
         {
           "symbol": "GNRC",
@@ -582943,10 +582913,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "GNRC",
-          "price": 212.68,
-          "ma20": 206.6,
+          "price": 221.83,
+          "ma20": 208.6,
           "status": "MA20上方",
-          "weight": 0.020203486913289114
+          "weight": 0.01989563908606834
         },
         {
           "symbol": "GD",
@@ -582955,10 +582925,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "GD",
-          "price": 376.93,
-          "ma20": 362.05,
+          "price": 379.42,
+          "ma20": 362.65,
           "status": "MA20上方",
-          "weight": 0.1517868420033882
+          "weight": 0.1528514081416046
         },
         {
           "symbol": "GIS",
@@ -582967,10 +582937,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "GIS",
-          "price": 32.72,
-          "ma20": 34.43,
+          "price": 32.05,
+          "ma20": 34.3,
           "status": "MA20下方",
-          "weight": 0.02855559837669846
+          "weight": 0.028008102717846747
         },
         {
           "symbol": "GM",
@@ -582979,10 +582949,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "GM",
-          "price": 83.71,
-          "ma20": 83.96,
+          "price": 83.08,
+          "ma20": 83.68,
           "status": "MA20下方",
-          "weight": 0.11875038094602032
+          "weight": 0.11728731408411107
         },
         {
           "symbol": "GPC",
@@ -582991,10 +582961,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "GPC",
-          "price": 124.22,
-          "ma20": 122.81,
+          "price": 126.62,
+          "ma20": 122.91,
           "status": "MA20上方",
-          "weight": 0.02765421203749018
+          "weight": 0.0274245588006925
         },
         {
           "symbol": "GILD",
@@ -583003,10 +582973,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "GILD",
-          "price": 171.72,
-          "ma20": 171.72,
+          "price": 171.57,
+          "ma20": 171.76,
           "status": "MA20下方",
-          "weight": 0.3453131855806381
+          "weight": 0.34043671384000906
         },
         {
           "symbol": "GPN",
@@ -583015,10 +582985,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "GPN",
-          "price": 93.29,
-          "ma20": 92.89,
-          "status": "MA20上方",
-          "weight": 0.03348966086306549
+          "price": 92.43,
+          "ma20": 92.43,
+          "status": "MA20下方",
+          "weight": 0.03316675126382375
         },
         {
           "symbol": "GL",
@@ -583027,10 +582997,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "GL",
-          "price": 154.84,
-          "ma20": 156.22,
+          "price": 154.47,
+          "ma20": 155.77,
           "status": "MA20下方",
-          "weight": 0.01894716090324687
+          "weight": 0.018823803265728318
         },
         {
           "symbol": "GDDY",
@@ -583039,10 +583009,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "GDDY",
-          "price": 100.4,
-          "ma20": 104.84,
+          "price": 102.1,
+          "ma20": 104.29,
           "status": "MA20下方",
-          "weight": 0.020449137250448213
+          "weight": 0.020337808961437796
         },
         {
           "symbol": "GS",
@@ -583051,10 +583021,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "GS",
-          "price": 806.23,
-          "ma20": 849.37,
+          "price": 816.21,
+          "ma20": 844.67,
           "status": "MA20下方",
-          "weight": 0.37504991088457496
+          "weight": 0.3754663939665005
         },
         {
           "symbol": "HAL",
@@ -583063,10 +583033,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "HAL",
-          "price": 31.54,
-          "ma20": 31.93,
+          "price": 31.47,
+          "ma20": 31.91,
           "status": "MA20下方",
-          "weight": 0.04168636088868031
+          "weight": 0.04181864209049732
         },
         {
           "symbol": "HIG",
@@ -583075,10 +583045,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "HIG",
-          "price": 134.66,
-          "ma20": 136.64,
+          "price": 133.37,
+          "ma20": 136.42,
           "status": "MA20下方",
-          "weight": 0.058265252010825996
+          "weight": 0.058142831979137076
         },
         {
           "symbol": "HAS",
@@ -583087,10 +583057,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "HAS",
-          "price": 117.08,
-          "ma20": 115.49,
+          "price": 120.2,
+          "ma20": 115.41,
           "status": "MA20上方",
-          "weight": 0.025852442013510998
+          "weight": 0.02641589010540526
         },
         {
           "symbol": "HCA",
@@ -583099,10 +583069,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "HCA",
-          "price": 466.82,
-          "ma20": 483.87,
+          "price": 476.05,
+          "ma20": 482.45,
           "status": "MA20下方",
-          "weight": 0.11241360490175296
+          "weight": 0.1099238320779585
         },
         {
           "symbol": "DOC",
@@ -583111,10 +583081,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "DOC",
-          "price": 20.13,
-          "ma20": 20.16,
-          "status": "MA20下方",
-          "weight": 0.02267703541031563
+          "price": 20.2,
+          "ma20": 20.14,
+          "status": "MA20上方",
+          "weight": 0.022347125129783357
         },
         {
           "symbol": "HSIC",
@@ -583123,10 +583093,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "HSIC",
-          "price": 85.98,
-          "ma20": 85.82,
+          "price": 86.18,
+          "ma20": 85.69,
           "status": "MA20上方",
-          "weight": 0.013353351797081112
+          "weight": 0.013346311136151574
         },
         {
           "symbol": "HSY",
@@ -583135,10 +583105,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "HSY",
-          "price": 183.56,
-          "ma20": 176.97,
+          "price": 178.28,
+          "ma20": 177.19,
           "status": "MA20上方",
-          "weight": 0.0426188295154475
+          "weight": 0.04274108264682363
         },
         {
           "symbol": "HPE",
@@ -583147,10 +583117,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "HPE",
-          "price": 47.18,
-          "ma20": 45.8,
+          "price": 47.15,
+          "ma20": 45.77,
           "status": "MA20上方",
-          "weight": 0.09376824298415871
+          "weight": 0.09977397800003329
         },
         {
           "symbol": "HLT",
@@ -583159,10 +583129,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "HLT",
-          "price": 375.16,
-          "ma20": 370.15,
+          "price": 371.97,
+          "ma20": 369.76,
           "status": "MA20上方",
-          "weight": 0.1336297727968
+          "weight": 0.13479964751541026
         },
         {
           "symbol": "HD",
@@ -583171,10 +583141,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "HD",
-          "price": 348.43,
-          "ma20": 350.07,
-          "status": "MA20下方",
-          "weight": 0.5639911157196675
+          "price": 350.62,
+          "ma20": 350.06,
+          "status": "MA20上方",
+          "weight": 0.5552951777695351
         },
         {
           "symbol": "HONA",
@@ -583183,10 +583153,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "HONA",
-          "price": 164.95,
-          "ma20": 162.91,
+          "price": 171.39,
+          "ma20": 163.15,
           "status": "MA20上方",
-          "weight": 0.0829957237089042
+          "weight": 0.08339363955579106
         },
         {
           "symbol": "HON",
@@ -583195,10 +583165,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "HON",
-          "price": 231.7,
-          "ma20": 226.13,
+          "price": 235.83,
+          "ma20": 226.51,
           "status": "MA20上方",
-          "weight": 0.11702581531371971
+          "weight": 0.11720409390348599
         },
         {
           "symbol": "HRL",
@@ -583207,10 +583177,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "HRL",
-          "price": 19.4,
-          "ma20": 22.04,
+          "price": 19.41,
+          "ma20": 21.9,
           "status": "MA20下方",
-          "weight": 0.009326691576546666
+          "weight": 0.00907601295202795
         },
         {
           "symbol": "HST",
@@ -583219,10 +583189,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "HST",
-          "price": 26.04,
-          "ma20": 25.35,
+          "price": 25.66,
+          "ma20": 25.33,
           "status": "MA20上方",
-          "weight": 0.028463354168459125
+          "weight": 0.028536500732177145
         },
         {
           "symbol": "HWM",
@@ -583231,10 +583201,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "HWM",
-          "price": 229.01,
-          "ma20": 220.55,
+          "price": 233.17,
+          "ma20": 221.26,
           "status": "MA20上方",
-          "weight": 0.145591440234792
+          "weight": 0.1458719421496618
         },
         {
           "symbol": "HPQ",
@@ -583243,10 +583213,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "HPQ",
-          "price": 31.19,
-          "ma20": 29.79,
+          "price": 31.11,
+          "ma20": 29.93,
           "status": "MA20上方",
-          "weight": 0.04606094219898703
+          "weight": 0.04532792681565174
         },
         {
           "symbol": "HUBB",
@@ -583255,10 +583225,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "HUBB",
-          "price": 433.18,
-          "ma20": 433.93,
-          "status": "MA20下方",
-          "weight": 0.037265657474253915
+          "price": 442.48,
+          "ma20": 434.17,
+          "status": "MA20上方",
+          "weight": 0.036735192502916486
         },
         {
           "symbol": "HUM",
@@ -583267,10 +583237,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "HUM",
-          "price": 421.05,
-          "ma20": 420.13,
+          "price": 424,
+          "ma20": 419.43,
           "status": "MA20上方",
-          "weight": 0.08227481516842505
+          "weight": 0.0806363444145983
         },
         {
           "symbol": "HBAN",
@@ -583279,10 +583249,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "HBAN",
-          "price": 14.03,
-          "ma20": 14.92,
+          "price": 14.02,
+          "ma20": 14.83,
           "status": "MA20下方",
-          "weight": 0.04545634157324443
+          "weight": 0.04514343870438649
         },
         {
           "symbol": "HII",
@@ -583291,10 +583261,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "HII",
-          "price": 306.52,
-          "ma20": 301.62,
+          "price": 307.98,
+          "ma20": 301.34,
           "status": "MA20上方",
-          "weight": 0.019377299656884634
+          "weight": 0.019284020891112856
         },
         {
           "symbol": "IBM",
@@ -583303,10 +583273,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "IBM",
-          "price": 286.19,
-          "ma20": 246.96,
+          "price": 283.59,
+          "ma20": 248.91,
           "status": "MA20上方",
-          "weight": 0.4059206383571933
+          "weight": 0.4312780582353564
         },
         {
           "symbol": "IEX",
@@ -583315,10 +583285,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "IEX",
-          "price": 232.38,
-          "ma20": 232.74,
-          "status": "MA20下方",
-          "weight": 0.027876801322589444
+          "price": 234.42,
+          "ma20": 232.61,
+          "status": "MA20上方",
+          "weight": 0.027589996509164064
         },
         {
           "symbol": "IDXX",
@@ -583327,10 +583297,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "IDXX",
-          "price": 722.32,
-          "ma20": 704.91,
+          "price": 719.47,
+          "ma20": 706.05,
           "status": "MA20上方",
-          "weight": 0.09074523985544572
+          "weight": 0.09080625154809581
         },
         {
           "symbol": "ITW",
@@ -583339,10 +583309,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ITW",
-          "price": 284.55,
-          "ma20": 284,
+          "price": 285.69,
+          "ma20": 283.89,
           "status": "MA20上方",
-          "weight": 0.11759432037971647
+          "weight": 0.11796209940411935
         },
         {
           "symbol": "ILMN",
@@ -583351,10 +583321,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ILMN",
-          "price": 215.36,
-          "ma20": 207.87,
+          "price": 211.94,
+          "ma20": 207.72,
           "status": "MA20上方",
-          "weight": 0.051505355793982556
+          "weight": 0.052011610237903
         },
         {
           "symbol": "INCY",
@@ -583363,10 +583333,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "INCY",
-          "price": 116.84,
-          "ma20": 119.41,
+          "price": 118.8,
+          "ma20": 119.34,
           "status": "MA20下方",
-          "weight": 0.03286400449413783
+          "weight": 0.031817180623807215
         },
         {
           "symbol": "IR",
@@ -583375,10 +583345,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "IR",
-          "price": 87.48,
-          "ma20": 84.77,
+          "price": 88.1,
+          "ma20": 84.89,
           "status": "MA20上方",
-          "weight": 0.04871095787699314
+          "weight": 0.04807720073461558
         },
         {
           "symbol": "PODD",
@@ -583387,10 +583357,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "PODD",
-          "price": 137.6,
-          "ma20": 140.19,
+          "price": 137.24,
+          "ma20": 139.65,
           "status": "MA20下方",
-          "weight": 0.014999710383265764
+          "weight": 0.015285441609994045
         },
         {
           "symbol": "INTC",
@@ -583399,10 +583369,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "INTC",
-          "price": 55.35,
-          "ma20": 57.75,
+          "price": 57.55,
+          "ma20": 57.72,
           "status": "MA20下方",
-          "weight": 0.44403353883103674
+          "weight": 0.43961511608954473
         },
         {
           "symbol": "IBKR",
@@ -583411,10 +583381,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "IBKR",
-          "price": 77.98,
-          "ma20": 77.16,
+          "price": 79.73,
+          "ma20": 77.26,
           "status": "MA20上方",
-          "weight": 0.0551670497993092
+          "weight": 0.0565135212138868
         },
         {
           "symbol": "ICE",
@@ -583423,10 +583393,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ICE",
-          "price": 181.1,
-          "ma20": 176.45,
+          "price": 184.09,
+          "ma20": 176.83,
           "status": "MA20上方",
-          "weight": 0.1606071930890559
+          "weight": 0.16261624355254142
         },
         {
           "symbol": "IFF",
@@ -583435,10 +583405,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "IFF",
-          "price": 82.44,
-          "ma20": 82.75,
-          "status": "MA20下方",
-          "weight": 0.03503374869663697
+          "price": 82.93,
+          "ma20": 82.74,
+          "status": "MA20上方",
+          "weight": 0.03383652331993894
         },
         {
           "symbol": "IP",
@@ -583447,10 +583417,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "IP",
-          "price": 30.75,
-          "ma20": 32.41,
+          "price": 31.21,
+          "ma20": 32.21,
           "status": "MA20下方",
-          "weight": 0.027291251131157143
+          "weight": 0.02605894571621812
         },
         {
           "symbol": "INTU",
@@ -583459,10 +583429,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "INTU",
-          "price": 283,
-          "ma20": 297.51,
+          "price": 284.44,
+          "ma20": 294.71,
           "status": "MA20下方",
-          "weight": 0.12017314759266833
+          "weight": 0.1236331035199689
         },
         {
           "symbol": "ISRG",
@@ -583471,10 +583441,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ISRG",
-          "price": 423.17,
-          "ma20": 426.78,
+          "price": 412.63,
+          "ma20": 424.91,
           "status": "MA20下方",
-          "weight": 0.23807829084797386
+          "weight": 0.23911463994979337
         },
         {
           "symbol": "IVZ",
@@ -583483,10 +583453,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "IVZ",
-          "price": 28.81,
-          "ma20": 28.63,
+          "price": 29,
+          "ma20": 28.64,
           "status": "MA20上方",
-          "weight": 0.02048021953800712
+          "weight": 0.020525305031038905
         },
         {
           "symbol": "INVH",
@@ -583495,10 +583465,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "INVH",
-          "price": 27.53,
+          "price": 27.08,
           "ma20": 27.16,
-          "status": "MA20上方",
-          "weight": 0.023807026961247483
+          "status": "MA20下方",
+          "weight": 0.023668621491998647
         },
         {
           "symbol": "IQV",
@@ -583507,10 +583477,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "IQV",
-          "price": 266.06,
-          "ma20": 259.54,
+          "price": 260.69,
+          "ma20": 258.82,
           "status": "MA20上方",
-          "weight": 0.0695661701745819
+          "weight": 0.06984278725280192
         },
         {
           "symbol": "IRM",
@@ -583519,10 +583489,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "IRM",
-          "price": 105.18,
-          "ma20": 108.11,
+          "price": 106.7,
+          "ma20": 107.91,
           "status": "MA20下方",
-          "weight": 0.050396419986235765
+          "weight": 0.05019079279193715
         },
         {
           "symbol": "JBHT",
@@ -583531,10 +583501,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "JBHT",
-          "price": 232.46,
-          "ma20": 229.93,
+          "price": 233.04,
+          "ma20": 230.27,
           "status": "MA20上方",
-          "weight": 0.02774645624572951
+          "weight": 0.027761450134307326
         },
         {
           "symbol": "JBL",
@@ -583543,10 +583513,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "JBL",
-          "price": 235.9,
-          "ma20": 245.11,
+          "price": 240.19,
+          "ma20": 244.63,
           "status": "MA20下方",
-          "weight": 0.03982844221620762
+          "weight": 0.039546630894154486
         },
         {
           "symbol": "JKHY",
@@ -583555,10 +583525,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "JKHY",
-          "price": 162.39,
-          "ma20": 175.32,
+          "price": 162.1,
+          "ma20": 174.66,
           "status": "MA20下方",
-          "weight": 0.019877624221139287
+          "weight": 0.01843377133484687
         },
         {
           "symbol": "J",
@@ -583567,10 +583537,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "J",
-          "price": 152.7,
-          "ma20": 153.72,
+          "price": 152.1,
+          "ma20": 153.47,
           "status": "MA20下方",
-          "weight": 0.028357072798096416
+          "weight": 0.02837707894037727
         },
         {
           "symbol": "JNJ",
@@ -583579,10 +583549,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "JNJ",
-          "price": 267.84,
-          "ma20": 273.54,
+          "price": 266.58,
+          "ma20": 272.82,
           "status": "MA20下方",
-          "weight": 1.0370545084762852
+          "weight": 1.0318430089593835
         },
         {
           "symbol": "JCI",
@@ -583591,10 +583561,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "JCI",
-          "price": 137.53,
-          "ma20": 139.37,
+          "price": 139.27,
+          "ma20": 139.27,
           "status": "MA20下方",
-          "weight": 0.13318760218991363
+          "weight": 0.13302595475003934
         },
         {
           "symbol": "JPM",
@@ -583603,10 +583573,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "JPM",
-          "price": 311.53,
-          "ma20": 325.38,
+          "price": 312.69,
+          "ma20": 323.91,
           "status": "MA20下方",
-          "weight": 1.3442608095097044
+          "weight": 1.3240441029257557
         },
         {
           "symbol": "KDP",
@@ -583615,10 +583585,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "KDP",
-          "price": 34.59,
-          "ma20": 35.38,
+          "price": 34.18,
+          "ma20": 35.21,
           "status": "MA20下方",
-          "weight": 0.07924679876752515
+          "weight": 0.07843852952387301
         },
         {
           "symbol": "KEY",
@@ -583627,10 +583597,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "KEY",
-          "price": 19.27,
-          "ma20": 20.26,
+          "price": 18.98,
+          "ma20": 20.14,
           "status": "MA20下方",
-          "weight": 0.027771522606664115
+          "weight": 0.02795797007891597
         },
         {
           "symbol": "KEYS",
@@ -583639,10 +583609,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "KEYS",
-          "price": 295.17,
-          "ma20": 288.68,
+          "price": 300.67,
+          "ma20": 289.14,
           "status": "MA20上方",
-          "weight": 0.07956865084192542
+          "weight": 0.08045887487278335
         },
         {
           "symbol": "KMB",
@@ -583651,10 +583621,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "KMB",
-          "price": 108.21,
-          "ma20": 108.55,
+          "price": 106.94,
+          "ma20": 108.36,
           "status": "MA20下方",
-          "weight": 0.10772519275254504
+          "weight": 0.10604557113027355
         },
         {
           "symbol": "KIM",
@@ -583663,10 +583633,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "KIM",
-          "price": 25.29,
-          "ma20": 25.54,
+          "price": 25.15,
+          "ma20": 25.51,
           "status": "MA20下方",
-          "weight": 0.02696839640231947
+          "weight": 0.026925237716941955
         },
         {
           "symbol": "KMI",
@@ -583675,10 +583645,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "KMI",
-          "price": 33.27,
-          "ma20": 31.95,
+          "price": 32.91,
+          "ma20": 32.04,
           "status": "MA20上方",
-          "weight": 0.10422091549388769
+          "weight": 0.10447842483729745
         },
         {
           "symbol": "KKR",
@@ -583687,10 +583657,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "KKR",
-          "price": 93.14,
-          "ma20": 95.12,
+          "price": 92.89,
+          "ma20": 94.73,
           "status": "MA20下方",
-          "weight": 0.10290041959985287
+          "weight": 0.1027408275719567
         },
         {
           "symbol": "KLAC",
@@ -583699,10 +583669,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "KLAC",
-          "price": 139.71,
-          "ma20": 145.27,
+          "price": 143.6,
+          "ma20": 144.8,
           "status": "MA20下方",
-          "weight": 0.29435928972721676
+          "weight": 0.2919744944384052
         },
         {
           "symbol": "KHC",
@@ -583711,10 +583681,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "KHC",
-          "price": 25.34,
-          "ma20": 25.27,
-          "status": "MA20上方",
-          "weight": 0.03572758556730674
+          "price": 24.63,
+          "ma20": 25.29,
+          "status": "MA20下方",
+          "weight": 0.035086831334872524
         },
         {
           "symbol": "KR",
@@ -583723,10 +583693,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "KR",
-          "price": 69.51,
-          "ma20": 69.02,
-          "status": "MA20上方",
-          "weight": 0.0642962184516912
+          "price": 68.12,
+          "ma20": 68.99,
+          "status": "MA20下方",
+          "weight": 0.06325235053896192
         },
         {
           "symbol": "LHX",
@@ -583735,10 +583705,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "LHX",
-          "price": 262.01,
-          "ma20": 264.54,
+          "price": 263.5,
+          "ma20": 263.92,
           "status": "MA20下方",
-          "weight": 0.0788216732860743
+          "weight": 0.07780886357890246
         },
         {
           "symbol": "LH",
@@ -583747,10 +583717,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "LH",
-          "price": 383.96,
-          "ma20": 373.57,
+          "price": 386.38,
+          "ma20": 374.35,
           "status": "MA20上方",
-          "weight": 0.04985398393561099
+          "weight": 0.0495681454164169
         },
         {
           "symbol": "LRCX",
@@ -583759,10 +583729,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "LRCX",
-          "price": 188.97,
-          "ma20": 205.64,
+          "price": 191.72,
+          "ma20": 204.11,
           "status": "MA20下方",
-          "weight": 0.38268412177081734
+          "weight": 0.37794996489913124
         },
         {
           "symbol": "LVS",
@@ -583771,10 +583741,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "LVS",
-          "price": 37.26,
-          "ma20": 38.79,
+          "price": 37.09,
+          "ma20": 38.61,
           "status": "MA20下方",
-          "weight": 0.01507190150275742
+          "weight": 0.015253356721078349
         },
         {
           "symbol": "LDOS",
@@ -583783,10 +583753,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "LDOS",
-          "price": 142.33,
-          "ma20": 131.61,
+          "price": 142.39,
+          "ma20": 131.86,
           "status": "MA20上方",
-          "weight": 0.02794999509651848
+          "weight": 0.028721991496221018
         },
         {
           "symbol": "LEN",
@@ -583795,10 +583765,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "LEN",
-          "price": 76.32,
-          "ma20": 82.25,
+          "price": 79.22,
+          "ma20": 81.88,
           "status": "MA20下方",
-          "weight": 0.024253208185883394
+          "weight": 0.023446032575146
         },
         {
           "symbol": "LII",
@@ -583807,10 +583777,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "LII",
-          "price": 361.85,
-          "ma20": 348.35,
+          "price": 369.34,
+          "ma20": 349.42,
           "status": "MA20上方",
-          "weight": 0.018555123018229695
+          "weight": 0.01836559094590101
         },
         {
           "symbol": "LLY",
@@ -583819,10 +583789,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "LLY",
-          "price": 1424.1,
-          "ma20": 1403.74,
+          "price": 1407.69,
+          "ma20": 1402.51,
           "status": "MA20上方",
-          "weight": 1.8363987002831168
+          "weight": 1.8219694940084665
         },
         {
           "symbol": "LIN",
@@ -583831,10 +583801,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "LIN",
-          "price": 517.4,
-          "ma20": 521.28,
+          "price": 519.96,
+          "ma20": 521.19,
           "status": "MA20下方",
-          "weight": 0.3867288297712247
+          "weight": 0.3813790374019964
         },
         {
           "symbol": "LYV",
@@ -583843,10 +583813,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "LYV",
-          "price": 192.35,
-          "ma20": 183.17,
+          "price": 193.55,
+          "ma20": 183.94,
           "status": "MA20上方",
-          "weight": 0.0488142312840437
+          "weight": 0.04883019297135585
         },
         {
           "symbol": "LMT",
@@ -583855,10 +583825,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "LMT",
-          "price": 623.01,
-          "ma20": 598.55,
+          "price": 621.81,
+          "ma20": 599.48,
           "status": "MA20上方",
-          "weight": 0.20187745238622185
+          "weight": 0.20246667823861647
         },
         {
           "symbol": "L",
@@ -583867,10 +583837,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "L",
-          "price": 109.3,
-          "ma20": 110.22,
+          "price": 109.08,
+          "ma20": 110.13,
           "status": "MA20下方",
-          "weight": 0.02877517969848557
+          "weight": 0.02874505251012918
         },
         {
           "symbol": "LOW",
@@ -583879,10 +583849,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "LOW",
-          "price": 230.36,
-          "ma20": 230.36,
-          "status": "MA20下方",
-          "weight": 0.2102034948342592
+          "price": 235.15,
+          "ma20": 230.53,
+          "status": "MA20上方",
+          "weight": 0.2065204034225591
         },
         {
           "symbol": "LULU",
@@ -583891,10 +583861,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "LULU",
-          "price": 96.12,
-          "ma20": 104.51,
+          "price": 99.64,
+          "ma20": 103.97,
           "status": "MA20下方",
-          "weight": 0.01634727794710996
+          "weight": 0.01614070443015311
         },
         {
           "symbol": "LITE",
@@ -583903,10 +583873,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "LITE",
-          "price": 557.22,
-          "ma20": 557.44,
-          "status": "MA20下方",
-          "weight": 0.07863417690628348
+          "price": 582.62,
+          "ma20": 557.29,
+          "status": "MA20上方",
+          "weight": 0.07895890631597449
         },
         {
           "symbol": "LYB",
@@ -583915,10 +583885,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "LYB",
-          "price": 53.04,
-          "ma20": 57.92,
+          "price": 53,
+          "ma20": 57.54,
           "status": "MA20下方",
-          "weight": 0.02229201610636014
+          "weight": 0.02204432399064146
         },
         {
           "symbol": "MTB",
@@ -583927,10 +583897,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "MTB",
-          "price": 203.49,
-          "ma20": 213.37,
+          "price": 200.53,
+          "ma20": 212.37,
           "status": "MA20下方",
-          "weight": 0.0471768965877955
+          "weight": 0.04682388476134614
         },
         {
           "symbol": "MPC",
@@ -583939,10 +583909,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "MPC",
-          "price": 362.08,
-          "ma20": 378.01,
+          "price": 365.9,
+          "ma20": 376.83,
           "status": "MA20下方",
-          "weight": 0.16690687091914005
+          "weight": 0.16242373421904724
         },
         {
           "symbol": "MAR",
@@ -583951,10 +583921,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "MAR",
-          "price": 432.09,
-          "ma20": 422.48,
+          "price": 426.33,
+          "ma20": 422.39,
           "status": "MA20上方",
-          "weight": 0.1460897594901719
+          "weight": 0.1475333378038277
         },
         {
           "symbol": "MRSH",
@@ -583963,10 +583933,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "MRSH",
-          "price": 215.69,
-          "ma20": 210.79,
+          "price": 213.17,
+          "ma20": 211.1,
           "status": "MA20上方",
-          "weight": 0.1656585661445969
+          "weight": 0.1646395968597876
         },
         {
           "symbol": "MLM",
@@ -583975,10 +583945,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "MLM",
-          "price": 534.84,
-          "ma20": 528.35,
+          "price": 554.17,
+          "ma20": 529.65,
           "status": "MA20上方",
-          "weight": 0.05214304401615883
+          "weight": 0.051523318334717225
         },
         {
           "symbol": "MRVL",
@@ -583987,10 +583957,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "MRVL",
-          "price": 146.79,
-          "ma20": 147.6,
-          "status": "MA20下方",
-          "weight": 0.20621393282790795
+          "price": 153.88,
+          "ma20": 147.57,
+          "status": "MA20上方",
+          "weight": 0.20534328906046448
         },
         {
           "symbol": "MAS",
@@ -583999,10 +583969,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "MAS",
-          "price": 85.24,
-          "ma20": 85.28,
-          "status": "MA20下方",
-          "weight": 0.02690222120945212
+          "price": 85.36,
+          "ma20": 85.31,
+          "status": "MA20上方",
+          "weight": 0.026629455147250364
         },
         {
           "symbol": "MA",
@@ -584011,10 +583981,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "MA",
-          "price": 677.43,
-          "ma20": 656.52,
+          "price": 676.7,
+          "ma20": 657.41,
           "status": "MA20上方",
-          "weight": 0.8760673093554608
+          "weight": 0.8756156689121805
         },
         {
           "symbol": "MKC",
@@ -584023,10 +583993,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "MKC",
-          "price": 48.74,
-          "ma20": 47.79,
+          "price": 48.17,
+          "ma20": 47.86,
           "status": "MA20上方",
-          "weight": 0.020418054962889304
+          "weight": 0.01991669479441927
         },
         {
           "symbol": "MCD",
@@ -584035,10 +584005,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "MCD",
-          "price": 283.35,
-          "ma20": 277.89,
+          "price": 282.3,
+          "ma20": 277.9,
           "status": "MA20上方",
-          "weight": 0.3227644899383076
+          "weight": 0.3204117325454994
         },
         {
           "symbol": "MCK",
@@ -584047,10 +584017,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "MCK",
-          "price": 1084.41,
-          "ma20": 1075.21,
-          "status": "MA20上方",
-          "weight": 0.20211909210563142
+          "price": 1073.41,
+          "ma20": 1074.75,
+          "status": "MA20下方",
+          "weight": 0.2019613412381942
         },
         {
           "symbol": "MDT",
@@ -584059,10 +584029,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "MDT",
-          "price": 93.7,
-          "ma20": 97.95,
+          "price": 93,
+          "ma20": 97.53,
           "status": "MA20下方",
-          "weight": 0.18500578616836003
+          "weight": 0.18330297568093745
         },
         {
           "symbol": "MRK",
@@ -584071,10 +584041,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "MRK",
-          "price": 143.85,
-          "ma20": 142.05,
+          "price": 141.91,
+          "ma20": 141.74,
           "status": "MA20上方",
-          "weight": 0.5671324320719918
+          "weight": 0.5675877008353617
         },
         {
           "symbol": "META",
@@ -584083,10 +584053,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "META",
-          "price": 660.62,
-          "ma20": 623.63,
+          "price": 651.17,
+          "ma20": 624.12,
           "status": "MA20上方",
-          "weight": 2.3049431294904448
+          "weight": 2.3292897416268046
         },
         {
           "symbol": "MET",
@@ -584095,10 +584065,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "MET",
-          "price": 99.56,
-          "ma20": 100.25,
+          "price": 99.05,
+          "ma20": 100.08,
           "status": "MA20下方",
-          "weight": 0.08470926014239359
+          "weight": 0.08479935875141006
         },
         {
           "symbol": "MTD",
@@ -584107,10 +584077,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "MTD",
-          "price": 1718.87,
-          "ma20": 1710.46,
+          "price": 1712.7,
+          "ma20": 1708.53,
           "status": "MA20上方",
-          "weight": 0.054635642947495636
+          "weight": 0.05484610964304915
         },
         {
           "symbol": "MGM",
@@ -584119,10 +584089,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "MGM",
-          "price": 33.71,
-          "ma20": 33.63,
-          "status": "MA20上方",
-          "weight": 0.009298617252299912
+          "price": 33.3,
+          "ma20": 33.64,
+          "status": "MA20下方",
+          "weight": 0.009496124466267866
         },
         {
           "symbol": "MCHP",
@@ -584131,10 +584101,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "MCHP",
-          "price": 58.6,
-          "ma20": 60.51,
-          "status": "MA20下方",
-          "weight": 0.05282585168801737
+          "price": 60.91,
+          "ma20": 60.54,
+          "status": "MA20上方",
+          "weight": 0.050871594028617115
         },
         {
           "symbol": "MU",
@@ -584143,10 +584113,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "MU",
-          "price": 665.15,
-          "ma20": 704.68,
-          "status": "MA20下方",
-          "weight": 1.230413408762492
+          "price": 739.08,
+          "ma20": 705.37,
+          "status": "MA20上方",
+          "weight": 1.201130904100833
         },
         {
           "symbol": "MSFT",
@@ -584155,10 +584125,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "MSFT",
-          "price": 476.88,
-          "ma20": 493.98,
+          "price": 457.89,
+          "ma20": 490.22,
           "status": "MA20下方",
-          "weight": 5.47000133623757
+          "weight": 5.661306458174776
         },
         {
           "symbol": "MAA",
@@ -584167,10 +584137,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "MAA",
-          "price": 116.88,
-          "ma20": 116.51,
-          "status": "MA20上方",
-          "weight": 0.021911007420154196
+          "price": 115.33,
+          "ma20": 116.33,
+          "status": "MA20下方",
+          "weight": 0.021812711198781268
         },
         {
           "symbol": "MRNA",
@@ -584179,10 +584149,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "MRNA",
-          "price": 256.68,
-          "ma20": 230.29,
+          "price": 250.36,
+          "ma20": 230.26,
           "status": "MA20上方",
-          "weight": 0.1542002312341717
+          "weight": 0.15245034703015836
         },
         {
           "symbol": "MDLZ",
@@ -584191,10 +584161,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "MDLZ",
-          "price": 67.01,
+          "price": 66.5,
           "ma20": 66.79,
-          "status": "MA20上方",
-          "weight": 0.1359840054157778
+          "status": "MA20下方",
+          "weight": 0.13657935619745287
         },
         {
           "symbol": "MPWR",
@@ -584203,10 +584173,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "MPWR",
-          "price": 1299.29,
-          "ma20": 1327.79,
-          "status": "MA20下方",
-          "weight": 0.10343984768716549
+          "price": 1357.8,
+          "ma20": 1327.8,
+          "status": "MA20上方",
+          "weight": 0.10232071605771678
         },
         {
           "symbol": "MNST",
@@ -584215,10 +584185,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "MNST",
-          "price": 43.91,
-          "ma20": 44.09,
-          "status": "MA20下方",
-          "weight": 0.10394117490585753
+          "price": 44.1,
+          "ma20": 44.03,
+          "status": "MA20上方",
+          "weight": 0.10051594105620881
         },
         {
           "symbol": "MCO",
@@ -584227,10 +584197,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "MCO",
-          "price": 503.53,
-          "ma20": 490.86,
+          "price": 498.46,
+          "ma20": 490.25,
           "status": "MA20上方",
-          "weight": 0.11894890652462238
+          "weight": 0.11994935721133537
         },
         {
           "symbol": "MS",
@@ -584239,10 +584209,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "MS",
-          "price": 168.5,
-          "ma20": 176.49,
+          "price": 168.44,
+          "ma20": 175.54,
           "status": "MA20下方",
-          "weight": 0.32065691031092625
+          "weight": 0.321437446338023
         },
         {
           "symbol": "MOS",
@@ -584251,10 +584221,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "MOS",
-          "price": 20.16,
-          "ma20": 20.98,
-          "status": "MA20下方",
-          "weight": 0.010736423715508677
+          "price": 21.07,
+          "ma20": 20.89,
+          "status": "MA20上方",
+          "weight": 0.010352389939205545
         },
         {
           "symbol": "MSI",
@@ -584263,10 +584233,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "MSI",
-          "price": 553.33,
-          "ma20": 539.53,
+          "price": 550.51,
+          "ma20": 540.69,
           "status": "MA20上方",
-          "weight": 0.14731299790378047
+          "weight": 0.1462399157194137
         },
         {
           "symbol": "MSCI",
@@ -584275,10 +584245,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "MSCI",
-          "price": 665.2,
-          "ma20": 646.3,
+          "price": 662.56,
+          "ma20": 646.58,
           "status": "MA20上方",
-          "weight": 0.07683140422786691
+          "weight": 0.07711402520332189
         },
         {
           "symbol": "NDAQ",
@@ -584287,10 +584257,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "NDAQ",
-          "price": 116.02,
-          "ma20": 108.79,
+          "price": 115.96,
+          "ma20": 109.08,
           "status": "MA20上方",
-          "weight": 0.0797411074051555
+          "weight": 0.0819458089434702
         },
         {
           "symbol": "NTAP",
@@ -584299,10 +584269,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "NTAP",
-          "price": 176.27,
-          "ma20": 173.13,
+          "price": 180.82,
+          "ma20": 173.37,
           "status": "MA20上方",
-          "weight": 0.05440001915471038
+          "weight": 0.05532136706011292
         },
         {
           "symbol": "NFLX",
@@ -584311,10 +584281,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "NFLX",
-          "price": 59.46,
-          "ma20": 60.22,
+          "price": 59.94,
+          "ma20": 60.05,
           "status": "MA20下方",
-          "weight": 0.3944111680704615
+          "weight": 0.3957259960112063
         },
         {
           "symbol": "NEM",
@@ -584323,10 +584293,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "NEM",
-          "price": 111.36,
-          "ma20": 108.14,
+          "price": 114.58,
+          "ma20": 107.87,
           "status": "MA20上方",
-          "weight": 0.19036296882730314
+          "weight": 0.1875020855177794
         },
         {
           "symbol": "NWSA",
@@ -584335,10 +584305,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "NWSA",
-          "price": 27.06,
-          "ma20": 26.16,
+          "price": 26.94,
+          "ma20": 26.18,
           "status": "MA20上方",
-          "weight": 0.015594284464634522
+          "weight": 0.015830884721560905
         },
         {
           "symbol": "NWS",
@@ -584347,10 +584317,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "NWS",
-          "price": 30.4,
-          "ma20": 29.11,
+          "price": 30.41,
+          "ma20": 29.14,
           "status": "MA20上方",
-          "weight": 0.00587054173088376
+          "weight": 0.005944728324411591
         },
         {
           "symbol": "NEE",
@@ -584359,10 +584329,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "NEE",
-          "price": 85.39,
-          "ma20": 85.44,
+          "price": 84.91,
+          "ma20": 85.38,
           "status": "MA20下方",
-          "weight": 0.29147966618304977
+          "weight": 0.2846240469183745
         },
         {
           "symbol": "NKE",
@@ -584371,10 +584341,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "NKE",
-          "price": 34.38,
-          "ma20": 36.02,
+          "price": 35.25,
+          "ma20": 35.85,
           "status": "MA20下方",
-          "weight": 0.06610099643898253
+          "weight": 0.06615202237471808
         },
         {
           "symbol": "NI",
@@ -584383,10 +584353,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "NI",
-          "price": 44.7,
-          "ma20": 45.03,
+          "price": 44.61,
+          "ma20": 45,
           "status": "MA20下方",
-          "weight": 0.03441009763658408
+          "weight": 0.03427668788975116
         },
         {
           "symbol": "NDSN",
@@ -584395,10 +584365,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "NDSN",
-          "price": 332.03,
-          "ma20": 325.54,
+          "price": 331.47,
+          "ma20": 325.86,
           "status": "MA20上方",
-          "weight": 0.028025194179322286
+          "weight": 0.02823470224581386
         },
         {
           "symbol": "NSC",
@@ -584407,10 +584377,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "NSC",
-          "price": 329.53,
-          "ma20": 327.34,
+          "price": 329.77,
+          "ma20": 327.43,
           "status": "MA20上方",
-          "weight": 0.12089706409645963
+          "weight": 0.11843334621006865
         },
         {
           "symbol": "NTRS",
@@ -584419,10 +584389,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "NTRS",
-          "price": 169.27,
-          "ma20": 170.87,
+          "price": 158.29,
+          "ma20": 169.89,
           "status": "MA20下方",
-          "weight": 0.0488643640059129
+          "weight": 0.04953906848583705
         },
         {
           "symbol": "NOC",
@@ -584431,10 +584401,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "NOC",
-          "price": 573.85,
-          "ma20": 556.42,
+          "price": 572.13,
+          "ma20": 557.6,
           "status": "MA20上方",
-          "weight": 0.12315604454388594
+          "weight": 0.1223045885883033
         },
         {
           "symbol": "NCLH",
@@ -584443,10 +584413,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "NCLH",
-          "price": 18.15,
-          "ma20": 17.89,
+          "price": 19.07,
+          "ma20": 17.92,
           "status": "MA20上方",
-          "weight": 0.013588975589866372
+          "weight": 0.013457605594577902
         },
         {
           "symbol": "NRG",
@@ -584455,10 +584425,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "NRG",
-          "price": 97.07,
-          "ma20": 96.13,
+          "price": 101.45,
+          "ma20": 96.35,
           "status": "MA20上方",
-          "weight": 0.03354982012930853
+          "weight": 0.032842894416330926
         },
         {
           "symbol": "NUE",
@@ -584467,10 +584437,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "NUE",
-          "price": 263.76,
-          "ma20": 256.38,
+          "price": 266.22,
+          "ma20": 256.87,
           "status": "MA20上方",
-          "weight": 0.0969857610737242
+          "weight": 0.09550969573258136
         },
         {
           "symbol": "NVDA",
@@ -584479,10 +584449,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "NVDA",
-          "price": 129.86,
-          "ma20": 151.85,
+          "price": 132.82,
+          "ma20": 150.05,
           "status": "MA20下方",
-          "weight": 5.087542811715164
+          "weight": 5.024224893253571
         },
         {
           "symbol": "NVR",
@@ -584491,10 +584461,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "NVR",
-          "price": 5452.5,
-          "ma20": 5737.52,
+          "price": 5565.15,
+          "ma20": 5713.96,
           "status": "MA20下方",
-          "weight": 0.022837460120297078
+          "weight": 0.022268918213051346
         },
         {
           "symbol": "NXPI",
@@ -584503,10 +584473,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "NXPI",
-          "price": 255.08,
-          "ma20": 258.07,
-          "status": "MA20下方",
-          "weight": 0.10467210999071051
+          "price": 262.06,
+          "ma20": 258.1,
+          "status": "MA20上方",
+          "weight": 0.10248114050229527
         },
         {
           "symbol": "ORLY",
@@ -584515,10 +584485,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ORLY",
-          "price": 90.07,
-          "ma20": 92.72,
+          "price": 91.14,
+          "ma20": 92.81,
           "status": "MA20下方",
-          "weight": 0.12003177331699717
+          "weight": 0.11654835898627142
         },
         {
           "symbol": "OXY",
@@ -584527,10 +584497,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "OXY",
-          "price": 54.42,
-          "ma20": 55.32,
+          "price": 54.4,
+          "ma20": 55.2,
           "status": "MA20下方",
-          "weight": 0.06385705580811697
+          "weight": 0.06338971396963225
         },
         {
           "symbol": "OKTA",
@@ -584539,10 +584509,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "OKTA",
-          "price": 223.47,
-          "ma20": 200.6,
+          "price": 208.56,
+          "ma20": 202.11,
           "status": "MA20上方",
-          "weight": 0.055669379672438624
+          "weight": 0.05931393042456004
         },
         {
           "symbol": "ODFL",
@@ -584551,10 +584521,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ODFL",
-          "price": 174.49,
-          "ma20": 175.03,
-          "status": "MA20下方",
-          "weight": 0.05288400564538566
+          "price": 177.14,
+          "ma20": 175.48,
+          "status": "MA20上方",
+          "weight": 0.05208881450185639
         },
         {
           "symbol": "OMC",
@@ -584563,10 +584533,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "OMC",
-          "price": 94.92,
-          "ma20": 89.84,
+          "price": 94.74,
+          "ma20": 90.13,
           "status": "MA20上方",
-          "weight": 0.04164625471118494
+          "weight": 0.04165821764591883
         },
         {
           "symbol": "ON",
@@ -584575,10 +584545,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ON",
-          "price": 62.22,
-          "ma20": 67.45,
+          "price": 64.49,
+          "ma20": 67.19,
           "status": "MA20下方",
-          "weight": 0.04000591205162459
+          "weight": 0.03874450867126205
         },
         {
           "symbol": "OKE",
@@ -584587,10 +584557,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "OKE",
-          "price": 93.59,
-          "ma20": 88.48,
+          "price": 93.21,
+          "ma20": 88.77,
           "status": "MA20上方",
-          "weight": 0.09296110616206453
+          "weight": 0.09411701102308435
         },
         {
           "symbol": "ORCL",
@@ -584599,10 +584569,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ORCL",
-          "price": 97.18,
-          "ma20": 110.84,
+          "price": 99.35,
+          "ma20": 109.91,
           "status": "MA20下方",
-          "weight": 0.29897952137468264
+          "weight": 0.30502402035208653
         },
         {
           "symbol": "OTIS",
@@ -584611,10 +584581,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "OTIS",
-          "price": 73.54,
-          "ma20": 77.67,
+          "price": 73.76,
+          "ma20": 77.45,
           "status": "MA20下方",
-          "weight": 0.04756793181837529
+          "weight": 0.044777470440191806
         },
         {
           "symbol": "PCAR",
@@ -584623,10 +584593,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "PCAR",
-          "price": 110.5,
-          "ma20": 107.59,
+          "price": 110.87,
+          "ma20": 107.85,
           "status": "MA20上方",
-          "weight": 0.09404798357218885
+          "weight": 0.09279250670253322
         },
         {
           "symbol": "PKG",
@@ -584635,10 +584605,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "PKG",
-          "price": 244.96,
-          "ma20": 246.06,
+          "price": 245.3,
+          "ma20": 245.61,
           "status": "MA20下方",
-          "weight": 0.03503976462326128
+          "weight": 0.03478102223739478
         },
         {
           "symbol": "PLTR",
@@ -584647,10 +584617,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "PLTR",
-          "price": 184.42,
-          "ma20": 168.12,
+          "price": 188.41,
+          "ma20": 169.1,
           "status": "MA20上方",
-          "weight": 0.6564809742961615
+          "weight": 0.6785954005670036
         },
         {
           "symbol": "PANW",
@@ -584659,10 +584629,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "PANW",
-          "price": 471.11,
-          "ma20": 373.31,
+          "price": 455.87,
+          "ma20": 379.79,
           "status": "MA20上方",
-          "weight": 0.5960138931408401
+          "weight": 0.6139874634713535
         },
         {
           "symbol": "PH",
@@ -584671,10 +584641,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "PH",
-          "price": 945.82,
-          "ma20": 934.47,
+          "price": 965.9,
+          "ma20": 934.5,
           "status": "MA20上方",
-          "weight": 0.19228004411158148
+          "weight": 0.19091110496507224
         },
         {
           "symbol": "PAYX",
@@ -584683,10 +584653,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "PAYX",
-          "price": 115.8,
-          "ma20": 115.26,
+          "price": 115.41,
+          "ma20": 115.22,
           "status": "MA20上方",
-          "weight": 0.05943434708481582
+          "weight": 0.05908933620215015
         },
         {
           "symbol": "PYPL",
@@ -584695,10 +584665,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "PYPL",
-          "price": 57.11,
-          "ma20": 57.85,
+          "price": 56.81,
+          "ma20": 57.75,
           "status": "MA20下方",
-          "weight": 0.07929693148939435
+          "weight": 0.07792316599566462
         },
         {
           "symbol": "PNR",
@@ -584707,10 +584677,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "PNR",
-          "price": 69.32,
-          "ma20": 69.88,
-          "status": "MA20下方",
-          "weight": 0.017788092373630878
+          "price": 70.53,
+          "ma20": 69.93,
+          "status": "MA20上方",
+          "weight": 0.017498296292398564
         },
         {
           "symbol": "PEP",
@@ -584719,10 +584689,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "PEP",
-          "price": 137.1,
-          "ma20": 141.69,
+          "price": 136.46,
+          "ma20": 141.33,
           "status": "MA20下方",
-          "weight": 0.3016676379213093
+          "weight": 0.29903116469430135
         },
         {
           "symbol": "PFE",
@@ -584731,10 +584701,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "PFE",
-          "price": 28.73,
-          "ma20": 28.5,
-          "status": "MA20上方",
-          "weight": 0.2646486334386519
+          "price": 28.37,
+          "ma20": 28.45,
+          "status": "MA20下方",
+          "weight": 0.2616572823714068
         },
         {
           "symbol": "PCG",
@@ -584743,10 +584713,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "PCG",
-          "price": 14.3,
-          "ma20": 13.97,
+          "price": 14.33,
+          "ma20": 14.03,
           "status": "MA20上方",
-          "weight": 0.05096592770666992
+          "weight": 0.050511641681094135
         },
         {
           "symbol": "PM",
@@ -584755,10 +584725,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "PM",
-          "price": 188.61,
-          "ma20": 189.15,
+          "price": 187.47,
+          "ma20": 188.81,
           "status": "MA20下方",
-          "weight": 0.4731997537601021
+          "weight": 0.47012283218448
         },
         {
           "symbol": "PSX",
@@ -584767,10 +584737,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "PSX",
-          "price": 247.11,
-          "ma20": 249.19,
-          "status": "MA20下方",
-          "weight": 0.16024423218272288
+          "price": 249.67,
+          "ma20": 249.14,
+          "status": "MA20上方",
+          "weight": 0.15754382314552537
         },
         {
           "symbol": "PNW",
@@ -584779,10 +584749,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "PNW",
-          "price": 101.45,
-          "ma20": 103.99,
+          "price": 101.56,
+          "ma20": 103.77,
           "status": "MA20下方",
-          "weight": 0.02028871254046676
+          "weight": 0.01973120403037539
         },
         {
           "symbol": "PNC",
@@ -584791,10 +584761,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "PNC",
-          "price": 209.59,
-          "ma20": 220.85,
+          "price": 207.95,
+          "ma20": 219.68,
           "status": "MA20下方",
-          "weight": 0.1351979243368687
+          "weight": 0.1337508727089784
         },
         {
           "symbol": "PPG",
@@ -584803,10 +584773,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "PPG",
-          "price": 122.79,
-          "ma20": 122.8,
-          "status": "MA20下方",
-          "weight": 0.04400148998460014
+          "price": 123.14,
+          "ma20": 122.74,
+          "status": "MA20上方",
+          "weight": 0.04344494489741174
         },
         {
           "symbol": "PPL",
@@ -584815,10 +584785,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "PPL",
-          "price": 35.24,
-          "ma20": 35.35,
+          "price": 34.74,
+          "ma20": 35.3,
           "status": "MA20下方",
-          "weight": 0.04318833723588165
+          "weight": 0.042524509646642665
         },
         {
           "symbol": "PFG",
@@ -584827,10 +584797,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "PFG",
-          "price": 108.41,
-          "ma20": 110.14,
+          "price": 107.47,
+          "ma20": 109.72,
           "status": "MA20下方",
-          "weight": 0.033567867909181454
+          "weight": 0.03378839598656539
         },
         {
           "symbol": "PG",
@@ -584839,10 +584809,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "PG",
-          "price": 177.08,
-          "ma20": 171.94,
+          "price": 176.53,
+          "ma20": 172.33,
           "status": "MA20上方",
-          "weight": 0.6602800319594098
+          "weight": 0.6582866685361457
         },
         {
           "symbol": "PGR",
@@ -584851,10 +584821,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "PGR",
-          "price": 231.57,
-          "ma20": 232.41,
+          "price": 230.86,
+          "ma20": 232.37,
           "status": "MA20下方",
-          "weight": 0.2142121072749207
+          "weight": 0.21533973726326144
         },
         {
           "symbol": "PLD",
@@ -584863,10 +584833,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "PLD",
-          "price": 128.08,
-          "ma20": 127.14,
+          "price": 127.3,
+          "ma20": 127,
           "status": "MA20上方",
-          "weight": 0.19487591644996885
+          "weight": 0.19469210859323147
         },
         {
           "symbol": "PRU",
@@ -584875,10 +584845,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "PRU",
-          "price": 117.51,
-          "ma20": 120.76,
+          "price": 117.65,
+          "ma20": 120.48,
           "status": "MA20下方",
-          "weight": 0.06516150923115366
+          "weight": 0.06464102463734445
         },
         {
           "symbol": "PTC",
@@ -584887,10 +584857,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "PTC",
-          "price": 196.9,
-          "ma20": 196.21,
+          "price": 196.85,
+          "ma20": 196.23,
           "status": "MA20上方",
-          "weight": 0.033906765109017266
+          "weight": 0.03387863473664079
         },
         {
           "symbol": "PEG",
@@ -584899,10 +584869,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "PEG",
-          "price": 75.96,
-          "ma20": 75.23,
+          "price": 75.66,
+          "ma20": 75.28,
           "status": "MA20上方",
-          "weight": 0.06127522063185298
+          "weight": 0.060711628397950114
         },
         {
           "symbol": "PSA",
@@ -584911,10 +584881,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "PSA",
-          "price": 337.31,
+          "price": 335.93,
           "ma20": 333.37,
           "status": "MA20上方",
-          "weight": 0.09137490684212292
+          "weight": 0.0907410791174858
         },
         {
           "symbol": "PHM",
@@ -584923,10 +584893,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "PHM",
-          "price": 123.12,
-          "ma20": 127.73,
-          "status": "MA20下方",
-          "weight": 0.038621246273597185
+          "price": 128.05,
+          "ma20": 127.61,
+          "status": "MA20上方",
+          "weight": 0.036911659391952824
         },
         {
           "symbol": "Q",
@@ -584935,10 +584905,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "Q",
-          "price": 109.83,
-          "ma20": 115.31,
+          "price": 111.05,
+          "ma20": 114.68,
           "status": "MA20下方",
-          "weight": 0.03723958845888193
+          "weight": 0.036854508183571735
         },
         {
           "symbol": "QCOM",
@@ -584947,10 +584917,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "QCOM",
-          "price": 156.7,
-          "ma20": 166.83,
+          "price": 160.97,
+          "ma20": 166.2,
           "status": "MA20下方",
-          "weight": 0.26766562064074056
+          "weight": 0.2677052839320157
         },
         {
           "symbol": "PWR",
@@ -584959,10 +584929,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "PWR",
-          "price": 621.05,
-          "ma20": 609.24,
+          "price": 640.31,
+          "ma20": 612.1,
           "status": "MA20上方",
-          "weight": 0.1502216984266317
+          "weight": 0.14911051062459
         },
         {
           "symbol": "DGX",
@@ -584971,10 +584941,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "DGX",
-          "price": 271.62,
-          "ma20": 263.16,
+          "price": 269.91,
+          "ma20": 263.73,
           "status": "MA20上方",
-          "weight": 0.04778249986797548
+          "weight": 0.04772627226210014
         },
         {
           "symbol": "RL",
@@ -584983,10 +584953,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "RL",
-          "price": 392.07,
-          "ma20": 392.63,
+          "price": 391.92,
+          "ma20": 392.25,
           "status": "MA20下方",
-          "weight": 0.023503222666720103
+          "weight": 0.02364856843642634
         },
         {
           "symbol": "RJF",
@@ -584995,10 +584965,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "RJF",
-          "price": 160.03,
-          "ma20": 162.91,
+          "price": 158.54,
+          "ma20": 162.43,
           "status": "MA20下方",
-          "weight": 0.044160912040144204
+          "weight": 0.04410168246740493
         },
         {
           "symbol": "RDDT",
@@ -585007,10 +584977,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "RDDT",
-          "price": 96.7,
-          "ma20": 95.16,
+          "price": 96.29,
+          "ma20": 95.04,
           "status": "MA20上方",
-          "weight": 0.022672022138128706
+          "weight": 0.022594780366101398
         },
         {
           "symbol": "O",
@@ -585019,10 +584989,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "O",
-          "price": 59.26,
-          "ma20": 59.17,
+          "price": 59.3,
+          "ma20": 59.15,
           "status": "MA20上方",
-          "weight": 0.0909858769204179
+          "weight": 0.0896892963527181
         },
         {
           "symbol": "REG",
@@ -585031,10 +585001,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "REG",
-          "price": 75.39,
-          "ma20": 75.21,
+          "price": 75.3,
+          "ma20": 75.15,
           "status": "MA20上方",
-          "weight": 0.020100213506238553
+          "weight": 0.019932737238877115
         },
         {
           "symbol": "REGN",
@@ -585043,10 +585013,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "REGN",
-          "price": 1060.48,
-          "ma20": 972.36,
+          "price": 1052.01,
+          "ma20": 979.15,
           "status": "MA20上方",
-          "weight": 0.1628741947719813
+          "weight": 0.16604932666652109
         },
         {
           "symbol": "RF",
@@ -585055,10 +585025,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "RF",
-          "price": 26.07,
-          "ma20": 27.55,
+          "price": 25.78,
+          "ma20": 27.41,
           "status": "MA20下方",
-          "weight": 0.03603239251627151
+          "weight": 0.03568340973814878
         },
         {
           "symbol": "RSG",
@@ -585067,10 +585037,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "RSG",
-          "price": 249.96,
-          "ma20": 250.41,
+          "price": 249.45,
+          "ma20": 250.5,
           "status": "MA20下方",
-          "weight": 0.07882067063163692
+          "weight": 0.07811667798193743
         },
         {
           "symbol": "RMD",
@@ -585079,10 +585049,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "RMD",
-          "price": 239.31,
-          "ma20": 238.86,
-          "status": "MA20上方",
-          "weight": 0.055380615194472
+          "price": 238.17,
+          "ma20": 239.07,
+          "status": "MA20下方",
+          "weight": 0.0552100726016866
         },
         {
           "symbol": "RVTY",
@@ -585091,10 +585061,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "RVTY",
-          "price": 155.06,
-          "ma20": 153.47,
-          "status": "MA20上方",
-          "weight": 0.02827284982535615
+          "price": 151.54,
+          "ma20": 153.09,
+          "status": "MA20下方",
+          "weight": 0.027745407689849472
         },
         {
           "symbol": "HOOD",
@@ -585103,10 +585073,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "HOOD",
-          "price": 69.38,
-          "ma20": 71.62,
-          "status": "MA20下方",
-          "weight": 0.08788566940002633
+          "price": 74.35,
+          "ma20": 71.27,
+          "status": "MA20上方",
+          "weight": 0.08783438871227933
         },
         {
           "symbol": "RKT",
@@ -585115,10 +585085,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "RKT",
-          "price": 15.26,
-          "ma20": 14.4,
+          "price": 15.43,
+          "ma20": 14.45,
           "status": "MA20上方",
-          "weight": 0.023773939364813805
+          "weight": 0.023864138783828683
         },
         {
           "symbol": "ROK",
@@ -585127,10 +585097,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ROK",
-          "price": 394.23,
-          "ma20": 393.46,
+          "price": 399.31,
+          "ma20": 393.56,
           "status": "MA20上方",
-          "weight": 0.06955012770358375
+          "weight": 0.06982273419722962
         },
         {
           "symbol": "ROL",
@@ -585139,10 +585109,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ROL",
-          "price": 37.95,
-          "ma20": 37.99,
+          "price": 37.37,
+          "ma20": 37.94,
           "status": "MA20下方",
-          "weight": 0.017825190587814083
+          "weight": 0.017886322917722783
         },
         {
           "symbol": "ROP",
@@ -585151,10 +585121,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ROP",
-          "price": 486.53,
-          "ma20": 478.46,
+          "price": 483.73,
+          "ma20": 478.92,
           "status": "MA20上方",
-          "weight": 0.07782603742975192
+          "weight": 0.0769606193281937
         },
         {
           "symbol": "ROST",
@@ -585163,10 +585133,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ROST",
-          "price": 194.67,
-          "ma20": 219.22,
+          "price": 194.99,
+          "ma20": 217.02,
           "status": "MA20下方",
-          "weight": 0.10103949296406801
+          "weight": 0.09970980822220189
         },
         {
           "symbol": "RCL",
@@ -585175,10 +585145,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "RCL",
-          "price": 329.88,
-          "ma20": 321.04,
+          "price": 336.33,
+          "ma20": 320.86,
           "status": "MA20上方",
-          "weight": 0.1295630063987702
+          "weight": 0.1309775351233278
         },
         {
           "symbol": "RTX",
@@ -585187,10 +585157,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "RTX",
-          "price": 203.59,
-          "ma20": 198.94,
+          "price": 205.62,
+          "ma20": 199.2,
           "status": "MA20上方",
-          "weight": 0.44006001929568367
+          "weight": 0.4388912007833843
         },
         {
           "symbol": "SPGI",
@@ -585199,10 +585169,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "SPGI",
-          "price": 478.61,
-          "ma20": 462.35,
+          "price": 474.97,
+          "ma20": 462.43,
           "status": "MA20上方",
-          "weight": 0.23072482320419907
+          "weight": 0.231210728095967
         },
         {
           "symbol": "CRM",
@@ -585211,10 +585181,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "CRM",
-          "price": 183.38,
-          "ma20": 195.59,
+          "price": 174.77,
+          "ma20": 193.66,
           "status": "MA20下方",
-          "weight": 0.23725511155488155
+          "weight": 0.24027871982576604
         },
         {
           "symbol": "SNDK",
@@ -585223,10 +585193,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "SNDK",
-          "price": 89.6,
-          "ma20": 95.57,
+          "price": 93.42,
+          "ma20": 94.87,
           "status": "MA20下方",
-          "weight": 0.17048434195172643
+          "weight": 0.1673738309870722
         },
         {
           "symbol": "SBAC",
@@ -585235,10 +585205,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "SBAC",
-          "price": 179.51,
-          "ma20": 178.98,
+          "price": 185.39,
+          "ma20": 178.68,
           "status": "MA20上方",
-          "weight": 0.031097327375467092
+          "weight": 0.03052877180328624
         },
         {
           "symbol": "SLB",
@@ -585247,10 +585217,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "SLB",
-          "price": 48.12,
-          "ma20": 48.9,
+          "price": 48.6,
+          "ma20": 48.83,
           "status": "MA20下方",
-          "weight": 0.11275651271933833
+          "weight": 0.11404373234528978
         },
         {
           "symbol": "STX",
@@ -585259,10 +585229,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "STX",
-          "price": 513.79,
-          "ma20": 524.59,
-          "status": "MA20下方",
-          "weight": 0.18563745846391197
+          "price": 537.92,
+          "ma20": 526.41,
+          "status": "MA20上方",
+          "weight": 0.1862608013778533
         },
         {
           "symbol": "SRE",
@@ -585271,10 +585241,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "SRE",
-          "price": 80.87,
-          "ma20": 79.06,
+          "price": 82.18,
+          "ma20": 79.25,
           "status": "MA20上方",
-          "weight": 0.08571492254308981
+          "weight": 0.08434615969547585
         },
         {
           "symbol": "NOW",
@@ -585283,10 +585253,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "NOW",
-          "price": 86.17,
-          "ma20": 92.31,
+          "price": 83.98,
+          "ma20": 91.53,
           "status": "MA20下方",
-          "weight": 0.13872726795646065
+          "weight": 0.14249801554962044
         },
         {
           "symbol": "SN",
@@ -585295,10 +585265,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "SN",
-          "price": 254.95,
-          "ma20": 234.94,
+          "price": 248.93,
+          "ma20": 236.06,
           "status": "MA20上方",
-          "weight": 0.035037759314386505
+          "weight": 0.03364501663922337
         },
         {
           "symbol": "SHW",
@@ -585307,10 +585277,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "SHW",
-          "price": 354.73,
-          "ma20": 353.57,
+          "price": 359.14,
+          "ma20": 353.76,
           "status": "MA20上方",
-          "weight": 0.13189618327456293
+          "weight": 0.12925196969133043
         },
         {
           "symbol": "SPG",
@@ -585319,10 +585289,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "SPG",
-          "price": 231,
-          "ma20": 231.36,
-          "status": "MA20下方",
-          "weight": 0.11998364590400272
+          "price": 231.85,
+          "ma20": 231.23,
+          "status": "MA20上方",
+          "weight": 0.11954729344711053
         },
         {
           "symbol": "SKYD",
@@ -585331,10 +585301,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "SKYD",
-          "price": 6.52,
-          "ma20": 6.77,
+          "price": 6.45,
+          "ma20": 6.69,
           "status": "MA20下方",
-          "weight": 0.005642939173597575
+          "weight": 0.005686043907528779
         },
         {
           "symbol": "SWKS",
@@ -585343,10 +585313,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "SWKS",
-          "price": 76.05,
-          "ma20": 82.46,
+          "price": 78.32,
+          "ma20": 82.24,
           "status": "MA20下方",
-          "weight": 0.028734070866552823
+          "weight": 0.027810580120459488
         },
         {
           "symbol": "SJM",
@@ -585355,10 +585325,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "SJM",
-          "price": 135.36,
-          "ma20": 132.5,
-          "status": "MA20上方",
-          "weight": 0.023235513931938557
+          "price": 132.44,
+          "ma20": 132.44,
+          "status": "MA20下方",
+          "weight": 0.023159273880461954
         },
         {
           "symbol": "SW",
@@ -585367,10 +585337,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "SW",
-          "price": 40.47,
-          "ma20": 41.46,
+          "price": 41.16,
+          "ma20": 41.3,
           "status": "MA20下方",
-          "weight": 0.03488836380321628
+          "weight": 0.0340661308062419
         },
         {
           "symbol": "SNA",
@@ -585379,10 +585349,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "SNA",
-          "price": 354.59,
-          "ma20": 361.1,
+          "price": 354.74,
+          "ma20": 360.17,
           "status": "MA20下方",
-          "weight": 0.029819945622239778
+          "weight": 0.029461949246839293
         },
         {
           "symbol": "SOLV",
@@ -585391,10 +585361,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "SOLV",
-          "price": 87.8,
-          "ma20": 86.98,
-          "status": "MA20上方",
-          "weight": 0.020462171758134206
+          "price": 86.81,
+          "ma20": 86.82,
+          "status": "MA20下方",
+          "weight": 0.020322769169758562
         },
         {
           "symbol": "SO",
@@ -585403,10 +585373,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "SO",
-          "price": 95.31,
-          "ma20": 94.35,
+          "price": 94.54,
+          "ma20": 94.4,
           "status": "MA20上方",
-          "weight": 0.1766015366742067
+          "weight": 0.17537399750764568
         },
         {
           "symbol": "LUV",
@@ -585415,10 +585385,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "LUV",
-          "price": 44.11,
-          "ma20": 45.96,
+          "price": 42.84,
+          "ma20": 45.78,
           "status": "MA20下方",
-          "weight": 0.0357997766867984
+          "weight": 0.03457146780666413
         },
         {
           "symbol": "SWK",
@@ -585427,10 +585397,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "SWK",
-          "price": 107.15,
-          "ma20": 110.74,
+          "price": 106.98,
+          "ma20": 110.27,
           "status": "MA20下方",
-          "weight": 0.026427965660569454
+          "weight": 0.025633820938085125
         },
         {
           "symbol": "SBUX",
@@ -585439,10 +585409,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "SBUX",
-          "price": 108.55,
-          "ma20": 108.05,
+          "price": 108.08,
+          "ma20": 107.96,
           "status": "MA20上方",
-          "weight": 0.20024112034441105
+          "weight": 0.198028937040464
         },
         {
           "symbol": "STT",
@@ -585451,10 +585421,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "STT",
-          "price": 162.95,
-          "ma20": 165.4,
+          "price": 158.62,
+          "ma20": 164.75,
           "status": "MA20下方",
-          "weight": 0.07078840593375309
+          "weight": 0.07141996007356417
         },
         {
           "symbol": "STLD",
@@ -585463,10 +585433,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "STLD",
-          "price": 222.23,
-          "ma20": 224.11,
-          "status": "MA20下方",
-          "weight": 0.048668846390623
+          "price": 225.17,
+          "ma20": 223.56,
+          "status": "MA20上方",
+          "weight": 0.047891709970571704
         },
         {
           "symbol": "STE",
@@ -585475,10 +585445,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "STE",
-          "price": 258.36,
+          "price": 257.04,
           "ma20": 258.34,
-          "status": "MA20上方",
-          "weight": 0.04068270379685884
+          "status": "MA20下方",
+          "weight": 0.040067007686255963
         },
         {
           "symbol": "SYK",
@@ -585487,10 +585457,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "SYK",
-          "price": 305.72,
-          "ma20": 317.49,
+          "price": 305.85,
+          "ma20": 316.57,
           "status": "MA20下方",
-          "weight": 0.17608316433007912
+          "weight": 0.1706936143370683
         },
         {
           "symbol": "SMCI",
@@ -585499,10 +585469,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "SMCI",
-          "price": 22.34,
-          "ma20": 24.81,
+          "price": 23.87,
+          "ma20": 24.61,
           "status": "MA20下方",
-          "weight": 0.02093041138039257
+          "weight": 0.02016334737795869
         },
         {
           "symbol": "SYF",
@@ -585511,10 +585481,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "SYF",
-          "price": 65.85,
-          "ma20": 68.93,
+          "price": 65.72,
+          "ma20": 68.63,
           "status": "MA20下方",
-          "weight": 0.03457553561875244
+          "weight": 0.03408919182015005
         },
         {
           "symbol": "SNPS",
@@ -585523,10 +585493,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "SNPS",
-          "price": 419.81,
-          "ma20": 429.38,
-          "status": "MA20下方",
-          "weight": 0.12307482953445782
+          "price": 457.33,
+          "ma20": 429.25,
+          "status": "MA20上方",
+          "weight": 0.12858620824632971
         },
         {
           "symbol": "SYY",
@@ -585535,10 +585505,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "SYY",
-          "price": 82.57,
-          "ma20": 79.91,
+          "price": 80.14,
+          "ma20": 80.03,
           "status": "MA20上方",
-          "weight": 0.06413479108727237
+          "weight": 0.06333055745569392
         },
         {
           "symbol": "TMUS",
@@ -585547,10 +585517,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "TMUS",
-          "price": 165.34,
-          "ma20": 168.33,
+          "price": 163.15,
+          "ma20": 168.03,
           "status": "MA20下方",
-          "weight": 0.13100682878860326
+          "weight": 0.12765674912055308
         },
         {
           "symbol": "TROW",
@@ -585559,10 +585529,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "TROW",
-          "price": 101.33,
-          "ma20": 105.69,
+          "price": 101.43,
+          "ma20": 105.22,
           "status": "MA20下方",
-          "weight": 0.03501971153451359
+          "weight": 0.03436592398704794
         },
         {
           "symbol": "TTWO",
@@ -585571,10 +585541,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "TTWO",
-          "price": 237.24,
-          "ma20": 225.01,
+          "price": 240.51,
+          "ma20": 225.81,
           "status": "MA20上方",
-          "weight": 0.06555053915285868
+          "weight": 0.06670247875017801
         },
         {
           "symbol": "TPR",
@@ -585583,10 +585553,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "TPR",
-          "price": 123.1,
-          "ma20": 129.13,
+          "price": 126.37,
+          "ma20": 128.66,
           "status": "MA20下方",
-          "weight": 0.03988860148245066
+          "weight": 0.03904129389373225
         },
         {
           "symbol": "TRGP",
@@ -585595,10 +585565,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "TRGP",
-          "price": 314.63,
-          "ma20": 293.38,
+          "price": 312.59,
+          "ma20": 294.95,
           "status": "MA20上方",
-          "weight": 0.10662026756254779
+          "weight": 0.1079125106040557
         },
         {
           "symbol": "TGT",
@@ -585607,10 +585577,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "TGT",
-          "price": 173.68,
-          "ma20": 168.9,
+          "price": 171.77,
+          "ma20": 169.4,
           "status": "MA20上方",
-          "weight": 0.13056766614502904
+          "weight": 0.12629514664719316
         },
         {
           "symbol": "TEL",
@@ -585619,10 +585589,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "TEL",
-          "price": 210.82,
-          "ma20": 213.74,
+          "price": 210.02,
+          "ma20": 213.36,
           "status": "MA20下方",
-          "weight": 0.0985148090907349
+          "weight": 0.0976202798315671
         },
         {
           "symbol": "TDY",
@@ -585631,10 +585601,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "TDY",
-          "price": 657.31,
-          "ma20": 642.91,
+          "price": 663.48,
+          "ma20": 643.78,
           "status": "MA20上方",
-          "weight": 0.04851544026170324
+          "weight": 0.048856261943599856
         },
         {
           "symbol": "TER",
@@ -585643,10 +585613,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "TER",
-          "price": 221.44,
-          "ma20": 234.99,
+          "price": 228.66,
+          "ma20": 234.16,
           "status": "MA20下方",
-          "weight": 0.05592605920840894
+          "weight": 0.05556701699087372
         },
         {
           "symbol": "TSLA",
@@ -585655,10 +585625,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "TSLA",
-          "price": 364.7,
-          "ma20": 390.17,
+          "price": 349.02,
+          "ma20": 388.63,
           "status": "MA20下方",
-          "weight": 1.6667626039854173
+          "weight": 1.6434100686231592
         },
         {
           "symbol": "TXN",
@@ -585667,10 +585637,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "TXN",
-          "price": 276.17,
-          "ma20": 287.58,
+          "price": 284.52,
+          "ma20": 286.78,
           "status": "MA20下方",
-          "weight": 0.4026219052581997
+          "weight": 0.40342035343430205
         },
         {
           "symbol": "TPL",
@@ -585679,10 +585649,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "TPL",
-          "price": 268.13,
+          "price": 274.65,
           "ma20": 274.31,
-          "status": "MA20下方",
-          "weight": 0.025754181878647354
+          "status": "MA20上方",
+          "weight": 0.025146531687677973
         },
         {
           "symbol": "TXT",
@@ -585691,10 +585661,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "TXT",
-          "price": 81.82,
-          "ma20": 82.68,
+          "price": 82.34,
+          "ma20": 82.46,
           "status": "MA20下方",
-          "weight": 0.022130588741941307
+          "weight": 0.022301003101967046
         },
         {
           "symbol": "TMO",
@@ -585703,10 +585673,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "TMO",
-          "price": 714.15,
-          "ma20": 695.41,
+          "price": 696.4,
+          "ma20": 694.32,
           "status": "MA20上方",
-          "weight": 0.4212010919829266
+          "weight": 0.4220346022692997
         },
         {
           "symbol": "TJX",
@@ -585715,10 +585685,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "TJX",
-          "price": 136.87,
-          "ma20": 137.96,
+          "price": 137.61,
+          "ma20": 137.99,
           "status": "MA20下方",
-          "weight": 0.2437132087860724
+          "weight": 0.24184486346596354
         },
         {
           "symbol": "TKO",
@@ -585727,10 +585697,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "TKO",
-          "price": 211.05,
-          "ma20": 195.68,
+          "price": 213.28,
+          "ma20": 196.38,
           "status": "MA20上方",
-          "weight": 0.02004005423999551
+          "weight": 0.02001696007228082
         },
         {
           "symbol": "TSCO",
@@ -585739,10 +585709,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "TSCO",
-          "price": 34.97,
-          "ma20": 37.88,
+          "price": 35.09,
+          "ma20": 37.76,
           "status": "MA20下方",
-          "weight": 0.028928585827405335
+          "weight": 0.028938564496401975
         },
         {
           "symbol": "TT",
@@ -585751,10 +585721,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "TT",
-          "price": 408.69,
-          "ma20": 412.5,
-          "status": "MA20下方",
-          "weight": 0.14320913329156745
+          "price": 413.26,
+          "ma20": 412.12,
+          "status": "MA20上方",
+          "weight": 0.1435738619810749
         },
         {
           "symbol": "TDG",
@@ -585763,10 +585733,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "TDG",
-          "price": 1207.92,
-          "ma20": 1187.65,
+          "price": 1277.99,
+          "ma20": 1190.27,
           "status": "MA20上方",
-          "weight": 0.10584120506470036
+          "weight": 0.10657497179738255
         },
         {
           "symbol": "TRV",
@@ -585775,10 +585745,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "TRV",
-          "price": 408.5,
-          "ma20": 401.57,
+          "price": 406.16,
+          "ma20": 401.84,
           "status": "MA20上方",
-          "weight": 0.1368152059443692
+          "weight": 0.13608705368315263
         },
         {
           "symbol": "TRMB",
@@ -585787,10 +585757,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "TRMB",
-          "price": 54.76,
-          "ma20": 54.55,
-          "status": "MA20上方",
-          "weight": 0.020595524798306286
+          "price": 54.46,
+          "ma20": 54.54,
+          "status": "MA20下方",
+          "weight": 0.02047517239210813
         },
         {
           "symbol": "TFC",
@@ -585799,10 +585769,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "TFC",
-          "price": 45.13,
-          "ma20": 47.75,
+          "price": 44.45,
+          "ma20": 47.46,
           "status": "MA20下方",
-          "weight": 0.08959018194357928
+          "weight": 0.08799280785130059
         },
         {
           "symbol": "TWLO",
@@ -585811,10 +585781,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "TWLO",
-          "price": 184.47,
-          "ma20": 192.49,
+          "price": 180.92,
+          "ma20": 190.83,
           "status": "MA20下方",
-          "weight": 0.04474144895938959
+          "weight": 0.0451123564682494
         },
         {
           "symbol": "TYL",
@@ -585823,10 +585793,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "TYL",
-          "price": 423.29,
-          "ma20": 417.55,
+          "price": 422.38,
+          "ma20": 417.58,
           "status": "MA20上方",
-          "weight": 0.026029911848927976
+          "weight": 0.02578622416043469
         },
         {
           "symbol": "TSN",
@@ -585835,10 +585805,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "TSN",
-          "price": 64,
-          "ma20": 62.68,
-          "status": "MA20上方",
-          "weight": 0.029100039736198013
+          "price": 62.61,
+          "ma20": 62.8,
+          "status": "MA20下方",
+          "weight": 0.02896162551031014
         },
         {
           "symbol": "USB",
@@ -585847,10 +585817,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "USB",
-          "price": 56.01,
-          "ma20": 58.43,
+          "price": 55.37,
+          "ma20": 58.16,
           "status": "MA20下方",
-          "weight": 0.14060323440880623
+          "weight": 0.13958430657496368
         },
         {
           "symbol": "UBER",
@@ -585859,10 +585829,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "UBER",
-          "price": 62.38,
-          "ma20": 66.6,
+          "price": 61.57,
+          "ma20": 66.18,
           "status": "MA20下方",
-          "weight": 0.2096359924226998
+          "weight": 0.20380221173973237
         },
         {
           "symbol": "UDR",
@@ -585871,10 +585841,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "UDR",
-          "price": 36.83,
-          "ma20": 36.4,
+          "price": 36.45,
+          "ma20": 36.39,
           "status": "MA20上方",
-          "weight": 0.017236632433069634
+          "weight": 0.01701000438921279
         },
         {
           "symbol": "ULTA",
@@ -585883,10 +585853,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ULTA",
-          "price": 662.44,
-          "ma20": 647.19,
+          "price": 657.96,
+          "ma20": 646.86,
           "status": "MA20上方",
-          "weight": 0.04499913114979729
+          "weight": 0.04530887641285805
         },
         {
           "symbol": "UNP",
@@ -585895,10 +585865,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "UNP",
-          "price": 294,
-          "ma20": 298.38,
+          "price": 293.05,
+          "ma20": 298,
           "status": "MA20下方",
-          "weight": 0.2853985670203153
+          "weight": 0.27905531338594375
         },
         {
           "symbol": "UAL",
@@ -585907,10 +585877,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "UAL",
-          "price": 101.06,
-          "ma20": 107.99,
+          "price": 106.32,
+          "ma20": 107.28,
           "status": "MA20下方",
-          "weight": 0.053356255885393555
+          "weight": 0.05261320190507233
         },
         {
           "symbol": "UPS",
@@ -585919,10 +585889,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "UPS",
-          "price": 114.55,
-          "ma20": 112.68,
+          "price": 113.8,
+          "ma20": 112.82,
           "status": "MA20上方",
-          "weight": 0.13967577905422598
+          "weight": 0.1371889690868511
         },
         {
           "symbol": "URI",
@@ -585931,10 +585901,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "URI",
-          "price": 1127.06,
-          "ma20": 1092.11,
+          "price": 1168.47,
+          "ma20": 1095.28,
           "status": "MA20上方",
-          "weight": 0.11354560176155958
+          "weight": 0.1122078751076447
         },
         {
           "symbol": "UNH",
@@ -585943,10 +585913,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "UNH",
-          "price": 361.58,
-          "ma20": 366.42,
+          "price": 359.68,
+          "ma20": 364.15,
           "status": "MA20下方",
-          "weight": 0.5172333286866986
+          "weight": 0.5190472745170257
         },
         {
           "symbol": "UHS",
@@ -585955,10 +585925,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "UHS",
-          "price": 174.91,
-          "ma20": 185.36,
+          "price": 175.67,
+          "ma20": 184.37,
           "status": "MA20下方",
-          "weight": 0.01499168914776669
+          "weight": 0.01446226367875068
         },
         {
           "symbol": "VLO",
@@ -585967,10 +585937,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "VLO",
-          "price": 346.19,
-          "ma20": 349.18,
+          "price": 347.56,
+          "ma20": 349.03,
           "status": "MA20下方",
-          "weight": 0.16238891002428743
+          "weight": 0.1594328209804371
         },
         {
           "symbol": "VEEV",
@@ -585979,10 +585949,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "VEEV",
-          "price": 279.52,
-          "ma20": 279.97,
+          "price": 276.22,
+          "ma20": 278.51,
           "status": "MA20下方",
-          "weight": 0.06746360381938749
+          "weight": 0.06680875994471126
         },
         {
           "symbol": "VTR",
@@ -585991,10 +585961,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "VTR",
-          "price": 89.63,
-          "ma20": 88.51,
+          "price": 88.79,
+          "ma20": 88.43,
           "status": "MA20上方",
-          "weight": 0.07407009390731116
+          "weight": 0.07353756274200023
         },
         {
           "symbol": "VLTO",
@@ -586003,10 +585973,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "VLTO",
-          "price": 118.42,
-          "ma20": 118.66,
+          "price": 118.31,
+          "ma20": 118.67,
           "status": "MA20下方",
-          "weight": 0.04672570209097267
+          "weight": 0.04617917902469634
         },
         {
           "symbol": "VRSN",
@@ -586015,10 +585985,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "VRSN",
-          "price": 331.19,
-          "ma20": 318.15,
+          "price": 327.25,
+          "ma20": 318.95,
           "status": "MA20上方",
-          "weight": 0.04263386933200826
+          "weight": 0.04305190500819444
         },
         {
           "symbol": "VRSK",
@@ -586027,10 +585997,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "VRSK",
-          "price": 210.9,
-          "ma20": 204.11,
+          "price": 208.55,
+          "ma20": 204.34,
           "status": "MA20上方",
-          "weight": 0.04215359785650129
+          "weight": 0.04369761339762286
         },
         {
           "symbol": "VZ",
@@ -586039,10 +586009,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "VZ",
-          "price": 49.03,
-          "ma20": 47.02,
+          "price": 48.4,
+          "ma20": 47.12,
           "status": "MA20上方",
-          "weight": 0.32501645180467226
+          "weight": 0.32552526171643864
         },
         {
           "symbol": "VRTX",
@@ -586051,10 +586021,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "VRTX",
-          "price": 540,
-          "ma20": 538.24,
+          "price": 541.07,
+          "ma20": 537.9,
           "status": "MA20上方",
-          "weight": 0.22242785773484586
+          "weight": 0.21891619972458312
         },
         {
           "symbol": "VRT",
@@ -586063,10 +586033,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "VRT",
-          "price": 178.85,
-          "ma20": 189.68,
+          "price": 185.03,
+          "ma20": 189.22,
           "status": "MA20下方",
-          "weight": 0.10814029168962204
+          "weight": 0.11013839977258222
         },
         {
           "symbol": "VTRS",
@@ -586075,10 +586045,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "VTRS",
-          "price": 20.21,
-          "ma20": 20.22,
-          "status": "MA20下方",
-          "weight": 0.03784318643018715
+          "price": 20.19,
+          "ma20": 20.19,
+          "status": "MA20上方",
+          "weight": 0.03713023769769101
         },
         {
           "symbol": "VICI",
@@ -586087,10 +586057,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "VICI",
-          "price": 24.27,
-          "ma20": 24.62,
+          "price": 24.32,
+          "ma20": 24.59,
           "status": "MA20下方",
-          "weight": 0.043302639841743436
+          "weight": 0.04274409060515948
         },
         {
           "symbol": "V",
@@ -586099,10 +586069,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "V",
-          "price": 437.47,
-          "ma20": 422.82,
+          "price": 439.72,
+          "ma20": 423.66,
           "status": "MA20上方",
-          "weight": 1.186931293776457
+          "weight": 1.1919305622042564
         },
         {
           "symbol": "VST",
@@ -586111,10 +586081,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "VST",
-          "price": 131.05,
-          "ma20": 127.9,
+          "price": 137.04,
+          "ma20": 128.2,
           "status": "MA20上方",
-          "weight": 0.06551243828423808
+          "weight": 0.06612896136080992
         },
         {
           "symbol": "VMRK",
@@ -586123,10 +586093,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "VMRK",
-          "price": 65.66,
-          "ma20": 64.67,
+          "price": 65.5,
+          "ma20": 64.66,
           "status": "MA20上方",
-          "weight": 0.0759560869040306
+          "weight": 0.07536339345185913
         },
         {
           "symbol": "VMC",
@@ -586135,10 +586105,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "VMC",
-          "price": 278.15,
-          "ma20": 283.32,
-          "status": "MA20下方",
-          "weight": 0.058298339607259664
+          "price": 290.63,
+          "ma20": 283.49,
+          "status": "MA20上方",
+          "weight": 0.057437967075770334
         },
         {
           "symbol": "VYLR",
@@ -586147,10 +586117,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "VYLR",
-          "price": 69.86,
-          "ma20": 70.14,
-          "status": "MA20下方",
-          "weight": 0.07641630529078991
+          "price": 70.62,
+          "ma20": 70.04,
+          "status": "MA20上方",
+          "weight": 0.07437076720102974
         },
         {
           "symbol": "WRB",
@@ -586159,10 +586129,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "WRB",
-          "price": 76.86,
-          "ma20": 77.58,
+          "price": 76.5,
+          "ma20": 77.56,
           "status": "MA20下方",
-          "weight": 0.028082345482253177
+          "weight": 0.027839657051039336
         },
         {
           "symbol": "GWW",
@@ -586171,10 +586141,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "GWW",
-          "price": 1460.38,
-          "ma20": 1447.72,
+          "price": 1462.24,
+          "ma20": 1447.19,
           "status": "MA20上方",
-          "weight": 0.10222362785461861
+          "weight": 0.10121579269568245
         },
         {
           "symbol": "WAB",
@@ -586183,10 +586153,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "WAB",
-          "price": 293.82,
-          "ma20": 292.83,
+          "price": 293.2,
+          "ma20": 292.32,
           "status": "MA20上方",
-          "weight": 0.07949345175912163
+          "weight": 0.07917547931615544
         },
         {
           "symbol": "WMT",
@@ -586195,10 +586165,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "WMT",
-          "price": 126.31,
-          "ma20": 127.93,
+          "price": 126.22,
+          "ma20": 127.96,
           "status": "MA20下方",
-          "weight": 0.899907423913142
+          "weight": 0.899821712293517
         },
         {
           "symbol": "DIS",
@@ -586207,10 +586177,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "DIS",
-          "price": 133.07,
-          "ma20": 124.24,
+          "price": 133.17,
+          "ma20": 124.94,
           "status": "MA20上方",
-          "weight": 0.3685847950723225
+          "weight": 0.3671874899734719
         },
         {
           "symbol": "WM",
@@ -586219,10 +586189,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "WM",
-          "price": 243.54,
-          "ma20": 242.87,
+          "price": 244.16,
+          "ma20": 243.21,
           "status": "MA20上方",
-          "weight": 0.14602859756949146
+          "weight": 0.1448101328571079
         },
         {
           "symbol": "WAT",
@@ -586231,10 +586201,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "WAT",
-          "price": 480.19,
-          "ma20": 465.98,
+          "price": 475.31,
+          "ma20": 465.97,
           "status": "MA20上方",
-          "weight": 0.07612252754063636
+          "weight": 0.07552883116033068
         },
         {
           "symbol": "WEC",
@@ -586243,10 +586213,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "WEC",
-          "price": 118.64,
-          "ma20": 117.91,
+          "price": 118.09,
+          "ma20": 117.96,
           "status": "MA20上方",
-          "weight": 0.06258067670932704
+          "weight": 0.06197998416289879
         },
         {
           "symbol": "WFC",
@@ -586255,10 +586225,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "WFC",
-          "price": 79.4,
-          "ma20": 82.05,
+          "price": 79.37,
+          "ma20": 81.74,
           "status": "MA20下方",
-          "weight": 0.3879630973836445
+          "weight": 0.38393880994580193
         },
         {
           "symbol": "WELL",
@@ -586267,10 +586237,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "WELL",
-          "price": 254.4,
-          "ma20": 246.69,
+          "price": 252.41,
+          "ma20": 246.93,
           "status": "MA20上方",
-          "weight": 0.294798452370791
+          "weight": 0.29329097753672734
         },
         {
           "symbol": "WST",
@@ -586279,10 +586249,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "WST",
-          "price": 359.82,
-          "ma20": 388.72,
+          "price": 360.39,
+          "ma20": 386.11,
           "status": "MA20下方",
-          "weight": 0.04206937488376103
+          "weight": 0.04030463639478784
         },
         {
           "symbol": "WDC",
@@ -586291,10 +586261,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "WDC",
-          "price": 298.52,
-          "ma20": 299.01,
-          "status": "MA20下方",
-          "weight": 0.17315741868179238
+          "price": 315.12,
+          "ma20": 300.31,
+          "status": "MA20上方",
+          "weight": 0.17215447943551115
         },
         {
           "symbol": "WY",
@@ -586303,10 +586273,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "WY",
-          "price": 20.12,
+          "price": 20.64,
           "ma20": 20.37,
-          "status": "MA20下方",
-          "weight": 0.02358744563946037
+          "status": "MA20上方",
+          "weight": 0.023096106755409174
         },
         {
           "symbol": "WSM",
@@ -586315,10 +586285,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "WSM",
-          "price": 187.8,
-          "ma20": 221.72,
+          "price": 189.4,
+          "ma20": 218.11,
           "status": "MA20下方",
-          "weight": 0.0358569279897293
+          "weight": 0.03546382877963197
         },
         {
           "symbol": "WMB",
@@ -586327,10 +586297,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "WMB",
-          "price": 73.53,
-          "ma20": 68.8,
+          "price": 73.34,
+          "ma20": 69.1,
           "status": "MA20上方",
-          "weight": 0.14283213522311103
+          "weight": 0.14399196818975762
         },
         {
           "symbol": "WTW",
@@ -586339,10 +586309,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "WTW",
-          "price": 360.07,
-          "ma20": 343.75,
+          "price": 355.59,
+          "ma20": 344.89,
           "status": "MA20上方",
-          "weight": 0.053244961242843926
+          "weight": 0.05349653900303262
         },
         {
           "symbol": "WDAY",
@@ -586351,10 +586321,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "WDAY",
-          "price": 176.4,
-          "ma20": 180.28,
+          "price": 172.24,
+          "ma20": 179.45,
           "status": "MA20下方",
-          "weight": 0.0551229330040643
+          "weight": 0.05653056631112327
         },
         {
           "symbol": "WYNN",
@@ -586363,10 +586333,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "WYNN",
-          "price": 84.2,
-          "ma20": 83.94,
+          "price": 84.64,
+          "ma20": 83.81,
           "status": "MA20上方",
-          "weight": 0.009575349877017917
+          "weight": 0.009629477285823732
         },
         {
           "symbol": "XEL",
@@ -586375,10 +586345,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "XEL",
-          "price": 79.78,
-          "ma20": 80.92,
+          "price": 79.29,
+          "ma20": 80.88,
           "status": "MA20下方",
-          "weight": 0.08140852173452522
+          "weight": 0.07988936809452972
         },
         {
           "symbol": "XYL",
@@ -586387,10 +586357,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "XYL",
-          "price": 99.23,
-          "ma20": 96.54,
+          "price": 99.17,
+          "ma20": 96.65,
           "status": "MA20上方",
-          "weight": 0.0371724106115772
+          "weight": 0.03705904935040931
         },
         {
           "symbol": "YUM",
@@ -586399,10 +586369,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "YUM",
-          "price": 168.54,
-          "ma20": 163.74,
+          "price": 169.14,
+          "ma20": 164.18,
           "status": "MA20上方",
-          "weight": 0.073362219874518
+          "weight": 0.07357165293647314
         },
         {
           "symbol": "ZBRA",
@@ -586411,10 +586381,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ZBRA",
-          "price": 325.84,
-          "ma20": 322.22,
+          "price": 323.63,
+          "ma20": 322.34,
           "status": "MA20上方",
-          "weight": 0.024565033715909842
+          "weight": 0.024448685353761546
         },
         {
           "symbol": "ZBH",
@@ -586423,10 +586393,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ZBH",
-          "price": 107.32,
-          "ma20": 105.95,
+          "price": 107.11,
+          "ma20": 105.94,
           "status": "MA20上方",
-          "weight": 0.033460583884381355
+          "weight": 0.03273962118013352
         },
         {
           "symbol": "ZTS",
@@ -586435,10 +586405,10 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "source_field",
           "sectorMarket": "sp500",
           "sourceSymbol": "ZTS",
-          "price": 83.98,
-          "ma20": 81.87,
+          "price": 83.38,
+          "ma20": 81.92,
           "status": "MA20上方",
-          "weight": 0.05533549574478973
+          "weight": 0.055507860476935414
         }
       ],
       "missingSamples": []
@@ -586448,19 +586418,14 @@ window.MARKET_SNAPSHOT = {
       "method": "equal_weight_above_ma20",
       "sourceUrl": "https://yfiua.github.io/index-constituents/constituents-csi300.csv",
       "benchmarkCode": "CSI300",
-      "generatedAt": "2026-12-09T10:36:43.477Z",
+      "generatedAt": "2026-12-10T02:42:14.589Z",
       "coverage": {
         "total": 300,
         "effective": 299,
-        "aboveMa20": 152,
+        "aboveMa20": 168,
         "missing": 1
       },
       "series": [
-        {
-          "value": 42.5,
-          "above": 127,
-          "effective": 299
-        },
         {
           "value": 40.8,
           "above": 122,
@@ -587655,6 +587620,11 @@ window.MARKET_SNAPSHOT = {
           "value": 50.8,
           "above": 152,
           "effective": 299
+        },
+        {
+          "value": 56.2,
+          "above": 168,
+          "effective": 299
         }
       ],
       "benchmarkSeries": [],
@@ -587663,7 +587633,7 @@ window.MARKET_SNAPSHOT = {
           "sector": "电子",
           "total": 34,
           "effective": 34,
-          "aboveMa20": 17,
+          "aboveMa20": 19,
           "missing": 0,
           "weightCovered": 0,
           "weightMissing": 0,
@@ -587675,14 +587645,14 @@ window.MARKET_SNAPSHOT = {
             "rule_infer": 1,
             "unknown": 0
           },
-          "breadth": 50,
+          "breadth": 55.9,
           "weightedBreadth": null
         },
         {
           "sector": "非银金融",
           "total": 29,
           "effective": 28,
-          "aboveMa20": 10,
+          "aboveMa20": 16,
           "missing": 1,
           "weightCovered": 0,
           "weightMissing": 0,
@@ -587694,14 +587664,14 @@ window.MARKET_SNAPSHOT = {
             "rule_infer": 16,
             "unknown": 0
           },
-          "breadth": 35.7,
+          "breadth": 57.1,
           "weightedBreadth": null
         },
         {
           "sector": "银行",
           "total": 24,
           "effective": 24,
-          "aboveMa20": 9,
+          "aboveMa20": 6,
           "missing": 0,
           "weightCovered": 0,
           "weightMissing": 0,
@@ -587713,14 +587683,14 @@ window.MARKET_SNAPSHOT = {
             "rule_infer": 22,
             "unknown": 0
           },
-          "breadth": 37.5,
+          "breadth": 25,
           "weightedBreadth": null
         },
         {
           "sector": "交通运输",
           "total": 17,
           "effective": 17,
-          "aboveMa20": 10,
+          "aboveMa20": 11,
           "missing": 0,
           "weightCovered": 0,
           "weightMissing": 0,
@@ -587732,14 +587702,14 @@ window.MARKET_SNAPSHOT = {
             "rule_infer": 1,
             "unknown": 0
           },
-          "breadth": 58.8,
+          "breadth": 64.7,
           "weightedBreadth": null
         },
         {
           "sector": "医药生物",
           "total": 16,
           "effective": 16,
-          "aboveMa20": 7,
+          "aboveMa20": 12,
           "missing": 0,
           "weightCovered": 0,
           "weightMissing": 0,
@@ -587751,7 +587721,7 @@ window.MARKET_SNAPSHOT = {
             "rule_infer": 10,
             "unknown": 0
           },
-          "breadth": 43.8,
+          "breadth": 75,
           "weightedBreadth": null
         },
         {
@@ -587777,7 +587747,7 @@ window.MARKET_SNAPSHOT = {
           "sector": "计算机",
           "total": 14,
           "effective": 14,
-          "aboveMa20": 13,
+          "aboveMa20": 12,
           "missing": 0,
           "weightCovered": 0,
           "weightMissing": 0,
@@ -587789,7 +587759,7 @@ window.MARKET_SNAPSHOT = {
             "rule_infer": 1,
             "unknown": 0
           },
-          "breadth": 92.9,
+          "breadth": 85.7,
           "weightedBreadth": null
         },
         {
@@ -587815,7 +587785,7 @@ window.MARKET_SNAPSHOT = {
           "sector": "汽车",
           "total": 13,
           "effective": 13,
-          "aboveMa20": 2,
+          "aboveMa20": 3,
           "missing": 0,
           "weightCovered": 0,
           "weightMissing": 0,
@@ -587827,14 +587797,14 @@ window.MARKET_SNAPSHOT = {
             "rule_infer": 3,
             "unknown": 0
           },
-          "breadth": 15.4,
+          "breadth": 23.1,
           "weightedBreadth": null
         },
         {
           "sector": "食品饮料",
           "total": 13,
           "effective": 13,
-          "aboveMa20": 12,
+          "aboveMa20": 13,
           "missing": 0,
           "weightCovered": 0,
           "weightMissing": 0,
@@ -587846,14 +587816,14 @@ window.MARKET_SNAPSHOT = {
             "rule_infer": 3,
             "unknown": 0
           },
-          "breadth": 92.3,
+          "breadth": 100,
           "weightedBreadth": null
         },
         {
           "sector": "国防军工",
           "total": 11,
           "effective": 11,
-          "aboveMa20": 3,
+          "aboveMa20": 5,
           "missing": 0,
           "weightCovered": 0,
           "weightMissing": 0,
@@ -587865,7 +587835,7 @@ window.MARKET_SNAPSHOT = {
             "rule_infer": 2,
             "unknown": 0
           },
-          "breadth": 27.3,
+          "breadth": 45.5,
           "weightedBreadth": null
         },
         {
@@ -587910,6 +587880,25 @@ window.MARKET_SNAPSHOT = {
           "sector": "机械设备",
           "total": 8,
           "effective": 8,
+          "aboveMa20": 6,
+          "missing": 0,
+          "weightCovered": 0,
+          "weightMissing": 0,
+          "effectiveWeight": 0,
+          "aboveWeight": 0,
+          "sourceCounts": {
+            "source_field": 0,
+            "manual_map": 7,
+            "rule_infer": 1,
+            "unknown": 0
+          },
+          "breadth": 75,
+          "weightedBreadth": null
+        },
+        {
+          "sector": "通信",
+          "total": 8,
+          "effective": 8,
           "aboveMa20": 5,
           "missing": 0,
           "weightCovered": 0,
@@ -587926,29 +587915,10 @@ window.MARKET_SNAPSHOT = {
           "weightedBreadth": null
         },
         {
-          "sector": "通信",
-          "total": 8,
-          "effective": 8,
-          "aboveMa20": 4,
-          "missing": 0,
-          "weightCovered": 0,
-          "weightMissing": 0,
-          "effectiveWeight": 0,
-          "aboveWeight": 0,
-          "sourceCounts": {
-            "source_field": 0,
-            "manual_map": 7,
-            "rule_infer": 1,
-            "unknown": 0
-          },
-          "breadth": 50,
-          "weightedBreadth": null
-        },
-        {
           "sector": "石油石化",
           "total": 7,
           "effective": 7,
-          "aboveMa20": 3,
+          "aboveMa20": 2,
           "missing": 0,
           "weightCovered": 0,
           "weightMissing": 0,
@@ -587960,14 +587930,14 @@ window.MARKET_SNAPSHOT = {
             "rule_infer": 2,
             "unknown": 0
           },
-          "breadth": 42.9,
+          "breadth": 28.6,
           "weightedBreadth": null
         },
         {
           "sector": "家用电器",
           "total": 5,
           "effective": 5,
-          "aboveMa20": 3,
+          "aboveMa20": 4,
           "missing": 0,
           "weightCovered": 0,
           "weightMissing": 0,
@@ -587979,14 +587949,14 @@ window.MARKET_SNAPSHOT = {
             "rule_infer": 0,
             "unknown": 0
           },
-          "breadth": 60,
+          "breadth": 80,
           "weightedBreadth": null
         },
         {
           "sector": "有色金属",
           "total": 5,
           "effective": 5,
-          "aboveMa20": 2,
+          "aboveMa20": 3,
           "missing": 0,
           "weightCovered": 0,
           "weightMissing": 0,
@@ -587998,7 +587968,7 @@ window.MARKET_SNAPSHOT = {
             "rule_infer": 3,
             "unknown": 0
           },
-          "breadth": 40,
+          "breadth": 60,
           "weightedBreadth": null
         },
         {
@@ -588062,7 +588032,7 @@ window.MARKET_SNAPSHOT = {
           "sector": "建筑材料",
           "total": 3,
           "effective": 3,
-          "aboveMa20": 2,
+          "aboveMa20": 3,
           "missing": 0,
           "weightCovered": 0,
           "weightMissing": 0,
@@ -588074,7 +588044,7 @@ window.MARKET_SNAPSHOT = {
             "rule_infer": 0,
             "unknown": 0
           },
-          "breadth": 66.7,
+          "breadth": 100,
           "weightedBreadth": null
         },
         {
@@ -588157,7 +588127,7 @@ window.MARKET_SNAPSHOT = {
           "sector": "美容护理",
           "total": 1,
           "effective": 1,
-          "aboveMa20": 0,
+          "aboveMa20": 1,
           "missing": 0,
           "weightCovered": 0,
           "weightMissing": 0,
@@ -588169,7 +588139,7 @@ window.MARKET_SNAPSHOT = {
             "rule_infer": 0,
             "unknown": 0
           },
-          "breadth": 0,
+          "breadth": 100,
           "weightedBreadth": null
         },
         {
@@ -588214,7 +588184,7 @@ window.MARKET_SNAPSHOT = {
           "sector": "未分类",
           "total": 26,
           "effective": 26,
-          "aboveMa20": 17,
+          "aboveMa20": 15,
           "missing": 0,
           "weightCovered": 0,
           "weightMissing": 0,
@@ -588226,7 +588196,7 @@ window.MARKET_SNAPSHOT = {
             "rule_infer": 0,
             "unknown": 26
           },
-          "breadth": 65.4,
+          "breadth": 57.7,
           "weightedBreadth": null
         }
       ],
@@ -588243,8 +588213,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "000001.SZ",
-          "price": 12.08,
-          "ma20": 12.19,
+          "price": 12.05,
+          "ma20": 12.2,
           "status": "MA20下方",
           "weight": 0.3630363036303629
         },
@@ -588255,7 +588225,7 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "000002.SZ",
-          "price": 3.06,
+          "price": 3.19,
           "ma20": 2.95,
           "status": "MA20上方",
           "weight": 0.07700770077007697
@@ -588267,8 +588237,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "000063.SZ",
-          "price": 27.35,
-          "ma20": 27.24,
+          "price": 27.37,
+          "ma20": 27.21,
           "status": "MA20上方",
           "weight": 0.44004400440043984
         },
@@ -588279,8 +588249,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "000100.SZ",
-          "price": 4.89,
-          "ma20": 4.82,
+          "price": 4.93,
+          "ma20": 4.84,
           "status": "MA20上方",
           "weight": 0.4510451045104508
         },
@@ -588291,7 +588261,7 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "000157.SZ",
-          "price": 6.02,
+          "price": 6.06,
           "ma20": 5.97,
           "status": "MA20上方",
           "weight": 0.13201320132013192
@@ -588303,8 +588273,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "000166.SZ",
-          "price": 4.31,
-          "ma20": 4.32,
+          "price": 4.32,
+          "ma20": 4.33,
           "status": "MA20下方",
           "weight": 0.15401540154015395
         },
@@ -588315,8 +588285,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "000301.SZ",
-          "price": 9.18,
-          "ma20": 9.49,
+          "price": 9.19,
+          "ma20": 9.46,
           "status": "MA20下方",
           "weight": 0.11001100110010996
         },
@@ -588327,9 +588297,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "000333.SZ",
-          "price": 92.6,
-          "ma20": 92.92,
-          "status": "MA20下方",
+          "price": 93.36,
+          "ma20": 93.18,
+          "status": "MA20上方",
           "weight": 1.3751375137513744
         },
         {
@@ -588339,8 +588309,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "000338.SZ",
-          "price": 18.63,
-          "ma20": 18.96,
+          "price": 18.79,
+          "ma20": 18.91,
           "status": "MA20下方",
           "weight": 0.5500550055005498
         },
@@ -588351,8 +588321,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "unknown",
           "sectorMarket": "csi300",
           "sourceSymbol": "000408.SZ",
-          "price": 62.2,
-          "ma20": 62.28,
+          "price": 62.14,
+          "ma20": 62.16,
           "status": "MA20下方",
           "weight": 0.2090209020902089
         },
@@ -588363,8 +588333,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "000425.SZ",
-          "price": 6.17,
-          "ma20": 6.37,
+          "price": 6.29,
+          "ma20": 6.36,
           "status": "MA20下方",
           "weight": 0.2530253025302529
         },
@@ -588375,8 +588345,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "unknown",
           "sectorMarket": "csi300",
           "sourceSymbol": "000538.SZ",
-          "price": 57.49,
-          "ma20": 55.77,
+          "price": 57.89,
+          "ma20": 55.93,
           "status": "MA20上方",
           "weight": 0.16501650165016493
         },
@@ -588387,8 +588357,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "000568.SZ",
-          "price": 88.25,
-          "ma20": 81.39,
+          "price": 92.71,
+          "ma20": 82.19,
           "status": "MA20上方",
           "weight": 0.22002200220021992
         },
@@ -588399,8 +588369,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "000596.SZ",
-          "price": 114.21,
-          "ma20": 108.73,
+          "price": 121.34,
+          "ma20": 109.51,
           "status": "MA20上方",
           "weight": 0.05500550055005498
         },
@@ -588411,8 +588381,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "000617.SZ",
-          "price": 6.23,
-          "ma20": 6.13,
+          "price": 6.31,
+          "ma20": 6.14,
           "status": "MA20上方",
           "weight": 0.06600660066006596
         },
@@ -588423,8 +588393,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "000625.SZ",
-          "price": 6.38,
-          "ma20": 6.6,
+          "price": 6.42,
+          "ma20": 6.58,
           "status": "MA20下方",
           "weight": 0.13201320132013192
         },
@@ -588436,8 +588406,8 @@ window.MARKET_SNAPSHOT = {
           "sectorMarket": "csi300",
           "sourceSymbol": "000630.SZ",
           "price": 4.43,
-          "ma20": 4.44,
-          "status": "MA20下方",
+          "ma20": 4.42,
+          "status": "MA20上方",
           "weight": 0.18701870187018693
         },
         {
@@ -588447,8 +588417,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "000651.SZ",
-          "price": 38.98,
-          "ma20": 40.31,
+          "price": 39.19,
+          "ma20": 40.33,
           "status": "MA20下方",
           "weight": 0.6270627062706267
         },
@@ -588459,9 +588429,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "000661.SZ",
-          "price": 70.73,
-          "ma20": 70.95,
-          "status": "MA20下方",
+          "price": 72.97,
+          "ma20": 71.04,
+          "status": "MA20上方",
           "weight": null
         },
         {
@@ -588471,7 +588441,7 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "000708.SZ",
-          "price": 12.4,
+          "price": 12.23,
           "ma20": 12.68,
           "status": "MA20下方",
           "weight": 0.04400440044004398
@@ -588483,7 +588453,7 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "000725.SZ",
-          "price": 4.35,
+          "price": 4.36,
           "ma20": 4.43,
           "status": "MA20下方",
           "weight": 1.1771177117711766
@@ -588495,8 +588465,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "000768.SZ",
-          "price": 19.54,
-          "ma20": 20.44,
+          "price": 19.67,
+          "ma20": 20.26,
           "status": "MA20下方",
           "weight": 0.11001100110010996
         },
@@ -588507,8 +588477,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "000776.SZ",
-          "price": 19.14,
-          "ma20": 18.82,
+          "price": 19.46,
+          "ma20": 18.86,
           "status": "MA20上方",
           "weight": 0.2530253025302529
         },
@@ -588519,8 +588489,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "000786.SZ",
-          "price": 16.45,
-          "ma20": 15.7,
+          "price": 16.9,
+          "ma20": 15.74,
           "status": "MA20上方",
           "weight": null
         },
@@ -588531,8 +588501,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "unknown",
           "sectorMarket": "csi300",
           "sourceSymbol": "000792.SZ",
-          "price": 23.76,
-          "ma20": 22.25,
+          "price": 23.8,
+          "ma20": 22.36,
           "status": "MA20上方",
           "weight": 0.3630363036303629
         },
@@ -588543,8 +588513,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "unknown",
           "sectorMarket": "csi300",
           "sourceSymbol": "000807.SZ",
-          "price": 20.66,
-          "ma20": 21.32,
+          "price": 20.21,
+          "ma20": 21.17,
           "status": "MA20下方",
           "weight": 0.17601760176017592
         },
@@ -588555,8 +588525,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "000858.SZ",
-          "price": 77,
-          "ma20": 73.47,
+          "price": 79.19,
+          "ma20": 73.8,
           "status": "MA20上方",
           "weight": 0.5390539053905388
         },
@@ -588567,9 +588537,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "000876.SZ",
-          "price": 6.83,
+          "price": 6.89,
           "ma20": 6.84,
-          "status": "MA20下方",
+          "status": "MA20上方",
           "weight": null
         },
         {
@@ -588579,8 +588549,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "000895.SZ",
-          "price": 27.04,
-          "ma20": 25.83,
+          "price": 27.47,
+          "ma20": 25.98,
           "status": "MA20上方",
           "weight": 0.08800880088008796
         },
@@ -588591,8 +588561,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "000938.SZ",
-          "price": 26.04,
-          "ma20": 24.37,
+          "price": 25.86,
+          "ma20": 24.4,
           "status": "MA20上方",
           "weight": 0.24202420242024192
         },
@@ -588603,9 +588573,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "000963.SZ",
-          "price": 24.12,
-          "ma20": 24.67,
-          "status": "MA20下方",
+          "price": 24.68,
+          "ma20": 24.59,
+          "status": "MA20上方",
           "weight": 0.09900990099009895
         },
         {
@@ -588615,8 +588585,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "000975.SZ",
-          "price": 25.63,
-          "ma20": 22.63,
+          "price": 25.37,
+          "ma20": 22.78,
           "status": "MA20上方",
           "weight": 0.11001100110010996
         },
@@ -588627,8 +588597,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "000977.SZ",
-          "price": 49.05,
-          "ma20": 48.3,
+          "price": 48.65,
+          "ma20": 47.93,
           "status": "MA20上方",
           "weight": 0.26402640264026384
         },
@@ -588639,7 +588609,7 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "000983.SZ",
-          "price": 6.17,
+          "price": 6.12,
           "ma20": 6.21,
           "status": "MA20下方",
           "weight": null
@@ -588651,8 +588621,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "000999.SZ",
-          "price": 26.68,
-          "ma20": 25.97,
+          "price": 27.03,
+          "ma20": 26.07,
           "status": "MA20上方",
           "weight": 0.05500550055005498
         },
@@ -588663,8 +588633,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "001391.SZ",
-          "price": 3.68,
-          "ma20": 3.82,
+          "price": 3.72,
+          "ma20": 3.81,
           "status": "MA20下方",
           "weight": 0.02200220022002199
         },
@@ -588675,8 +588645,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "001965.SZ",
-          "price": 10.79,
-          "ma20": 10.73,
+          "price": 10.78,
+          "ma20": 10.76,
           "status": "MA20上方",
           "weight": 0.06600660066006596
         },
@@ -588687,8 +588657,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "001979.SZ",
-          "price": 7.53,
-          "ma20": 7.41,
+          "price": 7.76,
+          "ma20": 7.43,
           "status": "MA20上方",
           "weight": 0.08800880088008796
         },
@@ -588699,9 +588669,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "002001.SZ",
-          "price": 25.3,
-          "ma20": 25.19,
-          "status": "MA20上方",
+          "price": 25.16,
+          "ma20": 25.17,
+          "status": "MA20下方",
           "weight": 0.16501650165016493
         },
         {
@@ -588711,8 +588681,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "002027.SZ",
-          "price": 5.5,
-          "ma20": 5.43,
+          "price": 5.62,
+          "ma20": 5.45,
           "status": "MA20上方",
           "weight": 0.18701870187018693
         },
@@ -588723,8 +588693,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "002028.SZ",
-          "price": 102,
-          "ma20": 107.98,
+          "price": 102.71,
+          "ma20": 107.46,
           "status": "MA20下方",
           "weight": 0.4070407040704068
         },
@@ -588735,8 +588705,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "002049.SZ",
-          "price": 53,
-          "ma20": 50.36,
+          "price": 53.27,
+          "ma20": 50.44,
           "status": "MA20上方",
           "weight": 0.2310231023102309
         },
@@ -588747,8 +588717,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "002050.SZ",
-          "price": 33.59,
-          "ma20": 33.41,
+          "price": 33.35,
+          "ma20": 33.34,
           "status": "MA20上方",
           "weight": 0.3630363036303629
         },
@@ -588759,8 +588729,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "002074.SZ",
-          "price": 21.21,
-          "ma20": 21.97,
+          "price": 21.46,
+          "ma20": 21.85,
           "status": "MA20下方",
           "weight": 0.11001100110010996
         },
@@ -588771,8 +588741,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "002142.SZ",
-          "price": 35.22,
-          "ma20": 34.94,
+          "price": 35.24,
+          "ma20": 35.03,
           "status": "MA20上方",
           "weight": 0.37403740374037386
         },
@@ -588783,8 +588753,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "002179.SZ",
-          "price": 35.24,
-          "ma20": 34.55,
+          "price": 35.29,
+          "ma20": 34.63,
           "status": "MA20上方",
           "weight": 0.22002200220021992
         },
@@ -588795,8 +588765,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "002230.SZ",
-          "price": 35.91,
-          "ma20": 36.04,
+          "price": 35.97,
+          "ma20": 35.98,
           "status": "MA20下方",
           "weight": 0.2970297029702969
         },
@@ -588807,8 +588777,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "002236.SZ",
-          "price": 14.98,
-          "ma20": 14.39,
+          "price": 14.97,
+          "ma20": 14.44,
           "status": "MA20上方",
           "weight": 0.12101210121012096
         },
@@ -588819,8 +588789,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "002241.SZ",
-          "price": 21.41,
-          "ma20": 22.54,
+          "price": 21.44,
+          "ma20": 22.38,
           "status": "MA20下方",
           "weight": 0.2090209020902089
         },
@@ -588831,8 +588801,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "002252.SZ",
-          "price": 4.57,
-          "ma20": 4.61,
+          "price": 4.6,
+          "ma20": 4.6,
           "status": "MA20下方",
           "weight": null
         },
@@ -588843,8 +588813,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "002304.SZ",
-          "price": 37.34,
-          "ma20": 35.42,
+          "price": 38.94,
+          "ma20": 35.57,
           "status": "MA20上方",
           "weight": 0.08800880088008796
         },
@@ -588855,8 +588825,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "002311.SZ",
-          "price": 50.29,
-          "ma20": 49.09,
+          "price": 50.52,
+          "ma20": 49.23,
           "status": "MA20上方",
           "weight": 0.14301430143014293
         },
@@ -588867,8 +588837,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "002352.SZ",
-          "price": 33.1,
-          "ma20": 33,
+          "price": 33.51,
+          "ma20": 33.04,
           "status": "MA20上方",
           "weight": 0.2750275027502749
         },
@@ -588879,8 +588849,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "002371.SZ",
-          "price": 530.98,
-          "ma20": 548.69,
+          "price": 545.99,
+          "ma20": 548.05,
           "status": "MA20下方",
           "weight": 1.2981298129812973
         },
@@ -588891,8 +588861,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "002384.SZ",
-          "price": 73.33,
-          "ma20": 77.95,
+          "price": 74.15,
+          "ma20": 76.97,
           "status": "MA20下方",
           "weight": 1.2651265126512645
         },
@@ -588903,8 +588873,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "002415.SZ",
-          "price": 35.4,
-          "ma20": 34.61,
+          "price": 35.35,
+          "ma20": 34.69,
           "status": "MA20上方",
           "weight": 0.47304730473047274
         },
@@ -588915,8 +588885,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "002422.SZ",
-          "price": 44.95,
-          "ma20": 43.55,
+          "price": 46.58,
+          "ma20": 43.7,
           "status": "MA20上方",
           "weight": 0.15401540154015395
         },
@@ -588927,8 +588897,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "002459.SZ",
-          "price": 5.03,
-          "ma20": 5.49,
+          "price": 5.19,
+          "ma20": 5.43,
           "status": "MA20下方",
           "weight": null
         },
@@ -588939,8 +588909,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "002460.SZ",
-          "price": 33.1,
-          "ma20": 33.94,
+          "price": 33.27,
+          "ma20": 33.78,
           "status": "MA20下方",
           "weight": 0.2750275027502749
         },
@@ -588951,8 +588921,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "002463.SZ",
-          "price": 78.73,
-          "ma20": 83.61,
+          "price": 79,
+          "ma20": 82.99,
           "status": "MA20下方",
           "weight": 0.7700770077007696
         },
@@ -588963,8 +588933,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "002466.SZ",
-          "price": 32.12,
-          "ma20": 32.85,
+          "price": 32.23,
+          "ma20": 32.7,
           "status": "MA20下方",
           "weight": 0.2310231023102309
         },
@@ -588975,8 +588945,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "002475.SZ",
-          "price": 46.19,
-          "ma20": 48.22,
+          "price": 46.07,
+          "ma20": 47.98,
           "status": "MA20下方",
           "weight": 1.3421342134213414
         },
@@ -588987,8 +588957,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "002493.SZ",
-          "price": 10.69,
-          "ma20": 10.9,
+          "price": 10.71,
+          "ma20": 10.86,
           "status": "MA20下方",
           "weight": 0.12101210121012096
         },
@@ -588999,8 +588969,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "002594.SZ",
-          "price": 71.56,
-          "ma20": 76.5,
+          "price": 72.98,
+          "ma20": 76.14,
           "status": "MA20下方",
           "weight": 0.8140814081408136
         },
@@ -589011,8 +588981,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "002600.SZ",
-          "price": 10.76,
-          "ma20": 10.7,
+          "price": 10.73,
+          "ma20": 10.67,
           "status": "MA20上方",
           "weight": 0.2310231023102309
         },
@@ -589023,7 +588993,7 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "002601.SZ",
-          "price": 14.76,
+          "price": 14.89,
           "ma20": 14.75,
           "status": "MA20上方",
           "weight": null
@@ -589035,8 +589005,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "002625.SZ",
-          "price": 17.26,
-          "ma20": 17.8,
+          "price": 17.33,
+          "ma20": 17.72,
           "status": "MA20下方",
           "weight": 0.1980198019801979
         },
@@ -589047,8 +589017,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "002648.SZ",
-          "price": 25.54,
-          "ma20": 23.85,
+          "price": 25.47,
+          "ma20": 23.96,
           "status": "MA20上方",
           "weight": 0.14301430143014293
         },
@@ -589059,8 +589029,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "unknown",
           "sectorMarket": "csi300",
           "sourceSymbol": "002709.SZ",
-          "price": 23.72,
-          "ma20": 24.66,
+          "price": 23.84,
+          "ma20": 24.49,
           "status": "MA20下方",
           "weight": 0.2750275027502749
         },
@@ -589071,8 +589041,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "002714.SZ",
-          "price": 43.73,
-          "ma20": 44.08,
+          "price": 43.71,
+          "ma20": 44.03,
           "status": "MA20下方",
           "weight": 0.3630363036303629
         },
@@ -589083,9 +589053,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "002736.SZ",
-          "price": 8.9,
-          "ma20": 8.93,
-          "status": "MA20下方",
+          "price": 9.01,
+          "ma20": 8.94,
+          "status": "MA20上方",
           "weight": 0.11001100110010996
         },
         {
@@ -589095,8 +589065,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "002916.SZ",
-          "price": 220.5,
-          "ma20": 220.1,
+          "price": 223.39,
+          "ma20": 219.71,
           "status": "MA20上方",
           "weight": 0.4950495049504948
         },
@@ -589107,8 +589077,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "002920.SZ",
-          "price": 74.5,
-          "ma20": 77.65,
+          "price": 74.68,
+          "ma20": 77.28,
           "status": "MA20下方",
           "weight": 0.09900990099009895
         },
@@ -589119,8 +589089,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "002938.SZ",
-          "price": 46.06,
-          "ma20": 47.68,
+          "price": 46.11,
+          "ma20": 47.36,
           "status": "MA20下方",
           "weight": 0.2750275027502749
         },
@@ -589131,8 +589101,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "003816.SZ",
-          "price": 4.88,
-          "ma20": 4.7,
+          "price": 4.81,
+          "ma20": 4.71,
           "status": "MA20上方",
           "weight": 0.11001100110010996
         },
@@ -589143,8 +589113,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "300014.SZ",
-          "price": 40.32,
-          "ma20": 44.1,
+          "price": 40.94,
+          "ma20": 43.8,
           "status": "MA20下方",
           "weight": 0.37403740374037386
         },
@@ -589155,8 +589125,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "unknown",
           "sectorMarket": "csi300",
           "sourceSymbol": "300015.SZ",
-          "price": 9.02,
-          "ma20": 8.85,
+          "price": 9.25,
+          "ma20": 8.88,
           "status": "MA20上方",
           "weight": 0.14301430143014293
         },
@@ -589167,8 +589137,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "300033.SZ",
-          "price": 200.23,
-          "ma20": 199.83,
+          "price": 201.61,
+          "ma20": 199.96,
           "status": "MA20上方",
           "weight": 0.28602860286028586
         },
@@ -589179,9 +589149,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "300059.SZ",
-          "price": 18.26,
-          "ma20": 18.33,
-          "status": "MA20下方",
+          "price": 18.36,
+          "ma20": 18.34,
+          "status": "MA20上方",
           "weight": 0.9680968096809677
         },
         {
@@ -589191,9 +589161,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "300122.SZ",
-          "price": 14.15,
-          "ma20": 14.13,
-          "status": "MA20上方",
+          "price": 14.09,
+          "ma20": 14.15,
+          "status": "MA20下方",
           "weight": 0.05500550055005498
         },
         {
@@ -589203,8 +589173,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "300124.SZ",
-          "price": 54.79,
-          "ma20": 53.92,
+          "price": 54.34,
+          "ma20": 53.98,
           "status": "MA20上方",
           "weight": 0.47304730473047274
         },
@@ -589215,8 +589185,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "300251.SZ",
-          "price": 10.76,
-          "ma20": 11.14,
+          "price": 10.7,
+          "ma20": 11.05,
           "status": "MA20下方",
           "weight": 0.06600660066006596
         },
@@ -589227,8 +589197,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "300274.SZ",
-          "price": 66.23,
-          "ma20": 72.69,
+          "price": 67.48,
+          "ma20": 72.15,
           "status": "MA20下方",
           "weight": 0.8690869086908687
         },
@@ -589239,8 +589209,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "300308.SZ",
-          "price": 404.52,
-          "ma20": 442.07,
+          "price": 413.53,
+          "ma20": 437.3,
           "status": "MA20下方",
           "weight": 5.225522552255223
         },
@@ -589251,8 +589221,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "300316.SZ",
-          "price": 31.28,
-          "ma20": 31.14,
+          "price": 31.36,
+          "ma20": 30.98,
           "status": "MA20上方",
           "weight": 0.14301430143014293
         },
@@ -589263,8 +589233,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "300347.SZ",
-          "price": 41.33,
-          "ma20": 44.42,
+          "price": 41.9,
+          "ma20": 44.06,
           "status": "MA20下方",
           "weight": null
         },
@@ -589275,8 +589245,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "300394.SZ",
-          "price": 137.19,
-          "ma20": 132.23,
+          "price": 138.82,
+          "ma20": 132.15,
           "status": "MA20上方",
           "weight": 0.7480748074807477
         },
@@ -589287,8 +589257,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "300408.SZ",
-          "price": 68.45,
-          "ma20": 70.27,
+          "price": 68.69,
+          "ma20": 69.79,
           "status": "MA20下方",
           "weight": 0.8360836083608356
         },
@@ -589299,8 +589269,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "unknown",
           "sectorMarket": "csi300",
           "sourceSymbol": "300413.SZ",
-          "price": 23.66,
-          "ma20": 28.71,
+          "price": 24,
+          "ma20": 28.25,
           "status": "MA20下方",
           "weight": 0.04400440044004398
         },
@@ -589311,8 +589281,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "300418.SZ",
-          "price": 33.71,
-          "ma20": 35.2,
+          "price": 33.74,
+          "ma20": 34.84,
           "status": "MA20下方",
           "weight": 0.14301430143014293
         },
@@ -589323,8 +589293,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "300433.SZ",
-          "price": 23.53,
-          "ma20": 24.47,
+          "price": 23.42,
+          "ma20": 24.24,
           "status": "MA20下方",
           "weight": 0.3960396039603958
         },
@@ -589335,8 +589305,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "300442.SZ",
-          "price": 48.74,
-          "ma20": 50.53,
+          "price": 48.59,
+          "ma20": 50.16,
           "status": "MA20下方",
           "weight": 0.2530253025302529
         },
@@ -589347,9 +589317,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "300476.SZ",
-          "price": 124.55,
-          "ma20": 125.4,
-          "status": "MA20下方",
+          "price": 128.68,
+          "ma20": 124.95,
+          "status": "MA20上方",
           "weight": 0.7920792079207916
         },
         {
@@ -589359,9 +589329,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "300498.SZ",
-          "price": 17.15,
+          "price": 17.07,
           "ma20": 17.09,
-          "status": "MA20上方",
+          "status": "MA20下方",
           "weight": 0.24202420242024192
         },
         {
@@ -589371,8 +589341,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "300502.SZ",
-          "price": 177.4,
-          "ma20": 190.3,
+          "price": 182.58,
+          "ma20": 189.15,
           "status": "MA20下方",
           "weight": 3.1793179317931775
         },
@@ -589383,8 +589353,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "300628.SZ",
-          "price": 42.75,
-          "ma20": 40.95,
+          "price": 42.57,
+          "ma20": 41.19,
           "status": "MA20上方",
           "weight": 0.06600660066006596
         },
@@ -589395,8 +589365,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "300661.SZ",
-          "price": 68,
-          "ma20": 76.89,
+          "price": 68.34,
+          "ma20": 76.1,
           "status": "MA20下方",
           "weight": 0.22002200220021992
         },
@@ -589407,8 +589377,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "300750.SZ",
-          "price": 199.58,
-          "ma20": 220.91,
+          "price": 203.2,
+          "ma20": 219.07,
           "status": "MA20下方",
           "weight": 3.905390539053903
         },
@@ -589419,8 +589389,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "unknown",
           "sectorMarket": "csi300",
           "sourceSymbol": "300759.SZ",
-          "price": 44.6,
-          "ma20": 42.42,
+          "price": 45.4,
+          "ma20": 42.48,
           "status": "MA20上方",
           "weight": null
         },
@@ -589431,8 +589401,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "300760.SZ",
-          "price": 186.38,
-          "ma20": 182.37,
+          "price": 186.8,
+          "ma20": 182.83,
           "status": "MA20上方",
           "weight": 0.3080308030803079
         },
@@ -589443,8 +589413,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "300782.SZ",
-          "price": 50.55,
-          "ma20": 51.23,
+          "price": 50.36,
+          "ma20": 51.03,
           "status": "MA20下方",
           "weight": null
         },
@@ -589455,8 +589425,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "300803.SZ",
-          "price": 43.37,
-          "ma20": 43.06,
+          "price": 43.88,
+          "ma20": 43.08,
           "status": "MA20上方",
           "weight": 0.12101210121012096
         },
@@ -589467,9 +589437,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "300832.SZ",
-          "price": 60.13,
-          "ma20": 60.37,
-          "status": "MA20下方",
+          "price": 61.33,
+          "ma20": 60.48,
+          "status": "MA20上方",
           "weight": 0.05500550055005498
         },
         {
@@ -589479,8 +589449,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "300866.SZ",
-          "price": 119.1,
-          "ma20": 112.95,
+          "price": 123.87,
+          "ma20": 113.86,
           "status": "MA20上方",
           "weight": 0.08800880088008796
         },
@@ -589491,9 +589461,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "300896.SZ",
-          "price": 81.31,
-          "ma20": 82.23,
-          "status": "MA20下方",
+          "price": 84.77,
+          "ma20": 82.17,
+          "status": "MA20上方",
           "weight": 0.05500550055005498
         },
         {
@@ -589503,8 +589473,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "300979.SZ",
-          "price": 38.45,
-          "ma20": 36.97,
+          "price": 39.82,
+          "ma20": 37.14,
           "status": "MA20上方",
           "weight": null
         },
@@ -589515,9 +589485,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "300999.SZ",
-          "price": 24.8,
-          "ma20": 25.01,
-          "status": "MA20下方",
+          "price": 25.33,
+          "ma20": 25,
+          "status": "MA20上方",
           "weight": 0.05500550055005498
         },
         {
@@ -589527,8 +589497,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "301236.SZ",
-          "price": 37.47,
-          "ma20": 35.18,
+          "price": 37.55,
+          "ma20": 35.44,
           "status": "MA20上方",
           "weight": 0.09900990099009895
         },
@@ -589539,8 +589509,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "301269.SZ",
-          "price": 98.34,
-          "ma20": 96.11,
+          "price": 99.94,
+          "ma20": 96.61,
           "status": "MA20上方",
           "weight": 0.09900990099009895
         },
@@ -589551,8 +589521,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "302132.SZ",
-          "price": 54.48,
-          "ma20": 71.3,
+          "price": 53.6,
+          "ma20": 71.25,
           "status": "MA20下方",
           "weight": 0.06600660066006596
         },
@@ -589563,8 +589533,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "600000.SS",
-          "price": 10.32,
-          "ma20": 10.52,
+          "price": 10.34,
+          "ma20": 10.53,
           "status": "MA20下方",
           "weight": 0.4290429042904288
         },
@@ -589575,8 +589545,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600009.SS",
-          "price": 24.68,
-          "ma20": 24.3,
+          "price": 25.19,
+          "ma20": 24.36,
           "status": "MA20上方",
           "weight": 0.11001100110010996
         },
@@ -589587,7 +589557,7 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "unknown",
           "sectorMarket": "csi300",
           "sourceSymbol": "600010.SS",
-          "price": 1.89,
+          "price": 1.88,
           "ma20": 1.91,
           "status": "MA20下方",
           "weight": 0.18701870187018693
@@ -589599,8 +589569,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600011.SS",
-          "price": 7.52,
-          "ma20": 7.73,
+          "price": 7.54,
+          "ma20": 7.72,
           "status": "MA20下方",
           "weight": 0.12101210121012096
         },
@@ -589611,8 +589581,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "600015.SS",
-          "price": 6.81,
-          "ma20": 6.75,
+          "price": 6.82,
+          "ma20": 6.76,
           "status": "MA20上方",
           "weight": 0.15401540154015395
         },
@@ -589635,8 +589605,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600018.SS",
-          "price": 5.93,
-          "ma20": 5.9,
+          "price": 5.92,
+          "ma20": 5.91,
           "status": "MA20上方",
           "weight": 0.05500550055005498
         },
@@ -589647,7 +589617,7 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "unknown",
           "sectorMarket": "csi300",
           "sourceSymbol": "600019.SS",
-          "price": 6.09,
+          "price": 6.08,
           "ma20": 6.16,
           "status": "MA20下方",
           "weight": 0.17601760176017592
@@ -589659,8 +589629,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "600023.SS",
-          "price": 5.36,
-          "ma20": 5.47,
+          "price": 5.33,
+          "ma20": 5.46,
           "status": "MA20下方",
           "weight": 0.07700770077007697
         },
@@ -589671,8 +589641,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600025.SS",
-          "price": 11.63,
-          "ma20": 11.44,
+          "price": 11.51,
+          "ma20": 11.48,
           "status": "MA20上方",
           "weight": 0.06600660066006596
         },
@@ -589683,8 +589653,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600026.SS",
-          "price": 17.35,
-          "ma20": 16.77,
+          "price": 16.91,
+          "ma20": 16.78,
           "status": "MA20上方",
           "weight": 0.11001100110010996
         },
@@ -589695,7 +589665,7 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600027.SS",
-          "price": 4.95,
+          "price": 5,
           "ma20": 5.16,
           "status": "MA20下方",
           "weight": 0.06600660066006596
@@ -589707,9 +589677,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "600028.SS",
-          "price": 5.86,
-          "ma20": 5.82,
-          "status": "MA20上方",
+          "price": 5.67,
+          "ma20": 5.83,
+          "status": "MA20下方",
           "weight": 0.24202420242024192
         },
         {
@@ -589719,9 +589689,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "600029.SS",
-          "price": 4.94,
+          "price": 5.03,
           "ma20": 4.97,
-          "status": "MA20下方",
+          "status": "MA20上方",
           "weight": 0.09900990099009895
         },
         {
@@ -589731,9 +589701,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "600030.SS",
-          "price": 25.3,
-          "ma20": 25.35,
-          "status": "MA20下方",
+          "price": 25.52,
+          "ma20": 25.37,
+          "status": "MA20上方",
           "weight": 1.0451045104510444
         },
         {
@@ -589743,9 +589713,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600031.SS",
-          "price": 18.43,
-          "ma20": 18.56,
-          "status": "MA20下方",
+          "price": 18.68,
+          "ma20": 18.58,
+          "status": "MA20上方",
           "weight": 0.3850385038503848
         },
         {
@@ -589755,7 +589725,7 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "600036.SS",
-          "price": 42.56,
+          "price": 42.53,
           "ma20": 42.83,
           "status": "MA20下方",
           "weight": 1.6391639163916383
@@ -589767,8 +589737,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600039.SS",
-          "price": 8.76,
-          "ma20": 8.67,
+          "price": 8.87,
+          "ma20": 8.68,
           "status": "MA20上方",
           "weight": 0.07700770077007697
         },
@@ -589779,7 +589749,7 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600048.SS",
-          "price": 5.26,
+          "price": 5.35,
           "ma20": 5.16,
           "status": "MA20上方",
           "weight": 0.12101210121012096
@@ -589791,7 +589761,7 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "unknown",
           "sectorMarket": "csi300",
           "sourceSymbol": "600050.SS",
-          "price": 4.31,
+          "price": 4.25,
           "ma20": 4.41,
           "status": "MA20下方",
           "weight": 0.2310231023102309
@@ -589803,9 +589773,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600061.SS",
-          "price": 5.89,
+          "price": 5.96,
           "ma20": 5.94,
-          "status": "MA20下方",
+          "status": "MA20上方",
           "weight": 0.06600660066006596
         },
         {
@@ -589815,8 +589785,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600066.SS",
-          "price": 31.94,
-          "ma20": 31.52,
+          "price": 31.89,
+          "ma20": 31.61,
           "status": "MA20上方",
           "weight": 0.13201320132013192
         },
@@ -589827,8 +589797,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600085.SS",
-          "price": 23.9,
-          "ma20": 23.73,
+          "price": 24.58,
+          "ma20": 23.76,
           "status": "MA20上方",
           "weight": 0.05500550055005498
         },
@@ -589839,9 +589809,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600089.SS",
-          "price": 18.09,
-          "ma20": 18.2,
-          "status": "MA20下方",
+          "price": 18.25,
+          "ma20": 18.21,
+          "status": "MA20上方",
           "weight": 0.4290429042904288
         },
         {
@@ -589851,8 +589821,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600104.SS",
-          "price": 9.39,
-          "ma20": 9.86,
+          "price": 9.31,
+          "ma20": 9.83,
           "status": "MA20下方",
           "weight": 0.16501650165016493
         },
@@ -589863,8 +589833,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "unknown",
           "sectorMarket": "csi300",
           "sourceSymbol": "600111.SS",
-          "price": 34.09,
-          "ma20": 33.44,
+          "price": 34.04,
+          "ma20": 33.31,
           "status": "MA20上方",
           "weight": 0.4510451045104508
         },
@@ -589875,9 +589845,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600115.SS",
-          "price": 3.38,
+          "price": 3.45,
           "ma20": 3.41,
-          "status": "MA20下方",
+          "status": "MA20上方",
           "weight": 0.12101210121012096
         },
         {
@@ -589887,8 +589857,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600150.SS",
-          "price": 36.67,
-          "ma20": 35.01,
+          "price": 36.72,
+          "ma20": 35.14,
           "status": "MA20上方",
           "weight": 0.5720572057205717
         },
@@ -589899,8 +589869,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600160.SS",
-          "price": 23.85,
-          "ma20": 26.4,
+          "price": 24,
+          "ma20": 26.01,
           "status": "MA20下方",
           "weight": 0.26402640264026384
         },
@@ -589911,8 +589881,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "600161.SS",
-          "price": 11.17,
-          "ma20": 11.42,
+          "price": 11.29,
+          "ma20": 11.37,
           "status": "MA20下方",
           "weight": null
         },
@@ -589923,8 +589893,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600176.SS",
-          "price": 28.13,
-          "ma20": 28.01,
+          "price": 29.02,
+          "ma20": 27.99,
           "status": "MA20上方",
           "weight": 0.6490649064906486
         },
@@ -589935,8 +589905,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600183.SS",
-          "price": 64.68,
-          "ma20": 66.25,
+          "price": 65.4,
+          "ma20": 65.73,
           "status": "MA20下方",
           "weight": 0.9570957095709565
         },
@@ -589947,8 +589917,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600188.SS",
-          "price": 16.8,
-          "ma20": 16.87,
+          "price": 16.73,
+          "ma20": 16.86,
           "status": "MA20下方",
           "weight": 0.12101210121012096
         },
@@ -589959,9 +589929,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "600196.SS",
-          "price": 21.19,
-          "ma20": 21.2,
-          "status": "MA20下方",
+          "price": 21.34,
+          "ma20": 21.12,
+          "status": "MA20上方",
           "weight": 0.11001100110010996
         },
         {
@@ -589971,7 +589941,7 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "unknown",
           "sectorMarket": "csi300",
           "sourceSymbol": "600219.SS",
-          "price": 4.28,
+          "price": 4.25,
           "ma20": 4.18,
           "status": "MA20上方",
           "weight": 0.09900990099009895
@@ -589983,8 +589953,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600233.SS",
-          "price": 19.17,
-          "ma20": 18.51,
+          "price": 19.68,
+          "ma20": 18.61,
           "status": "MA20上方",
           "weight": 0.09900990099009895
         },
@@ -589995,8 +589965,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "600276.SS",
-          "price": 48.75,
-          "ma20": 47.94,
+          "price": 49.13,
+          "ma20": 48,
           "status": "MA20上方",
           "weight": 0.8690869086908687
         },
@@ -590007,8 +589977,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "600309.SS",
-          "price": 69.94,
-          "ma20": 68.77,
+          "price": 70.25,
+          "ma20": 68.84,
           "status": "MA20上方",
           "weight": 0.48404840484048384
         },
@@ -590019,9 +589989,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600346.SS",
-          "price": 15.38,
-          "ma20": 15.41,
-          "status": "MA20下方",
+          "price": 15.65,
+          "ma20": 15.38,
+          "status": "MA20上方",
           "weight": 0.14301430143014293
         },
         {
@@ -590031,8 +590001,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "unknown",
           "sectorMarket": "csi300",
           "sourceSymbol": "600362.SS",
-          "price": 29.8,
-          "ma20": 29.68,
+          "price": 29.63,
+          "ma20": 29.54,
           "status": "MA20上方",
           "weight": 0.16501650165016493
         },
@@ -590043,8 +590013,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600372.SS",
-          "price": 10.73,
-          "ma20": 10.83,
+          "price": 10.66,
+          "ma20": 10.8,
           "status": "MA20下方",
           "weight": 0.09900990099009895
         },
@@ -590055,7 +590025,7 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600377.SS",
-          "price": 14.1,
+          "price": 13.95,
           "ma20": 14.41,
           "status": "MA20下方",
           "weight": null
@@ -590067,8 +590037,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600406.SS",
-          "price": 24.83,
-          "ma20": 24.48,
+          "price": 25.12,
+          "ma20": 24.58,
           "status": "MA20上方",
           "weight": 0.34103410341034085
         },
@@ -590079,8 +590049,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600415.SS",
-          "price": 12.2,
-          "ma20": 12.12,
+          "price": 12.36,
+          "ma20": 12.15,
           "status": "MA20上方",
           "weight": 0.11001100110010996
         },
@@ -590091,8 +590061,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600426.SS",
-          "price": 18.25,
-          "ma20": 18.21,
+          "price": 18.29,
+          "ma20": 18.2,
           "status": "MA20上方",
           "weight": 0.13201320132013192
         },
@@ -590103,8 +590073,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "unknown",
           "sectorMarket": "csi300",
           "sourceSymbol": "600436.SS",
-          "price": 136.2,
-          "ma20": 129.96,
+          "price": 142.36,
+          "ma20": 130.58,
           "status": "MA20上方",
           "weight": 0.13201320132013192
         },
@@ -590115,8 +590085,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600438.SS",
-          "price": 11.26,
-          "ma20": 11.38,
+          "price": 11.35,
+          "ma20": 11.36,
           "status": "MA20下方",
           "weight": 0.12101210121012096
         },
@@ -590127,7 +590097,7 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600460.SS",
-          "price": 24.36,
+          "price": 23.96,
           "ma20": 22.88,
           "status": "MA20上方",
           "weight": 0.2310231023102309
@@ -590139,8 +590109,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600482.SS",
-          "price": 29.19,
-          "ma20": 28.03,
+          "price": 30.26,
+          "ma20": 28.07,
           "status": "MA20上方",
           "weight": 0.13201320132013192
         },
@@ -590151,8 +590121,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "600489.SS",
-          "price": 18.9,
-          "ma20": 17.99,
+          "price": 18.94,
+          "ma20": 17.95,
           "status": "MA20上方",
           "weight": 0.1980198019801979
         },
@@ -590163,8 +590133,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600515.SS",
-          "price": 2.33,
-          "ma20": 2.45,
+          "price": 2.35,
+          "ma20": 2.44,
           "status": "MA20下方",
           "weight": 0.05500550055005498
         },
@@ -590175,8 +590145,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600519.SS",
-          "price": 1523,
-          "ma20": 1472.26,
+          "price": 1531,
+          "ma20": 1478.3,
           "status": "MA20上方",
           "weight": 2.7722772277227707
         },
@@ -590187,9 +590157,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600522.SS",
-          "price": 22.65,
-          "ma20": 22.69,
-          "status": "MA20下方",
+          "price": 22.68,
+          "ma20": 22.62,
+          "status": "MA20上方",
           "weight": 0.6270627062706267
         },
         {
@@ -590199,8 +590169,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "600547.SS",
-          "price": 25,
-          "ma20": 23.97,
+          "price": 24.81,
+          "ma20": 23.96,
           "status": "MA20上方",
           "weight": 0.15401540154015395
         },
@@ -590211,8 +590181,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "600570.SS",
-          "price": 23.65,
-          "ma20": 20.5,
+          "price": 23.42,
+          "ma20": 20.65,
           "status": "MA20上方",
           "weight": 0.12101210121012096
         },
@@ -590224,7 +590194,7 @@ window.MARKET_SNAPSHOT = {
           "sectorMarket": "csi300",
           "sourceSymbol": "600584.SS",
           "price": 56.55,
-          "ma20": 54.38,
+          "ma20": 54.48,
           "status": "MA20上方",
           "weight": 0.5610561056105609
         },
@@ -590235,9 +590205,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600585.SS",
-          "price": 17.8,
-          "ma20": 17.93,
-          "status": "MA20下方",
+          "price": 17.99,
+          "ma20": 17.94,
+          "status": "MA20上方",
           "weight": 0.15401540154015395
         },
         {
@@ -590247,8 +590217,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600588.SS",
-          "price": 8.62,
-          "ma20": 8.44,
+          "price": 8.57,
+          "ma20": 8.42,
           "status": "MA20上方",
           "weight": 0.06600660066006596
         },
@@ -590259,8 +590229,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "600600.SS",
-          "price": 58.83,
-          "ma20": 55.08,
+          "price": 59.29,
+          "ma20": 55.46,
           "status": "MA20上方",
           "weight": 0.06600660066006596
         },
@@ -590271,8 +590241,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600660.SS",
-          "price": 54.7,
-          "ma20": 55.89,
+          "price": 54.71,
+          "ma20": 55.83,
           "status": "MA20下方",
           "weight": 0.2970297029702969
         },
@@ -590283,8 +590253,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600674.SS",
-          "price": 18.32,
-          "ma20": 18.46,
+          "price": 18.3,
+          "ma20": 18.5,
           "status": "MA20下方",
           "weight": 0.09900990099009895
         },
@@ -590295,8 +590265,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600690.SS",
-          "price": 22.63,
-          "ma20": 22.26,
+          "price": 22.84,
+          "ma20": 22.37,
           "status": "MA20上方",
           "weight": 0.28602860286028586
         },
@@ -590307,8 +590277,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "600741.SS",
-          "price": 15.42,
-          "ma20": 15.87,
+          "price": 15.54,
+          "ma20": 15.82,
           "status": "MA20下方",
           "weight": 0.08800880088008796
         },
@@ -590319,8 +590289,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600760.SS",
-          "price": 43.19,
-          "ma20": 45.26,
+          "price": 42.89,
+          "ma20": 45.02,
           "status": "MA20下方",
           "weight": 0.17601760176017592
         },
@@ -590331,7 +590301,7 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "600795.SS",
-          "price": 5.41,
+          "price": 5.36,
           "ma20": 5.46,
           "status": "MA20下方",
           "weight": 0.15401540154015395
@@ -590343,8 +590313,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600803.SS",
-          "price": 21.14,
-          "ma20": 21.65,
+          "price": 21.16,
+          "ma20": 21.67,
           "status": "MA20下方",
           "weight": 0.05500550055005498
         },
@@ -590355,8 +590325,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "600809.SS",
-          "price": 150.8,
-          "ma20": 135.93,
+          "price": 154.85,
+          "ma20": 137.42,
           "status": "MA20上方",
           "weight": 0.1980198019801979
         },
@@ -590367,8 +590337,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "600845.SS",
-          "price": 16.69,
-          "ma20": 16.27,
+          "price": 16.73,
+          "ma20": 16.3,
           "status": "MA20上方",
           "weight": 0.05500550055005498
         },
@@ -590379,8 +590349,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600875.SS",
-          "price": 20.4,
-          "ma20": 20.64,
+          "price": 20.53,
+          "ma20": 20.57,
           "status": "MA20下方",
           "weight": 0.16501650165016493
         },
@@ -590391,8 +590361,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "600886.SS",
-          "price": 16.1,
-          "ma20": 16.2,
+          "price": 15.85,
+          "ma20": 16.21,
           "status": "MA20下方",
           "weight": 0.12101210121012096
         },
@@ -590403,8 +590373,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600887.SS",
-          "price": 34.41,
-          "ma20": 33,
+          "price": 34.73,
+          "ma20": 33.19,
           "status": "MA20上方",
           "weight": 0.5720572057205717
         },
@@ -590415,8 +590385,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600893.SS",
-          "price": 33.49,
-          "ma20": 33.73,
+          "price": 33.3,
+          "ma20": 33.48,
           "status": "MA20下方",
           "weight": 0.18701870187018693
         },
@@ -590427,8 +590397,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "600900.SS",
-          "price": 30.4,
-          "ma20": 30.96,
+          "price": 30.22,
+          "ma20": 30.99,
           "status": "MA20下方",
           "weight": 1.2101210121012096
         },
@@ -590439,8 +590409,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600905.SS",
-          "price": 3.11,
-          "ma20": 3.17,
+          "price": 3.12,
+          "ma20": 3.16,
           "status": "MA20下方",
           "weight": 0.1980198019801979
         },
@@ -590453,7 +590423,7 @@ window.MARKET_SNAPSHOT = {
           "sourceSymbol": "600918.SS",
           "price": 5.11,
           "ma20": 5.11,
-          "status": "MA20下方",
+          "status": "MA20上方",
           "weight": 0.06600660066006596
         },
         {
@@ -590463,9 +590433,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "600919.SS",
-          "price": 13.59,
-          "ma20": 13.55,
-          "status": "MA20上方",
+          "price": 13.46,
+          "ma20": 13.57,
+          "status": "MA20下方",
           "weight": 0.5940594059405938
         },
         {
@@ -590475,9 +590445,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "600926.SS",
-          "price": 17.86,
-          "ma20": 17.71,
-          "status": "MA20上方",
+          "price": 17.73,
+          "ma20": 17.73,
+          "status": "MA20下方",
           "weight": 0.2750275027502749
         },
         {
@@ -590487,8 +590457,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600930.SS",
-          "price": 4.17,
-          "ma20": 4.01,
+          "price": 4.18,
+          "ma20": 4.03,
           "status": "MA20上方",
           "weight": 0.05500550055005498
         },
@@ -590499,8 +590469,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600938.SS",
-          "price": 30.4,
-          "ma20": 30.42,
+          "price": 29.92,
+          "ma20": 30.4,
           "status": "MA20下方",
           "weight": 0.24202420242024192
         },
@@ -590511,9 +590481,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "unknown",
           "sectorMarket": "csi300",
           "sourceSymbol": "600941.SS",
-          "price": 105.7,
-          "ma20": 105.26,
-          "status": "MA20上方",
+          "price": 104.84,
+          "ma20": 105.57,
+          "status": "MA20下方",
           "weight": 0.2970297029702969
         },
         {
@@ -590523,8 +590493,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "600958.SS",
-          "price": 7.81,
-          "ma20": 8.03,
+          "price": 7.83,
+          "ma20": 8.01,
           "status": "MA20下方",
           "weight": 0.18701870187018693
         },
@@ -590535,8 +590505,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "600989.SS",
-          "price": 21.31,
-          "ma20": 20.43,
+          "price": 21.07,
+          "ma20": 20.46,
           "status": "MA20上方",
           "weight": 0.16501650165016493
         },
@@ -590547,8 +590517,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "600999.SS",
-          "price": 15.36,
-          "ma20": 15.66,
+          "price": 15.56,
+          "ma20": 15.64,
           "status": "MA20下方",
           "weight": 0.2970297029702969
         },
@@ -590559,7 +590529,7 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "601006.SS",
-          "price": 4.71,
+          "price": 4.7,
           "ma20": 4.85,
           "status": "MA20下方",
           "weight": 0.2090209020902089
@@ -590571,9 +590541,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "601009.SS",
-          "price": 13.2,
-          "ma20": 13.18,
-          "status": "MA20上方",
+          "price": 13.11,
+          "ma20": 13.21,
+          "status": "MA20下方",
           "weight": 0.2310231023102309
         },
         {
@@ -590583,8 +590553,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601012.SS",
-          "price": 10.7,
-          "ma20": 11.02,
+          "price": 10.79,
+          "ma20": 10.97,
           "status": "MA20下方",
           "weight": 0.2970297029702969
         },
@@ -590595,8 +590565,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601018.SS",
-          "price": 3.67,
-          "ma20": 3.62,
+          "price": 3.66,
+          "ma20": 3.63,
           "status": "MA20上方",
           "weight": 0.04400440044004398
         },
@@ -590607,9 +590577,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "601021.SS",
-          "price": 43.61,
+          "price": 44.91,
           "ma20": 44.52,
-          "status": "MA20下方",
+          "status": "MA20上方",
           "weight": 0.07700770077007697
         },
         {
@@ -590619,8 +590589,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601058.SS",
-          "price": 12.49,
-          "ma20": 12.36,
+          "price": 12.78,
+          "ma20": 12.39,
           "status": "MA20上方",
           "weight": 0.11001100110010996
         },
@@ -590643,9 +590613,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601066.SS",
-          "price": 21.45,
-          "ma20": 21.76,
-          "status": "MA20下方",
+          "price": 21.81,
+          "ma20": 21.77,
+          "status": "MA20上方",
           "weight": 0.14301430143014293
         },
         {
@@ -590655,8 +590625,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601077.SS",
-          "price": 7.03,
-          "ma20": 7.19,
+          "price": 6.99,
+          "ma20": 7.18,
           "status": "MA20下方",
           "weight": 0.12101210121012096
         },
@@ -590667,7 +590637,7 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601088.SS",
-          "price": 49.89,
+          "price": 49.04,
           "ma20": 50.49,
           "status": "MA20下方",
           "weight": 0.4070407040704068
@@ -590679,8 +590649,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601100.SS",
-          "price": 104.11,
-          "ma20": 92.92,
+          "price": 103.49,
+          "ma20": 93.63,
           "status": "MA20上方",
           "weight": 0.2090209020902089
         },
@@ -590691,9 +590661,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601111.SS",
-          "price": 6.03,
-          "ma20": 6.06,
-          "status": "MA20下方",
+          "price": 6.17,
+          "ma20": 6.05,
+          "status": "MA20上方",
           "weight": 0.11001100110010996
         },
         {
@@ -590703,8 +590673,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601117.SS",
-          "price": 7.05,
-          "ma20": 7.05,
+          "price": 7.07,
+          "ma20": 7.04,
           "status": "MA20上方",
           "weight": 0.09900990099009895
         },
@@ -590715,9 +590685,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601127.SS",
-          "price": 40.05,
-          "ma20": 40.56,
-          "status": "MA20下方",
+          "price": 40.52,
+          "ma20": 40.47,
+          "status": "MA20上方",
           "weight": 0.18701870187018693
         },
         {
@@ -590727,8 +590697,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "601136.SS",
-          "price": 12.4,
-          "ma20": 12.72,
+          "price": 12.48,
+          "ma20": 12.7,
           "status": "MA20下方",
           "weight": 0.03300330033003298
         },
@@ -590739,8 +590709,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601138.SS",
-          "price": 37.28,
-          "ma20": 40.32,
+          "price": 37.38,
+          "ma20": 40.02,
           "status": "MA20下方",
           "weight": 1.0781078107810775
         },
@@ -590751,8 +590721,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "601166.SS",
-          "price": 19.47,
-          "ma20": 19.89,
+          "price": 19.42,
+          "ma20": 19.88,
           "status": "MA20下方",
           "weight": 1.0451045104510444
         },
@@ -590763,8 +590733,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "601169.SS",
-          "price": 6.2,
-          "ma20": 6.21,
+          "price": 6.16,
+          "ma20": 6.22,
           "status": "MA20下方",
           "weight": 0.2750275027502749
         },
@@ -590787,8 +590757,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601211.SS",
-          "price": 15.41,
-          "ma20": 16.08,
+          "price": 15.49,
+          "ma20": 16.05,
           "status": "MA20下方",
           "weight": 0.7700770077007696
         },
@@ -590799,8 +590769,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "601225.SS",
-          "price": 29,
-          "ma20": 27.6,
+          "price": 28.8,
+          "ma20": 27.73,
           "status": "MA20上方",
           "weight": 0.2970297029702969
         },
@@ -590811,7 +590781,7 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "601229.SS",
-          "price": 8.45,
+          "price": 8.47,
           "ma20": 8.51,
           "status": "MA20下方",
           "weight": 0.3190319031903188
@@ -590823,8 +590793,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "601236.SS",
-          "price": 6.28,
-          "ma20": 6.37,
+          "price": 6.32,
+          "ma20": 6.36,
           "status": "MA20下方",
           "weight": null
         },
@@ -590836,7 +590806,7 @@ window.MARKET_SNAPSHOT = {
           "sectorMarket": "csi300",
           "sourceSymbol": "601238.SS",
           "price": 4.3,
-          "ma20": 4.53,
+          "ma20": 4.51,
           "status": "MA20下方",
           "weight": 0.04400440044004398
         },
@@ -590847,8 +590817,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "601288.SS",
-          "price": 7.39,
-          "ma20": 7.67,
+          "price": 7.42,
+          "ma20": 7.68,
           "status": "MA20下方",
           "weight": 0.6490649064906486
         },
@@ -590859,8 +590829,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601298.SS",
-          "price": 10.33,
-          "ma20": 10.09,
+          "price": 10.26,
+          "ma20": 10.12,
           "status": "MA20上方",
           "weight": null
         },
@@ -590871,8 +590841,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601318.SS",
-          "price": 55,
-          "ma20": 54.94,
+          "price": 55.61,
+          "ma20": 55.05,
           "status": "MA20上方",
           "weight": 1.903190319031902
         },
@@ -590883,8 +590853,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601319.SS",
-          "price": 7.33,
-          "ma20": 7.26,
+          "price": 7.34,
+          "ma20": 7.27,
           "status": "MA20上方",
           "weight": 0.07700770077007697
         },
@@ -590895,8 +590865,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "601328.SS",
-          "price": 8.69,
-          "ma20": 8.86,
+          "price": 8.72,
+          "ma20": 8.87,
           "status": "MA20下方",
           "weight": 0.6380638063806376
         },
@@ -590907,8 +590877,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "601336.SS",
-          "price": 52.31,
-          "ma20": 52.05,
+          "price": 52.51,
+          "ma20": 52.12,
           "status": "MA20上方",
           "weight": 0.18701870187018693
         },
@@ -590919,8 +590889,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601360.SS",
-          "price": 8.38,
-          "ma20": 7.86,
+          "price": 8.35,
+          "ma20": 7.87,
           "status": "MA20上方",
           "weight": 0.11001100110010996
         },
@@ -590931,8 +590901,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "601377.SS",
-          "price": 5.17,
-          "ma20": 5.24,
+          "price": 5.19,
+          "ma20": 5.23,
           "status": "MA20下方",
           "weight": 0.15401540154015395
         },
@@ -590943,7 +590913,7 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601390.SS",
-          "price": 4.3,
+          "price": 4.31,
           "ma20": 4.24,
           "status": "MA20上方",
           "weight": 0.16501650165016493
@@ -590955,8 +590925,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "601398.SS",
-          "price": 8.81,
-          "ma20": 9.06,
+          "price": 8.83,
+          "ma20": 9.07,
           "status": "MA20下方",
           "weight": 0.8580858085808576
         },
@@ -590967,8 +590937,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601456.SS",
-          "price": 7.81,
-          "ma20": 8.05,
+          "price": 7.87,
+          "ma20": 8.03,
           "status": "MA20下方",
           "weight": 0.09900990099009895
         },
@@ -590979,8 +590949,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "unknown",
           "sectorMarket": "csi300",
           "sourceSymbol": "601600.SS",
-          "price": 7.92,
-          "ma20": 7.78,
+          "price": 7.82,
+          "ma20": 7.76,
           "status": "MA20上方",
           "weight": 0.24202420242024192
         },
@@ -590991,8 +590961,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601601.SS",
-          "price": 33.12,
-          "ma20": 32.73,
+          "price": 33.83,
+          "ma20": 32.87,
           "status": "MA20上方",
           "weight": 0.3630363036303629
         },
@@ -591003,9 +590973,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "601607.SS",
-          "price": 16.22,
-          "ma20": 16.24,
-          "status": "MA20下方",
+          "price": 16.38,
+          "ma20": 16.25,
+          "status": "MA20上方",
           "weight": 0.06600660066006596
         },
         {
@@ -591016,7 +590986,7 @@ window.MARKET_SNAPSHOT = {
           "sectorMarket": "csi300",
           "sourceSymbol": "601618.SS",
           "price": 2.56,
-          "ma20": 2.53,
+          "ma20": 2.54,
           "status": "MA20上方",
           "weight": 0.06600660066006596
         },
@@ -591027,8 +590997,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601628.SS",
-          "price": 35.77,
-          "ma20": 35.66,
+          "price": 36.04,
+          "ma20": 35.74,
           "status": "MA20上方",
           "weight": 0.22002200220021992
         },
@@ -591039,8 +591009,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "601633.SS",
-          "price": 11.65,
-          "ma20": 12.55,
+          "price": 11.63,
+          "ma20": 12.48,
           "status": "MA20下方",
           "weight": 0.06600660066006596
         },
@@ -591051,8 +591021,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "601658.SS",
-          "price": 5.75,
-          "ma20": 5.81,
+          "price": 5.72,
+          "ma20": 5.82,
           "status": "MA20下方",
           "weight": 0.1980198019801979
         },
@@ -591063,7 +591033,7 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "601668.SS",
-          "price": 4.71,
+          "price": 4.72,
           "ma20": 4.65,
           "status": "MA20上方",
           "weight": 0.33003300330032986
@@ -591075,7 +591045,7 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601669.SS",
-          "price": 4.44,
+          "price": 4.42,
           "ma20": 4.39,
           "status": "MA20上方",
           "weight": 0.15401540154015395
@@ -591087,9 +591057,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "601688.SS",
-          "price": 17.19,
-          "ma20": 17.22,
-          "status": "MA20下方",
+          "price": 17.3,
+          "ma20": 17.23,
+          "status": "MA20上方",
           "weight": 0.4510451045104508
         },
         {
@@ -591099,8 +591069,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601689.SS",
-          "price": 48.42,
-          "ma20": 49.68,
+          "price": 47.45,
+          "ma20": 49.52,
           "status": "MA20下方",
           "weight": 0.18701870187018693
         },
@@ -591111,8 +591081,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601698.SS",
-          "price": 20.9,
-          "ma20": 20.44,
+          "price": 20.59,
+          "ma20": 20.36,
           "status": "MA20上方",
           "weight": 0.14301430143014293
         },
@@ -591123,8 +591093,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "unknown",
           "sectorMarket": "csi300",
           "sourceSymbol": "601728.SS",
-          "price": 6.89,
-          "ma20": 6.96,
+          "price": 6.87,
+          "ma20": 6.98,
           "status": "MA20下方",
           "weight": 0.2970297029702969
         },
@@ -591135,8 +591105,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601766.SS",
-          "price": 6.84,
-          "ma20": 6.68,
+          "price": 6.86,
+          "ma20": 6.71,
           "status": "MA20上方",
           "weight": 0.24202420242024192
         },
@@ -591147,8 +591117,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "601788.SS",
-          "price": 13.37,
-          "ma20": 13.46,
+          "price": 13.41,
+          "ma20": 13.45,
           "status": "MA20下方",
           "weight": 0.11001100110010996
         },
@@ -591159,7 +591129,7 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601800.SS",
-          "price": 6.07,
+          "price": 6.05,
           "ma20": 5.93,
           "status": "MA20上方",
           "weight": 0.07700770077007697
@@ -591171,7 +591141,7 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601808.SS",
-          "price": 12.49,
+          "price": 12.43,
           "ma20": 12.25,
           "status": "MA20上方",
           "weight": null
@@ -591183,8 +591153,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601816.SS",
-          "price": 5.25,
-          "ma20": 5.31,
+          "price": 5.28,
+          "ma20": 5.32,
           "status": "MA20下方",
           "weight": 0.4950495049504948
         },
@@ -591196,7 +591166,7 @@ window.MARKET_SNAPSHOT = {
           "sectorMarket": "csi300",
           "sourceSymbol": "601818.SS",
           "price": 3.26,
-          "ma20": 3.23,
+          "ma20": 3.24,
           "status": "MA20上方",
           "weight": 0.1980198019801979
         },
@@ -591207,8 +591177,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601825.SS",
-          "price": 9.77,
-          "ma20": 9.64,
+          "price": 9.73,
+          "ma20": 9.67,
           "status": "MA20上方",
           "weight": 0.16501650165016493
         },
@@ -591219,9 +591189,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "601838.SS",
-          "price": 21.01,
-          "ma20": 20.97,
-          "status": "MA20上方",
+          "price": 20.91,
+          "ma20": 21,
+          "status": "MA20下方",
           "weight": 0.16501650165016493
         },
         {
@@ -591231,9 +591201,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "601857.SS",
-          "price": 12.82,
-          "ma20": 12.54,
-          "status": "MA20上方",
+          "price": 12.39,
+          "ma20": 12.56,
+          "status": "MA20下方",
           "weight": 0.4180418041804178
         },
         {
@@ -591243,7 +591213,7 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601868.SS",
-          "price": 2.31,
+          "price": 2.3,
           "ma20": 2.27,
           "status": "MA20上方",
           "weight": 0.14301430143014293
@@ -591255,7 +591225,7 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601872.SS",
-          "price": 16.21,
+          "price": 15.76,
           "ma20": 15.65,
           "status": "MA20上方",
           "weight": 0.2090209020902089
@@ -591267,8 +591237,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601877.SS",
-          "price": 23.2,
-          "ma20": 23.13,
+          "price": 23.16,
+          "ma20": 23.1,
           "status": "MA20上方",
           "weight": 0.09900990099009895
         },
@@ -591280,7 +591250,7 @@ window.MARKET_SNAPSHOT = {
           "sectorMarket": "csi300",
           "sourceSymbol": "601878.SS",
           "price": 8.25,
-          "ma20": 8.44,
+          "ma20": 8.42,
           "status": "MA20下方",
           "weight": 0.09900990099009895
         },
@@ -591291,8 +591261,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601881.SS",
-          "price": 10.92,
-          "ma20": 11.19,
+          "price": 11.04,
+          "ma20": 11.17,
           "status": "MA20下方",
           "weight": 0.09900990099009895
         },
@@ -591303,8 +591273,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601888.SS",
-          "price": 50.77,
-          "ma20": 50.42,
+          "price": 53.07,
+          "ma20": 50.49,
           "status": "MA20上方",
           "weight": 0.18701870187018693
         },
@@ -591315,8 +591285,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "601898.SS",
-          "price": 13.35,
-          "ma20": 13.25,
+          "price": 13.28,
+          "ma20": 13.27,
           "status": "MA20上方",
           "weight": 0.08800880088008796
         },
@@ -591327,8 +591297,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "unknown",
           "sectorMarket": "csi300",
           "sourceSymbol": "601899.SS",
-          "price": 24.8,
-          "ma20": 24.65,
+          "price": 24.85,
+          "ma20": 24.55,
           "status": "MA20上方",
           "weight": 1.5511551155115502
         },
@@ -591339,8 +591309,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "601901.SS",
-          "price": 6.87,
-          "ma20": 6.73,
+          "price": 6.94,
+          "ma20": 6.74,
           "status": "MA20上方",
           "weight": 0.11001100110010996
         },
@@ -591352,7 +591322,7 @@ window.MARKET_SNAPSHOT = {
           "sectorMarket": "csi300",
           "sourceSymbol": "601916.SS",
           "price": 3.08,
-          "ma20": 3.01,
+          "ma20": 3.02,
           "status": "MA20上方",
           "weight": 0.14301430143014293
         },
@@ -591363,9 +591333,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601919.SS",
-          "price": 17.82,
-          "ma20": 17.62,
-          "status": "MA20上方",
+          "price": 17.62,
+          "ma20": 17.65,
+          "status": "MA20下方",
           "weight": 0.3080308030803079
         },
         {
@@ -591375,7 +591345,7 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "601939.SS",
-          "price": 11.85,
+          "price": 11.88,
           "ma20": 12.31,
           "status": "MA20下方",
           "weight": 0.3080308030803079
@@ -591387,7 +591357,7 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "601985.SS",
-          "price": 9.74,
+          "price": 9.64,
           "ma20": 9.84,
           "status": "MA20下方",
           "weight": 0.2750275027502749
@@ -591399,8 +591369,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "601988.SS",
-          "price": 7.12,
-          "ma20": 7.3,
+          "price": 7.07,
+          "ma20": 7.31,
           "status": "MA20下方",
           "weight": 0.3080308030803079
         },
@@ -591411,8 +591381,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "601995.SS",
-          "price": 25.93,
-          "ma20": 26.61,
+          "price": 26.16,
+          "ma20": 26.54,
           "status": "MA20下方",
           "weight": 0.15401540154015395
         },
@@ -591423,7 +591393,7 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "601998.SS",
-          "price": 9.2,
+          "price": 9.17,
           "ma20": 9.45,
           "status": "MA20下方",
           "weight": 0.14301430143014293
@@ -591435,8 +591405,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "603019.SS",
-          "price": 86.15,
-          "ma20": 78.69,
+          "price": 85.71,
+          "ma20": 78.98,
           "status": "MA20上方",
           "weight": 0.5940594059405938
         },
@@ -591447,8 +591417,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "603195.SS",
-          "price": 42.65,
-          "ma20": 40.51,
+          "price": 43.16,
+          "ma20": 40.79,
           "status": "MA20上方",
           "weight": null
         },
@@ -591459,9 +591429,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "unknown",
           "sectorMarket": "csi300",
           "sourceSymbol": "603259.SS",
-          "price": 149.66,
-          "ma20": 148.41,
-          "status": "MA20上方",
+          "price": 147.7,
+          "ma20": 148.27,
+          "status": "MA20下方",
           "weight": 1.1551155115511544
         },
         {
@@ -591471,9 +591441,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "603260.SS",
-          "price": 25.28,
-          "ma20": 25.94,
-          "status": "MA20下方",
+          "price": 27.12,
+          "ma20": 25.85,
+          "status": "MA20上方",
           "weight": 0.05500550055005498
         },
         {
@@ -591483,8 +591453,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "603288.SS",
-          "price": 36.51,
-          "ma20": 35.78,
+          "price": 37.21,
+          "ma20": 35.91,
           "status": "MA20上方",
           "weight": 0.2090209020902089
         },
@@ -591495,8 +591465,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "603296.SS",
-          "price": 66.1,
-          "ma20": 66.04,
+          "price": 66.53,
+          "ma20": 65.86,
           "status": "MA20上方",
           "weight": 0.15401540154015395
         },
@@ -591507,8 +591477,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "603369.SS",
-          "price": 34.26,
-          "ma20": 33.17,
+          "price": 35.06,
+          "ma20": 33.3,
           "status": "MA20上方",
           "weight": 0.06600660066006596
         },
@@ -591519,8 +591489,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "603392.SS",
-          "price": 19.91,
-          "ma20": 21.3,
+          "price": 19.98,
+          "ma20": 21.12,
           "status": "MA20下方",
           "weight": 0.03300330033003298
         },
@@ -591531,8 +591501,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "603501.SS",
-          "price": 74.92,
-          "ma20": 83.78,
+          "price": 74.49,
+          "ma20": 83.21,
           "status": "MA20下方",
           "weight": 0.3080308030803079
         },
@@ -591543,8 +591513,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "unknown",
           "sectorMarket": "csi300",
           "sourceSymbol": "603799.SS",
-          "price": 32.9,
-          "ma20": 31.64,
+          "price": 33.83,
+          "ma20": 31.76,
           "status": "MA20上方",
           "weight": 0.2750275027502749
         },
@@ -591555,8 +591525,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "603893.SS",
-          "price": 221.02,
-          "ma20": 212.93,
+          "price": 216.48,
+          "ma20": 212.72,
           "status": "MA20上方",
           "weight": 0.15401540154015395
         },
@@ -591567,9 +591537,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "603986.SS",
-          "price": 222.38,
-          "ma20": 224.71,
-          "status": "MA20下方",
+          "price": 224.81,
+          "ma20": 223.01,
+          "status": "MA20上方",
           "weight": 2.046204620462045
         },
         {
@@ -591579,8 +591549,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "unknown",
           "sectorMarket": "csi300",
           "sourceSymbol": "603993.SS",
-          "price": 12.54,
-          "ma20": 12.36,
+          "price": 12.46,
+          "ma20": 12.31,
           "status": "MA20上方",
           "weight": 0.5720572057205717
         },
@@ -591591,8 +591561,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "605117.SS",
-          "price": 68.29,
-          "ma20": 75.18,
+          "price": 68.62,
+          "ma20": 74.85,
           "status": "MA20下方",
           "weight": 0.1980198019801979
         },
@@ -591603,8 +591573,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "605499.SS",
-          "price": 119.1,
-          "ma20": 112.57,
+          "price": 122.41,
+          "ma20": 113.17,
           "status": "MA20上方",
           "weight": 0.13201320132013192
         },
@@ -591615,8 +591585,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "688008.SS",
-          "price": 145.9,
-          "ma20": 142.04,
+          "price": 146.85,
+          "ma20": 141.23,
           "status": "MA20上方",
           "weight": 1.2981298129812973
         },
@@ -591627,9 +591597,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "688009.SS",
-          "price": 5.14,
-          "ma20": 5.12,
-          "status": "MA20上方",
+          "price": 5.1,
+          "ma20": 5.13,
+          "status": "MA20下方",
           "weight": 0.04400440044004398
         },
         {
@@ -591639,8 +591609,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "688012.SS",
-          "price": 267.49,
-          "ma20": 259.62,
+          "price": 272.04,
+          "ma20": 260.6,
           "status": "MA20上方",
           "weight": 1.2101210121012096
         },
@@ -591651,8 +591621,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "688036.SS",
-          "price": 58.2,
-          "ma20": 60.23,
+          "price": 59.13,
+          "ma20": 60.07,
           "status": "MA20下方",
           "weight": 0.11001100110010996
         },
@@ -591663,8 +591633,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "688041.SS",
-          "price": 216.17,
-          "ma20": 187.84,
+          "price": 213.23,
+          "ma20": 188.38,
           "status": "MA20上方",
           "weight": 1.2211221122112206
         },
@@ -591675,8 +591645,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "688047.SS",
-          "price": 97.01,
-          "ma20": 94.76,
+          "price": 94.9,
+          "ma20": 94.86,
           "status": "MA20上方",
           "weight": 0.12101210121012096
         },
@@ -591687,8 +591657,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "688082.SS",
-          "price": 267.77,
-          "ma20": 234.08,
+          "price": 265.39,
+          "ma20": 236.66,
           "status": "MA20上方",
           "weight": 0.2530253025302529
         },
@@ -591699,9 +591669,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "688111.SS",
-          "price": 223.8,
-          "ma20": 222.65,
-          "status": "MA20上方",
+          "price": 221.3,
+          "ma20": 222.83,
+          "status": "MA20下方",
           "weight": 0.1980198019801979
         },
         {
@@ -591711,8 +591681,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "688126.SS",
-          "price": 24.1,
-          "ma20": 21.61,
+          "price": 24.82,
+          "ma20": 21.81,
           "status": "MA20上方",
           "weight": 0.24202420242024192
         },
@@ -591723,8 +591693,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "688169.SS",
-          "price": 156,
-          "ma20": 141.36,
+          "price": 164.26,
+          "ma20": 143.03,
           "status": "MA20上方",
           "weight": null
         },
@@ -591735,9 +591705,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "688187.SS",
-          "price": 46.81,
-          "ma20": 46.82,
-          "status": "MA20下方",
+          "price": 47.4,
+          "ma20": 46.9,
+          "status": "MA20上方",
           "weight": null
         },
         {
@@ -591747,8 +591717,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "688223.SS",
-          "price": 3.69,
-          "ma20": 3.77,
+          "price": 3.7,
+          "ma20": 3.76,
           "status": "MA20下方",
           "weight": 0.07700770077007697
         },
@@ -591759,8 +591729,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "unknown",
           "sectorMarket": "csi300",
           "sourceSymbol": "688256.SS",
-          "price": 1033.99,
-          "ma20": 990.19,
+          "price": 1023.27,
+          "ma20": 992.71,
           "status": "MA20上方",
           "weight": 1.9801980198019793
         },
@@ -591771,8 +591741,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "rule_infer",
           "sectorMarket": "csi300",
           "sourceSymbol": "688271.SS",
-          "price": 115.99,
-          "ma20": 115.62,
+          "price": 117.57,
+          "ma20": 115.73,
           "status": "MA20上方",
           "weight": 0.16501650165016493
         },
@@ -591783,9 +591753,9 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "688303.SS",
-          "price": 17.28,
-          "ma20": 17.11,
-          "status": "MA20上方",
+          "price": 17.08,
+          "ma20": 17.13,
+          "status": "MA20下方",
           "weight": 0.03300330033003298
         },
         {
@@ -591795,8 +591765,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "unknown",
           "sectorMarket": "csi300",
           "sourceSymbol": "688396.SS",
-          "price": 50.91,
-          "ma20": 48.24,
+          "price": 50.65,
+          "ma20": 48.36,
           "status": "MA20上方",
           "weight": 0.14301430143014293
         },
@@ -591807,8 +591777,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "unknown",
           "sectorMarket": "csi300",
           "sourceSymbol": "688472.SS",
-          "price": 6.67,
-          "ma20": 7.42,
+          "price": 6.79,
+          "ma20": 7.34,
           "status": "MA20下方",
           "weight": 0.05500550055005498
         },
@@ -591819,8 +591789,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "unknown",
           "sectorMarket": "csi300",
           "sourceSymbol": "688506.SS",
-          "price": 266,
-          "ma20": 254.8,
+          "price": 265.87,
+          "ma20": 255.46,
           "status": "MA20上方",
           "weight": 0.09900990099009895
         },
@@ -591831,8 +591801,8 @@ window.MARKET_SNAPSHOT = {
           "sectorSource": "manual_map",
           "sectorMarket": "csi300",
           "sourceSymbol": "688981.SS",
-          "price": 130.5,
-          "ma20": 123.53,
+          "price": 129,
+          "ma20": 124.4,
           "status": "MA20上方",
           "weight": 1.1991199119911986
         }
@@ -591851,1221 +591821,1220 @@ window.MARKET_SNAPSHOT = {
           "https://www.ishares.com/us/products/239726/ishares-core-sp-500-etf/1467271812596.ajax?fileType=csv&fileName=IVV_holdings&dataType=fund"
         ],
         "benchmarkCode": "SPY",
-        "generatedAt": "2026-12-09T10:36:32.641Z",
+        "generatedAt": "2026-12-10T02:42:02.077Z",
         "coverage": {
           "total": 503,
           "effective": 503,
-          "aboveMa20": 239,
+          "aboveMa20": 259,
           "missing": 0,
           "weightCovered": 503,
           "weightMissing": 0,
           "effectiveWeight": 100,
-          "aboveWeight": 46.703
+          "aboveWeight": 45.9354
         },
         "series": [
           {
-            "value": 67.9,
-            "aboveWeight": 67.7374,
-            "effectiveWeight": 99.8168
-          },
-          {
             "value": 66.8,
-            "aboveWeight": 66.6929,
-            "effectiveWeight": 99.8168
+            "aboveWeight": 66.6727,
+            "effectiveWeight": 99.8187
           },
           {
             "value": 66.5,
-            "aboveWeight": 66.3977,
-            "effectiveWeight": 99.8168
+            "aboveWeight": 66.3538,
+            "effectiveWeight": 99.8187
           },
           {
-            "value": 65.3,
-            "aboveWeight": 65.1989,
-            "effectiveWeight": 99.8168
+            "value": 65.2,
+            "aboveWeight": 65.115,
+            "effectiveWeight": 99.8187
           },
           {
             "value": 55.1,
-            "aboveWeight": 55.0344,
-            "effectiveWeight": 99.8168
+            "aboveWeight": 54.9856,
+            "effectiveWeight": 99.8187
           },
           {
-            "value": 48.3,
-            "aboveWeight": 48.1783,
-            "effectiveWeight": 99.8168
+            "value": 47.9,
+            "aboveWeight": 47.8058,
+            "effectiveWeight": 99.8187
           },
           {
-            "value": 55.2,
-            "aboveWeight": 55.1315,
-            "effectiveWeight": 99.8168
+            "value": 55,
+            "aboveWeight": 54.8568,
+            "effectiveWeight": 99.8187
           },
           {
-            "value": 61,
-            "aboveWeight": 60.9243,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 58,
-            "aboveWeight": 57.9022,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 58.8,
-            "aboveWeight": 58.6956,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 56.7,
-            "aboveWeight": 56.5467,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 59.8,
-            "aboveWeight": 59.6944,
-            "effectiveWeight": 99.8168
+            "value": 60.7,
+            "aboveWeight": 60.6129,
+            "effectiveWeight": 99.8187
           },
           {
             "value": 57.9,
-            "aboveWeight": 57.7852,
-            "effectiveWeight": 99.8168
+            "aboveWeight": 57.8254,
+            "effectiveWeight": 99.8187
           },
           {
-            "value": 52.2,
-            "aboveWeight": 52.0978,
-            "effectiveWeight": 99.8168
+            "value": 58.5,
+            "aboveWeight": 58.3782,
+            "effectiveWeight": 99.8187
           },
           {
-            "value": 56.9,
-            "aboveWeight": 56.746,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 57.4,
-            "aboveWeight": 57.2816,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 40.4,
-            "aboveWeight": 40.3067,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 45,
-            "aboveWeight": 44.9385,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 49.1,
-            "aboveWeight": 49.0168,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 53.2,
-            "aboveWeight": 53.1269,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 54.1,
-            "aboveWeight": 54.0435,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 59.3,
-            "aboveWeight": 59.1622,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 56.7,
-            "aboveWeight": 56.5967,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 61.1,
-            "aboveWeight": 60.9951,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 61.1,
-            "aboveWeight": 61.0155,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 59.7,
-            "aboveWeight": 59.6153,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 57.8,
-            "aboveWeight": 57.6976,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 56.8,
-            "aboveWeight": 56.6953,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 49.2,
-            "aboveWeight": 49.1495,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 65.4,
-            "aboveWeight": 65.2638,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 60.5,
-            "aboveWeight": 60.3429,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 62,
-            "aboveWeight": 61.8883,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 64,
-            "aboveWeight": 63.8442,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 45.3,
-            "aboveWeight": 45.1763,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 39.4,
-            "aboveWeight": 39.2859,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 48.8,
-            "aboveWeight": 48.7207,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 57.8,
-            "aboveWeight": 57.7027,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 45.5,
-            "aboveWeight": 45.4579,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 47,
-            "aboveWeight": 46.9088,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 54.3,
-            "aboveWeight": 54.2007,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 52.5,
-            "aboveWeight": 52.4091,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 52.9,
-            "aboveWeight": 52.7602,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 47.8,
-            "aboveWeight": 47.6738,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 41.7,
-            "aboveWeight": 41.6591,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 36.5,
-            "aboveWeight": 36.4691,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 34.6,
-            "aboveWeight": 34.5833,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 43.2,
-            "aboveWeight": 43.0865,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 39,
-            "aboveWeight": 38.9363,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 34.7,
-            "aboveWeight": 34.6716,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 32.4,
-            "aboveWeight": 32.3143,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 31.7,
-            "aboveWeight": 31.5966,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 44.6,
-            "aboveWeight": 44.4794,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 24.4,
-            "aboveWeight": 24.395,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 16.6,
-            "aboveWeight": 16.575,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 23.3,
-            "aboveWeight": 23.2935,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 26.9,
-            "aboveWeight": 26.8498,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 16.7,
-            "aboveWeight": 16.6957,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 18.9,
-            "aboveWeight": 18.9017,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 12,
-            "aboveWeight": 11.9747,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 14.9,
-            "aboveWeight": 14.8413,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 15.9,
-            "aboveWeight": 15.8211,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 23.6,
-            "aboveWeight": 23.5641,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 13.9,
-            "aboveWeight": 13.8515,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 9.7,
-            "aboveWeight": 9.7016,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 11.3,
-            "aboveWeight": 11.3217,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 24.8,
-            "aboveWeight": 24.7404,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 43.1,
-            "aboveWeight": 42.9764,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 47.2,
-            "aboveWeight": 47.121,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 60,
-            "aboveWeight": 59.8543,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 58.3,
-            "aboveWeight": 58.1529,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 75.8,
-            "aboveWeight": 75.6968,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 77.7,
-            "aboveWeight": 77.5917,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 69.5,
-            "aboveWeight": 69.3977,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 79.1,
-            "aboveWeight": 78.9291,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 79.2,
-            "aboveWeight": 79.0967,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 77.3,
-            "aboveWeight": 77.146,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 77.2,
-            "aboveWeight": 77.0755,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 83.2,
-            "aboveWeight": 83.09,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 81.1,
-            "aboveWeight": 80.988,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 75.8,
-            "aboveWeight": 75.6682,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 75.9,
-            "aboveWeight": 75.7564,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 74.2,
-            "aboveWeight": 74.1009,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 72.6,
-            "aboveWeight": 72.4207,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 70,
-            "aboveWeight": 69.8287,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 72.1,
-            "aboveWeight": 72.0121,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 68.3,
-            "aboveWeight": 68.2133,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 73.8,
-            "aboveWeight": 73.7104,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 72.2,
-            "aboveWeight": 72.1086,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 64.4,
-            "aboveWeight": 64.2975,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 60.6,
-            "aboveWeight": 60.5001,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 67.5,
-            "aboveWeight": 67.403,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 64.8,
-            "aboveWeight": 64.641,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 58,
-            "aboveWeight": 57.9254,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 57,
-            "aboveWeight": 56.9419,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 61.1,
-            "aboveWeight": 61.0267,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 61.6,
-            "aboveWeight": 61.5249,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 61.3,
-            "aboveWeight": 61.1779,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 60.1,
-            "aboveWeight": 59.9407,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 64.3,
-            "aboveWeight": 64.215,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 58.9,
-            "aboveWeight": 58.8076,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 62.8,
-            "aboveWeight": 62.6384,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 67.3,
-            "aboveWeight": 67.188,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 63.7,
-            "aboveWeight": 63.6028,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 64.6,
-            "aboveWeight": 64.4764,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 58.2,
-            "aboveWeight": 58.0496,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 59.2,
-            "aboveWeight": 59.1057,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 57.6,
-            "aboveWeight": 57.4949,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 49.3,
-            "aboveWeight": 49.2545,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 53.5,
-            "aboveWeight": 53.3819,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 52,
-            "aboveWeight": 51.9405,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 57.1,
-            "aboveWeight": 56.9749,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 48.4,
-            "aboveWeight": 48.296,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 37.9,
-            "aboveWeight": 37.8123,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 42.6,
-            "aboveWeight": 42.5113,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 37.7,
-            "aboveWeight": 37.5813,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 43.3,
-            "aboveWeight": 43.2664,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 47.2,
-            "aboveWeight": 47.1429,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 47,
-            "aboveWeight": 46.8805,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 49.8,
-            "aboveWeight": 49.7449,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 39.4,
-            "aboveWeight": 39.335,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 35,
-            "aboveWeight": 34.9736,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 36.3,
-            "aboveWeight": 36.2679,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 39.1,
-            "aboveWeight": 39.0674,
-            "effectiveWeight": 99.8168
-          },
-          {
-            "value": 43.6,
-            "aboveWeight": 43.5793,
-            "effectiveWeight": 99.8406
-          },
-          {
-            "value": 42.8,
-            "aboveWeight": 42.7597,
-            "effectiveWeight": 99.8406
-          },
-          {
-            "value": 43,
-            "aboveWeight": 42.9572,
-            "effectiveWeight": 99.8406
-          },
-          {
-            "value": 46,
-            "aboveWeight": 45.9626,
-            "effectiveWeight": 99.8406
-          },
-          {
-            "value": 45.3,
-            "aboveWeight": 45.2005,
-            "effectiveWeight": 99.8406
-          },
-          {
-            "value": 55.3,
-            "aboveWeight": 55.1827,
-            "effectiveWeight": 99.8406
-          },
-          {
-            "value": 67.6,
-            "aboveWeight": 67.4633,
-            "effectiveWeight": 99.8406
-          },
-          {
-            "value": 73,
-            "aboveWeight": 72.8871,
-            "effectiveWeight": 99.8406
-          },
-          {
-            "value": 71.1,
-            "aboveWeight": 71.0323,
-            "effectiveWeight": 99.8406
-          },
-          {
-            "value": 72.7,
-            "aboveWeight": 72.5606,
-            "effectiveWeight": 99.8406
-          },
-          {
-            "value": 75.8,
-            "aboveWeight": 75.6822,
-            "effectiveWeight": 99.8406
-          },
-          {
-            "value": 70.3,
-            "aboveWeight": 70.2375,
-            "effectiveWeight": 99.8406
-          },
-          {
-            "value": 69.9,
-            "aboveWeight": 69.7792,
-            "effectiveWeight": 99.8406
-          },
-          {
-            "value": 67,
-            "aboveWeight": 66.9836,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 64.1,
-            "aboveWeight": 64.0666,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 64.3,
-            "aboveWeight": 64.2433,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 62.6,
-            "aboveWeight": 62.5544,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 55.9,
-            "aboveWeight": 55.8387,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 59.8,
-            "aboveWeight": 59.7702,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 58.9,
-            "aboveWeight": 58.8428,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 45.1,
-            "aboveWeight": 45.0936,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 50.6,
-            "aboveWeight": 50.5175,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 58.1,
-            "aboveWeight": 58.0875,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 59.1,
-            "aboveWeight": 59.0428,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 53.5,
-            "aboveWeight": 53.5026,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 49.5,
-            "aboveWeight": 49.4316,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 50.3,
-            "aboveWeight": 50.2687,
-            "effectiveWeight": 99.9236
+            "value": 56.4,
+            "aboveWeight": 56.2713,
+            "effectiveWeight": 99.8187
           },
           {
             "value": 59.5,
-            "aboveWeight": 59.4682,
-            "effectiveWeight": 99.9236
+            "aboveWeight": 59.3901,
+            "effectiveWeight": 99.8187
           },
           {
-            "value": 67.2,
-            "aboveWeight": 67.1567,
-            "effectiveWeight": 99.9236
+            "value": 57.6,
+            "aboveWeight": 57.4981,
+            "effectiveWeight": 99.8187
           },
           {
-            "value": 65.1,
-            "aboveWeight": 65.0427,
-            "effectiveWeight": 99.9236
+            "value": 51.9,
+            "aboveWeight": 51.8305,
+            "effectiveWeight": 99.8187
           },
           {
-            "value": 66.7,
-            "aboveWeight": 66.6545,
-            "effectiveWeight": 99.9236
+            "value": 56.5,
+            "aboveWeight": 56.3991,
+            "effectiveWeight": 99.8187
           },
           {
-            "value": 67.7,
-            "aboveWeight": 67.6832,
-            "effectiveWeight": 99.9236
+            "value": 57.1,
+            "aboveWeight": 56.959,
+            "effectiveWeight": 99.8187
           },
           {
-            "value": 66,
-            "aboveWeight": 65.9739,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 63.1,
-            "aboveWeight": 63.0689,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 65,
-            "aboveWeight": 64.9912,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 67.1,
-            "aboveWeight": 67.0501,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 62.5,
-            "aboveWeight": 62.4435,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 59.3,
-            "aboveWeight": 59.2125,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 57.8,
-            "aboveWeight": 57.8048,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 63.7,
-            "aboveWeight": 63.6056,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 48,
-            "aboveWeight": 47.949,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 46,
-            "aboveWeight": 45.9235,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 43.9,
-            "aboveWeight": 43.8264,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 43.9,
-            "aboveWeight": 43.9152,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 51.3,
-            "aboveWeight": 51.2795,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 51.5,
-            "aboveWeight": 51.4832,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 47.3,
-            "aboveWeight": 47.2919,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 49,
-            "aboveWeight": 49.0111,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 42.3,
-            "aboveWeight": 42.2276,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 48,
-            "aboveWeight": 47.9956,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 57.5,
-            "aboveWeight": 57.4874,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 50.5,
-            "aboveWeight": 50.5022,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 39.6,
-            "aboveWeight": 39.573,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 34.9,
-            "aboveWeight": 34.9144,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 27.4,
-            "aboveWeight": 27.4011,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 38.6,
-            "aboveWeight": 38.5712,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 44.9,
-            "aboveWeight": 44.8405,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 41.5,
-            "aboveWeight": 41.5026,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 33.9,
-            "aboveWeight": 33.8771,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 49.3,
-            "aboveWeight": 49.2781,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 42.5,
-            "aboveWeight": 42.4903,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 56.6,
-            "aboveWeight": 56.5253,
-            "effectiveWeight": 99.9236
-          },
-          {
-            "value": 47.8,
-            "aboveWeight": 47.7967,
-            "effectiveWeight": 99.9236
+            "value": 40,
+            "aboveWeight": 39.9696,
+            "effectiveWeight": 99.8187
           },
           {
             "value": 44.7,
-            "aboveWeight": 44.6345,
-            "effectiveWeight": 99.9236
+            "aboveWeight": 44.581,
+            "effectiveWeight": 99.8187
           },
           {
-            "value": 45.6,
-            "aboveWeight": 45.5866,
-            "effectiveWeight": 99.9236
+            "value": 48.8,
+            "aboveWeight": 48.6839,
+            "effectiveWeight": 99.8187
           },
           {
-            "value": 54.4,
-            "aboveWeight": 54.311,
-            "effectiveWeight": 99.9236
+            "value": 52.9,
+            "aboveWeight": 52.8056,
+            "effectiveWeight": 99.8187
           },
           {
-            "value": 52.4,
-            "aboveWeight": 52.3689,
-            "effectiveWeight": 99.9236
+            "value": 53.9,
+            "aboveWeight": 53.8178,
+            "effectiveWeight": 99.8187
           },
           {
-            "value": 36.8,
-            "aboveWeight": 36.7293,
-            "effectiveWeight": 99.9236
+            "value": 59.2,
+            "aboveWeight": 59.1164,
+            "effectiveWeight": 99.8187
           },
           {
-            "value": 47.4,
-            "aboveWeight": 47.3262,
-            "effectiveWeight": 99.9236
+            "value": 56.7,
+            "aboveWeight": 56.576,
+            "effectiveWeight": 99.8187
           },
           {
-            "value": 33,
-            "aboveWeight": 32.9613,
-            "effectiveWeight": 99.9236
+            "value": 60.9,
+            "aboveWeight": 60.8283,
+            "effectiveWeight": 99.8187
           },
           {
-            "value": 51.3,
-            "aboveWeight": 51.2444,
-            "effectiveWeight": 99.9236
+            "value": 61,
+            "aboveWeight": 60.8487,
+            "effectiveWeight": 99.8187
           },
           {
-            "value": 60.5,
-            "aboveWeight": 60.4765,
-            "effectiveWeight": 99.9236
+            "value": 59.6,
+            "aboveWeight": 59.4973,
+            "effectiveWeight": 99.8187
           },
           {
-            "value": 66,
-            "aboveWeight": 65.9242,
-            "effectiveWeight": 99.9236
+            "value": 57.5,
+            "aboveWeight": 57.4441,
+            "effectiveWeight": 99.8187
           },
           {
-            "value": 64.8,
-            "aboveWeight": 64.7542,
-            "effectiveWeight": 99.9236
+            "value": 56.6,
+            "aboveWeight": 56.4846,
+            "effectiveWeight": 99.8187
           },
           {
-            "value": 71.6,
-            "aboveWeight": 71.5039,
-            "effectiveWeight": 99.9236
+            "value": 49.1,
+            "aboveWeight": 49.0004,
+            "effectiveWeight": 99.8187
           },
           {
-            "value": 71.6,
-            "aboveWeight": 71.5877,
-            "effectiveWeight": 99.9236
+            "value": 65.2,
+            "aboveWeight": 65.0668,
+            "effectiveWeight": 99.8187
           },
           {
-            "value": 67.6,
-            "aboveWeight": 67.5508,
-            "effectiveWeight": 99.9236
+            "value": 60.3,
+            "aboveWeight": 60.1892,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 61.8,
+            "aboveWeight": 61.7313,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 63.7,
+            "aboveWeight": 63.6283,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 45,
+            "aboveWeight": 44.8753,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 39.1,
+            "aboveWeight": 39.0439,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 48.6,
+            "aboveWeight": 48.5509,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 57.5,
+            "aboveWeight": 57.4089,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 45.2,
+            "aboveWeight": 45.1453,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 46.7,
+            "aboveWeight": 46.5778,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 54,
+            "aboveWeight": 53.9368,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 52.2,
+            "aboveWeight": 52.1401,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 52.6,
+            "aboveWeight": 52.5442,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 47.6,
+            "aboveWeight": 47.5356,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 41.5,
+            "aboveWeight": 41.4637,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 36.4,
+            "aboveWeight": 36.3126,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 34.8,
+            "aboveWeight": 34.7068,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 43.5,
+            "aboveWeight": 43.3744,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 39.3,
+            "aboveWeight": 39.2541,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 35.1,
+            "aboveWeight": 34.995,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 32.7,
+            "aboveWeight": 32.6029,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 31.9,
+            "aboveWeight": 31.876,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 44.7,
+            "aboveWeight": 44.5771,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 24.7,
+            "aboveWeight": 24.7048,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 16.6,
+            "aboveWeight": 16.593,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 23.5,
+            "aboveWeight": 23.4205,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 27,
+            "aboveWeight": 26.9169,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 16.7,
+            "aboveWeight": 16.7125,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 18.9,
+            "aboveWeight": 18.882,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 12,
+            "aboveWeight": 11.9595,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 15,
+            "aboveWeight": 14.9734,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 15.8,
+            "aboveWeight": 15.8005,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 23.6,
+            "aboveWeight": 23.5836,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 13.8,
+            "aboveWeight": 13.8176,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 9.7,
+            "aboveWeight": 9.6777,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 11.3,
+            "aboveWeight": 11.2442,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 24.6,
+            "aboveWeight": 24.5736,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 43,
+            "aboveWeight": 42.8745,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 47.2,
+            "aboveWeight": 47.1431,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 59.8,
+            "aboveWeight": 59.6833,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 58.1,
+            "aboveWeight": 58.0277,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 75.6,
+            "aboveWeight": 75.4644,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 77.5,
+            "aboveWeight": 77.3116,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 69.3,
+            "aboveWeight": 69.1263,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 79.1,
+            "aboveWeight": 78.9241,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 79.2,
+            "aboveWeight": 79.0614,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 77.3,
+            "aboveWeight": 77.1985,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 77.3,
+            "aboveWeight": 77.1312,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 83.3,
+            "aboveWeight": 83.135,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 81.2,
+            "aboveWeight": 81.0602,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 75.9,
+            "aboveWeight": 75.7879,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 76,
+            "aboveWeight": 75.8825,
+            "effectiveWeight": 99.8187
           },
           {
             "value": 74.3,
-            "aboveWeight": 74.2348,
-            "effectiveWeight": 99.9236
+            "aboveWeight": 74.1372,
+            "effectiveWeight": 99.8187
           },
           {
-            "value": 64.8,
-            "aboveWeight": 64.718,
-            "effectiveWeight": 99.9236
+            "value": 72.6,
+            "aboveWeight": 72.4952,
+            "effectiveWeight": 99.8187
           },
           {
-            "value": 67.1,
-            "aboveWeight": 67.0786,
-            "effectiveWeight": 99.9236
+            "value": 70.1,
+            "aboveWeight": 69.9236,
+            "effectiveWeight": 99.8187
           },
           {
-            "value": 57.8,
-            "aboveWeight": 57.7293,
-            "effectiveWeight": 99.9236
+            "value": 72.2,
+            "aboveWeight": 72.0945,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 68.4,
+            "aboveWeight": 68.3222,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 73.8,
+            "aboveWeight": 73.7099,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 72.3,
+            "aboveWeight": 72.1606,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 64.5,
+            "aboveWeight": 64.4268,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 60.8,
+            "aboveWeight": 60.6689,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 67.6,
+            "aboveWeight": 67.4691,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 64.9,
+            "aboveWeight": 64.7403,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 57.9,
+            "aboveWeight": 57.837,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 56.9,
+            "aboveWeight": 56.8362,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 61,
+            "aboveWeight": 60.9059,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 61.5,
+            "aboveWeight": 61.409,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 61.2,
+            "aboveWeight": 61.0851,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 60.1,
+            "aboveWeight": 60.0251,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 64.4,
+            "aboveWeight": 64.3087,
+            "effectiveWeight": 99.8187
           },
           {
             "value": 59,
-            "aboveWeight": 58.9231,
-            "effectiveWeight": 99.9236
+            "aboveWeight": 58.8586,
+            "effectiveWeight": 99.8187
           },
           {
-            "value": 63.6,
-            "aboveWeight": 63.5624,
-            "effectiveWeight": 99.9236
+            "value": 62.8,
+            "aboveWeight": 62.7039,
+            "effectiveWeight": 99.8187
           },
           {
-            "value": 65.8,
-            "aboveWeight": 65.7225,
-            "effectiveWeight": 99.9236
+            "value": 67.4,
+            "aboveWeight": 67.2867,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 63.8,
+            "aboveWeight": 63.7071,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 64.4,
+            "aboveWeight": 64.2933,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 58.2,
+            "aboveWeight": 58.1164,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 59.5,
+            "aboveWeight": 59.413,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 57.9,
+            "aboveWeight": 57.8217,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 49.6,
+            "aboveWeight": 49.4996,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 53.7,
+            "aboveWeight": 53.6049,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 52.3,
+            "aboveWeight": 52.2221,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 57.3,
+            "aboveWeight": 57.2173,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 48.4,
+            "aboveWeight": 48.2901,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 37.8,
+            "aboveWeight": 37.7604,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 42.5,
+            "aboveWeight": 42.4031,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 37.5,
+            "aboveWeight": 37.4329,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 43.2,
+            "aboveWeight": 43.1215,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 47,
+            "aboveWeight": 46.9571,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 46.7,
+            "aboveWeight": 46.6592,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 49.5,
+            "aboveWeight": 49.4564,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 39.2,
+            "aboveWeight": 39.1387,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 34.8,
+            "aboveWeight": 34.7744,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 36.2,
+            "aboveWeight": 36.099,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 38.9,
+            "aboveWeight": 38.8623,
+            "effectiveWeight": 99.8187
+          },
+          {
+            "value": 43.4,
+            "aboveWeight": 43.3379,
+            "effectiveWeight": 99.8422
+          },
+          {
+            "value": 42.6,
+            "aboveWeight": 42.4908,
+            "effectiveWeight": 99.8422
+          },
+          {
+            "value": 42.8,
+            "aboveWeight": 42.6953,
+            "effectiveWeight": 99.8422
+          },
+          {
+            "value": 45.8,
+            "aboveWeight": 45.7186,
+            "effectiveWeight": 99.8422
+          },
+          {
+            "value": 45.1,
+            "aboveWeight": 44.992,
+            "effectiveWeight": 99.8422
+          },
+          {
+            "value": 55.1,
+            "aboveWeight": 55.0009,
+            "effectiveWeight": 99.8422
+          },
+          {
+            "value": 67.7,
+            "aboveWeight": 67.6313,
+            "effectiveWeight": 99.8422
+          },
+          {
+            "value": 73.1,
+            "aboveWeight": 72.9861,
+            "effectiveWeight": 99.8422
+          },
+          {
+            "value": 71.3,
+            "aboveWeight": 71.1776,
+            "effectiveWeight": 99.8422
+          },
+          {
+            "value": 72.8,
+            "aboveWeight": 72.7033,
+            "effectiveWeight": 99.8422
+          },
+          {
+            "value": 75.9,
+            "aboveWeight": 75.8284,
+            "effectiveWeight": 99.8422
+          },
+          {
+            "value": 70.6,
+            "aboveWeight": 70.463,
+            "effectiveWeight": 99.8422
+          },
+          {
+            "value": 70.1,
+            "aboveWeight": 70.0118,
+            "effectiveWeight": 99.8422
+          },
+          {
+            "value": 67.2,
+            "aboveWeight": 67.1112,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 64.3,
+            "aboveWeight": 64.2457,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 64.5,
+            "aboveWeight": 64.429,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 62.8,
+            "aboveWeight": 62.7575,
+            "effectiveWeight": 99.9256
           },
           {
             "value": 56.1,
-            "aboveWeight": 56.0598,
-            "effectiveWeight": 99.9236
+            "aboveWeight": 56.0849,
+            "effectiveWeight": 99.9256
           },
           {
-            "value": 54.3,
-            "aboveWeight": 54.2516,
-            "effectiveWeight": 99.9236
+            "value": 60,
+            "aboveWeight": 60.0009,
+            "effectiveWeight": 99.9256
           },
           {
-            "value": 62.7,
-            "aboveWeight": 62.6114,
-            "effectiveWeight": 99.9236
+            "value": 59,
+            "aboveWeight": 58.9638,
+            "effectiveWeight": 99.9256
           },
           {
-            "value": 63.4,
-            "aboveWeight": 63.3708,
-            "effectiveWeight": 99.9236
+            "value": 45,
+            "aboveWeight": 44.943,
+            "effectiveWeight": 99.9256
           },
           {
-            "value": 64.8,
-            "aboveWeight": 64.8118,
-            "effectiveWeight": 100
+            "value": 50.4,
+            "aboveWeight": 50.3462,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 58.3,
+            "aboveWeight": 58.2263,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 59.2,
+            "aboveWeight": 59.1159,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 53.6,
+            "aboveWeight": 53.5836,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 49.6,
+            "aboveWeight": 49.5979,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 50.4,
+            "aboveWeight": 50.3997,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 59.6,
+            "aboveWeight": 59.5478,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 67.3,
+            "aboveWeight": 67.2055,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 65.2,
+            "aboveWeight": 65.1401,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 66.8,
+            "aboveWeight": 66.7275,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 67.8,
+            "aboveWeight": 67.7466,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 66.1,
+            "aboveWeight": 66.0465,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 63.3,
+            "aboveWeight": 63.2234,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 65.2,
+            "aboveWeight": 65.1112,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 67.2,
+            "aboveWeight": 67.1053,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 62.5,
+            "aboveWeight": 62.498,
+            "effectiveWeight": 99.9256
           },
           {
             "value": 59.3,
-            "aboveWeight": 59.3057,
-            "effectiveWeight": 100
+            "aboveWeight": 59.2629,
+            "effectiveWeight": 99.9256
           },
           {
-            "value": 55.5,
-            "aboveWeight": 55.5083,
-            "effectiveWeight": 100
+            "value": 57.9,
+            "aboveWeight": 57.8929,
+            "effectiveWeight": 99.9256
           },
           {
-            "value": 48.5,
-            "aboveWeight": 48.4663,
-            "effectiveWeight": 100
+            "value": 63.8,
+            "aboveWeight": 63.725,
+            "effectiveWeight": 99.9256
           },
           {
-            "value": 48.5,
-            "aboveWeight": 48.4855,
-            "effectiveWeight": 100
+            "value": 48.1,
+            "aboveWeight": 48.0308,
+            "effectiveWeight": 99.9256
           },
           {
-            "value": 66,
-            "aboveWeight": 65.9866,
-            "effectiveWeight": 100
+            "value": 46,
+            "aboveWeight": 45.9579,
+            "effectiveWeight": 99.9256
           },
           {
-            "value": 57.2,
-            "aboveWeight": 57.1973,
-            "effectiveWeight": 100
+            "value": 43.9,
+            "aboveWeight": 43.8673,
+            "effectiveWeight": 99.9256
           },
           {
-            "value": 40.5,
-            "aboveWeight": 40.5461,
-            "effectiveWeight": 100
+            "value": 44,
+            "aboveWeight": 44.0129,
+            "effectiveWeight": 99.9256
           },
           {
-            "value": 61.4,
-            "aboveWeight": 61.4087,
-            "effectiveWeight": 100
+            "value": 51.5,
+            "aboveWeight": 51.4573,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 51.7,
+            "aboveWeight": 51.6764,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 47.6,
+            "aboveWeight": 47.5756,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 49.2,
+            "aboveWeight": 49.2014,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 42.5,
+            "aboveWeight": 42.459,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 48.2,
+            "aboveWeight": 48.1202,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 57.7,
+            "aboveWeight": 57.6383,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 50.6,
+            "aboveWeight": 50.612,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 39.5,
+            "aboveWeight": 39.4927,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 34.9,
+            "aboveWeight": 34.8336,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 27.4,
+            "aboveWeight": 27.4178,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 38.8,
+            "aboveWeight": 38.7883,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 45.1,
+            "aboveWeight": 45.0366,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 41.8,
+            "aboveWeight": 41.7265,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 33.9,
+            "aboveWeight": 33.8926,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 49.5,
+            "aboveWeight": 49.4512,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 42.4,
+            "aboveWeight": 42.3818,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 56.7,
+            "aboveWeight": 56.6953,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 47.7,
+            "aboveWeight": 47.6958,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 44.8,
+            "aboveWeight": 44.8018,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 45.5,
+            "aboveWeight": 45.4634,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 54.4,
+            "aboveWeight": 54.3562,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 52.5,
+            "aboveWeight": 52.4267,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 36.8,
+            "aboveWeight": 36.8189,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 47.5,
+            "aboveWeight": 47.4279,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 33.1,
+            "aboveWeight": 33.1226,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 51.4,
+            "aboveWeight": 51.3674,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 60.7,
+            "aboveWeight": 60.6519,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 66.1,
+            "aboveWeight": 66.055,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 65,
+            "aboveWeight": 64.9151,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 71.7,
+            "aboveWeight": 71.6022,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 71.7,
+            "aboveWeight": 71.6713,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 67.8,
+            "aboveWeight": 67.7412,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 74.4,
+            "aboveWeight": 74.3895,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 65,
+            "aboveWeight": 64.9132,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 67.2,
+            "aboveWeight": 67.1765,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 57.8,
+            "aboveWeight": 57.7954,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 59.1,
+            "aboveWeight": 59.0783,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 63.7,
+            "aboveWeight": 63.638,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 65.9,
+            "aboveWeight": 65.8269,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 56,
+            "aboveWeight": 55.9201,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 54.2,
+            "aboveWeight": 54.1568,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 62.8,
+            "aboveWeight": 62.7308,
+            "effectiveWeight": 99.9256
+          },
+          {
+            "value": 63.6,
+            "aboveWeight": 63.5492,
+            "effectiveWeight": 99.9256
           },
           {
             "value": 64.9,
-            "aboveWeight": 64.8799,
+            "aboveWeight": 64.8849,
             "effectiveWeight": 100
           },
           {
-            "value": 64.9,
-            "aboveWeight": 64.8839,
+            "value": 59.2,
+            "aboveWeight": 59.1716,
+            "effectiveWeight": 100
+          },
+          {
+            "value": 55.3,
+            "aboveWeight": 55.3415,
+            "effectiveWeight": 100
+          },
+          {
+            "value": 48.2,
+            "aboveWeight": 48.2262,
+            "effectiveWeight": 100
+          },
+          {
+            "value": 48.2,
+            "aboveWeight": 48.2495,
+            "effectiveWeight": 100
+          },
+          {
+            "value": 66.1,
+            "aboveWeight": 66.0603,
+            "effectiveWeight": 100
+          },
+          {
+            "value": 57.3,
+            "aboveWeight": 57.3222,
+            "effectiveWeight": 100
+          },
+          {
+            "value": 40.4,
+            "aboveWeight": 40.4185,
             "effectiveWeight": 100
           },
           {
             "value": 61.5,
-            "aboveWeight": 61.5425,
+            "aboveWeight": 61.5176,
             "effectiveWeight": 100
           },
           {
-            "value": 62.7,
-            "aboveWeight": 62.6733,
+            "value": 65,
+            "aboveWeight": 64.9934,
             "effectiveWeight": 100
           },
           {
-            "value": 49.6,
-            "aboveWeight": 49.5716,
+            "value": 64.8,
+            "aboveWeight": 64.7613,
+            "effectiveWeight": 100
+          },
+          {
+            "value": 61.4,
+            "aboveWeight": 61.4147,
+            "effectiveWeight": 100
+          },
+          {
+            "value": 62.6,
+            "aboveWeight": 62.5553,
+            "effectiveWeight": 100
+          },
+          {
+            "value": 49.5,
+            "aboveWeight": 49.5269,
             "effectiveWeight": 100
           },
           {
             "value": 42.1,
-            "aboveWeight": 42.1246,
+            "aboveWeight": 42.1159,
             "effectiveWeight": 100
           },
           {
             "value": 39.3,
-            "aboveWeight": 39.3102,
+            "aboveWeight": 39.2853,
             "effectiveWeight": 100
           },
           {
-            "value": 26.1,
-            "aboveWeight": 26.1282,
+            "value": 26.2,
+            "aboveWeight": 26.2016,
             "effectiveWeight": 100
           },
           {
             "value": 12.5,
-            "aboveWeight": 12.4879,
+            "aboveWeight": 12.4501,
             "effectiveWeight": 100
           },
           {
             "value": 27,
-            "aboveWeight": 27.0419,
+            "aboveWeight": 27.0285,
             "effectiveWeight": 100
           },
           {
             "value": 36.2,
-            "aboveWeight": 36.213,
+            "aboveWeight": 36.1665,
             "effectiveWeight": 100
           },
           {
             "value": 35.4,
-            "aboveWeight": 35.4302,
+            "aboveWeight": 35.441,
             "effectiveWeight": 100
           },
           {
             "value": 43.4,
-            "aboveWeight": 43.4033,
+            "aboveWeight": 43.4393,
             "effectiveWeight": 100
           },
           {
-            "value": 52.3,
-            "aboveWeight": 52.3461,
+            "value": 52.4,
+            "aboveWeight": 52.3981,
             "effectiveWeight": 100
           },
           {
-            "value": 57,
-            "aboveWeight": 57.0101,
+            "value": 57.1,
+            "aboveWeight": 57.0764,
             "effectiveWeight": 100
           },
           {
-            "value": 54.6,
-            "aboveWeight": 54.5722,
+            "value": 54.5,
+            "aboveWeight": 54.5036,
             "effectiveWeight": 100
           },
           {
-            "value": 50.4,
-            "aboveWeight": 50.4087,
+            "value": 50.3,
+            "aboveWeight": 50.2592,
             "effectiveWeight": 100
           },
           {
-            "value": 49.4,
-            "aboveWeight": 49.4046,
+            "value": 49.3,
+            "aboveWeight": 49.263,
             "effectiveWeight": 100
           },
           {
-            "value": 40.2,
-            "aboveWeight": 40.2324,
+            "value": 40.1,
+            "aboveWeight": 40.1473,
             "effectiveWeight": 100
           },
           {
-            "value": 46.1,
-            "aboveWeight": 46.1475,
+            "value": 46.4,
+            "aboveWeight": 46.4147,
+            "effectiveWeight": 100
+          },
+          {
+            "value": 45.4,
+            "aboveWeight": 45.4428,
             "effectiveWeight": 100
           }
         ],
         "benchmarkSeries": [
-          39.7,
           39.7,
           38,
           37.4,
@@ -593304,223 +593273,224 @@ window.MARKET_SNAPSHOT = {
           72.9,
           65.3,
           60.6,
-          62.8
+          62.8,
+          63.1
         ],
         "sectorBreadth": [
           {
             "sector": "Industrials",
             "total": 83,
             "effective": 83,
-            "aboveMa20": 42,
+            "aboveMa20": 57,
             "missing": 0,
             "weightCovered": 83,
             "weightMissing": 0,
-            "effectiveWeight": 8.4986,
-            "aboveWeight": 4.4173,
+            "effectiveWeight": 8.451,
+            "aboveWeight": 5.9755,
             "sourceCounts": {
               "source_field": 83,
               "manual_map": 0,
               "rule_infer": 0,
               "unknown": 0
             },
-            "breadth": 50.6,
-            "weightedBreadth": 52
+            "breadth": 68.7,
+            "weightedBreadth": 70.7
           },
           {
             "sector": "Financials",
             "total": 77,
             "effective": 77,
-            "aboveMa20": 24,
+            "aboveMa20": 22,
             "missing": 0,
             "weightCovered": 77,
             "weightMissing": 0,
-            "effectiveWeight": 12.7129,
-            "aboveWeight": 4.2968,
+            "effectiveWeight": 12.678,
+            "aboveWeight": 3.9614,
             "sourceCounts": {
               "source_field": 77,
               "manual_map": 0,
               "rule_infer": 0,
               "unknown": 0
             },
-            "breadth": 31.2,
-            "weightedBreadth": 33.8
+            "breadth": 28.6,
+            "weightedBreadth": 31.2
           },
           {
             "sector": "Information Technology",
             "total": 76,
             "effective": 76,
-            "aboveMa20": 32,
+            "aboveMa20": 42,
             "missing": 0,
             "weightCovered": 76,
             "weightMissing": 0,
-            "effectiveWeight": 34.1226,
-            "aboveWeight": 13.0153,
+            "effectiveWeight": 34.4315,
+            "aboveWeight": 15.8915,
             "sourceCounts": {
               "source_field": 76,
               "manual_map": 0,
               "rule_infer": 0,
               "unknown": 0
             },
-            "breadth": 42.1,
-            "weightedBreadth": 38.1
+            "breadth": 55.3,
+            "weightedBreadth": 46.2
           },
           {
             "sector": "Health Care",
             "total": 59,
             "effective": 59,
-            "aboveMa20": 36,
+            "aboveMa20": 28,
             "missing": 0,
             "weightCovered": 59,
             "weightMissing": 0,
-            "effectiveWeight": 10.7374,
-            "aboveWeight": 7.4433,
+            "effectiveWeight": 10.6748,
+            "aboveWeight": 6.0932,
             "sourceCounts": {
               "source_field": 59,
               "manual_map": 0,
               "rule_infer": 0,
               "unknown": 0
             },
-            "breadth": 61,
-            "weightedBreadth": 69.3
+            "breadth": 47.5,
+            "weightedBreadth": 57.1
           },
           {
             "sector": "Consumer Discretionary",
             "total": 48,
             "effective": 48,
-            "aboveMa20": 24,
+            "aboveMa20": 25,
             "missing": 0,
             "weightCovered": 48,
             "weightMissing": 0,
-            "effectiveWeight": 9.7071,
-            "aboveWeight": 6.0485,
+            "effectiveWeight": 9.6923,
+            "aboveWeight": 2.7964,
             "sourceCounts": {
               "source_field": 48,
               "manual_map": 0,
               "rule_infer": 0,
               "unknown": 0
             },
-            "breadth": 50,
-            "weightedBreadth": 62.3
+            "breadth": 52.1,
+            "weightedBreadth": 28.9
           },
           {
             "sector": "Consumer Staples",
             "total": 33,
             "effective": 33,
-            "aboveMa20": 20,
+            "aboveMa20": 15,
             "missing": 0,
             "weightCovered": 33,
             "weightMissing": 0,
-            "effectiveWeight": 5.3728,
-            "aboveWeight": 2.4298,
+            "effectiveWeight": 5.3346,
+            "aboveWeight": 1.6375,
             "sourceCounts": {
               "source_field": 33,
               "manual_map": 0,
               "rule_infer": 0,
               "unknown": 0
             },
-            "breadth": 60.6,
-            "weightedBreadth": 45.2
+            "breadth": 45.5,
+            "weightedBreadth": 30.7
           },
           {
             "sector": "Real Estate",
             "total": 30,
             "effective": 30,
-            "aboveMa20": 17,
+            "aboveMa20": 20,
             "missing": 0,
             "weightCovered": 30,
             "weightMissing": 0,
-            "effectiveWeight": 1.9282,
-            "aboveWeight": 1.273,
+            "effectiveWeight": 1.9145,
+            "aboveWeight": 1.5874,
             "sourceCounts": {
               "source_field": 30,
               "manual_map": 0,
               "rule_infer": 0,
               "unknown": 0
             },
-            "breadth": 56.7,
-            "weightedBreadth": 66
+            "breadth": 66.7,
+            "weightedBreadth": 82.9
           },
           {
             "sector": "Utilities",
             "total": 30,
             "effective": 30,
-            "aboveMa20": 13,
+            "aboveMa20": 10,
             "missing": 0,
             "weightCovered": 30,
             "weightMissing": 0,
-            "effectiveWeight": 2.1989,
-            "aboveWeight": 0.9444,
+            "effectiveWeight": 2.1657,
+            "aboveWeight": 0.6646,
             "sourceCounts": {
               "source_field": 30,
               "manual_map": 0,
               "rule_infer": 0,
               "unknown": 0
             },
-            "breadth": 43.3,
-            "weightedBreadth": 42.9
+            "breadth": 33.3,
+            "weightedBreadth": 30.7
           },
           {
             "sector": "Materials",
             "total": 24,
             "effective": 24,
-            "aboveMa20": 6,
+            "aboveMa20": 12,
             "missing": 0,
             "weightCovered": 24,
             "weightMissing": 0,
-            "effectiveWeight": 1.7942,
-            "aboveWeight": 0.6247,
+            "effectiveWeight": 1.7679,
+            "aboveWeight": 1.001,
             "sourceCounts": {
               "source_field": 24,
               "manual_map": 0,
               "rule_infer": 0,
               "unknown": 0
             },
-            "breadth": 25,
-            "weightedBreadth": 34.8
+            "breadth": 50,
+            "weightedBreadth": 56.6
           },
           {
             "sector": "Communication Services",
             "total": 22,
             "effective": 22,
-            "aboveMa20": 17,
+            "aboveMa20": 16,
             "missing": 0,
             "weightCovered": 22,
             "weightMissing": 0,
-            "effectiveWeight": 9.2957,
-            "aboveWeight": 3.8835,
+            "effectiveWeight": 9.2675,
+            "aboveWeight": 3.6897,
             "sourceCounts": {
               "source_field": 22,
               "manual_map": 0,
               "rule_infer": 0,
               "unknown": 0
             },
-            "breadth": 77.3,
-            "weightedBreadth": 41.8
+            "breadth": 72.7,
+            "weightedBreadth": 39.8
           },
           {
             "sector": "Energy",
             "total": 21,
             "effective": 21,
-            "aboveMa20": 8,
+            "aboveMa20": 12,
             "missing": 0,
             "weightCovered": 21,
             "weightMissing": 0,
-            "effectiveWeight": 3.6314,
-            "aboveWeight": 2.3264,
+            "effectiveWeight": 3.6222,
+            "aboveWeight": 2.6371,
             "sourceCounts": {
               "source_field": 21,
               "manual_map": 0,
               "rule_infer": 0,
               "unknown": 0
             },
-            "breadth": 38.1,
-            "weightedBreadth": 64.1
+            "breadth": 57.1,
+            "weightedBreadth": 72.8
           }
         ],
         "divergence": {
-          "type": "repair",
-          "label": "宽度修复",
-          "detail": "近21个交易日指数未明显走强，但宽度回升 5.6 个百分点。"
+          "type": "neutral",
+          "label": "宽度同步",
+          "detail": "近21个交易日宽度变化 -16.1 个百分点，未触发背离或修复。"
         },
         "samples": [
           {
@@ -593530,10 +593500,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "MMM",
-            "price": 191.49,
-            "ma20": 186.96,
+            "price": 192.73,
+            "ma20": 187.13,
             "status": "MA20上方",
-            "weight": 0.15813865786421633
+            "weight": 0.15772229534011895
           },
           {
             "symbol": "AOS",
@@ -593542,10 +593512,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "AOS",
-            "price": 65.19,
-            "ma20": 65.11,
+            "price": 65.47,
+            "ma20": 65.16,
             "status": "MA20上方",
-            "weight": 0.01146836145479905
+            "weight": 0.011268814578860156
           },
           {
             "symbol": "ABT",
@@ -593554,10 +593524,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ABT",
-            "price": 107.67,
-            "ma20": 106.05,
-            "status": "MA20上方",
-            "weight": 0.29609688986720334
+            "price": 105.08,
+            "ma20": 105.78,
+            "status": "MA20下方",
+            "weight": 0.2980084588601135
           },
           {
             "symbol": "ABBV",
@@ -593566,10 +593536,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ABBV",
-            "price": 290.91,
-            "ma20": 290.71,
+            "price": 291.54,
+            "ma20": 290.59,
             "status": "MA20上方",
-            "weight": 0.8212842762056697
+            "weight": 0.8217200741032589
           },
           {
             "symbol": "ACN",
@@ -593578,10 +593548,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ACN",
-            "price": 251.95,
-            "ma20": 240.57,
+            "price": 243.7,
+            "ma20": 239.83,
             "status": "MA20上方",
-            "weight": 0.2437112034771976
+            "weight": 0.24646308216426674
           },
           {
             "symbol": "ADBE",
@@ -593590,10 +593560,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ADBE",
-            "price": 220.58,
-            "ma20": 228.55,
+            "price": 208.1,
+            "ma20": 227.12,
             "status": "MA20下方",
-            "weight": 0.13712502616552089
+            "weight": 0.14007159582537082
           },
           {
             "symbol": "AMD",
@@ -593602,10 +593572,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "AMD",
-            "price": 418.96,
-            "ma20": 473.73,
+            "price": 437.85,
+            "ma20": 469.86,
             "status": "MA20下方",
-            "weight": 1.124272410021014
+            "weight": 1.093519189330362
           },
           {
             "symbol": "AFL",
@@ -593614,10 +593584,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "AFL",
-            "price": 125.01,
-            "ma20": 125.84,
+            "price": 124.53,
+            "ma20": 125.74,
             "status": "MA20下方",
-            "weight": 0.08955408638383343
+            "weight": 0.08922005485232601
           },
           {
             "symbol": "A",
@@ -593626,10 +593596,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "A",
-            "price": 184.04,
-            "ma20": 178.41,
+            "price": 182.74,
+            "ma20": 178.65,
             "status": "MA20上方",
-            "weight": 0.08370460039613474
+            "weight": 0.08289532112481914
           },
           {
             "symbol": "APD",
@@ -593638,10 +593608,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "APD",
-            "price": 310.55,
-            "ma20": 312.84,
+            "price": 309.02,
+            "ma20": 312.68,
             "status": "MA20下方",
-            "weight": 0.11214890413028356
+            "weight": 0.11037703113389273
           },
           {
             "symbol": "ABNB",
@@ -593650,10 +593620,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ABNB",
-            "price": 185.76,
-            "ma20": 180.23,
+            "price": 189.58,
+            "ma20": 180.37,
             "status": "MA20上方",
-            "weight": 0.124059436191969
+            "weight": 0.12452746979849395
           },
           {
             "symbol": "AKAM",
@@ -593662,10 +593632,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "AKAM",
-            "price": 113.62,
-            "ma20": 92.71,
+            "price": 113.8,
+            "ma20": 94.21,
             "status": "MA20上方",
-            "weight": 0.024491839941980804
+            "weight": 0.025830340882693772
           },
           {
             "symbol": "ALB",
@@ -593674,10 +593644,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ALB",
-            "price": 79.71,
-            "ma20": 85.76,
+            "price": 81.84,
+            "ma20": 85.1,
             "status": "MA20下方",
-            "weight": 0.016023420563834902
+            "weight": 0.015056836776469702
           },
           {
             "symbol": "ARE",
@@ -593686,10 +593656,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ARE",
-            "price": 39.17,
-            "ma20": 42.09,
+            "price": 38.14,
+            "ma20": 41.77,
             "status": "MA20下方",
-            "weight": 0.009638517106573114
+            "weight": 0.009817976008203456
           },
           {
             "symbol": "ALGN",
@@ -593698,10 +593668,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ALGN",
-            "price": 155.02,
-            "ma20": 162.49,
+            "price": 153.87,
+            "ma20": 161.47,
             "status": "MA20下方",
-            "weight": 0.016576885813270912
+            "weight": 0.016375325180349145
           },
           {
             "symbol": "ALLE",
@@ -593710,10 +593680,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ALLE",
-            "price": 188.11,
-            "ma20": 189.88,
+            "price": 188.63,
+            "ma20": 189.83,
             "status": "MA20下方",
-            "weight": 0.0260720233352981
+            "weight": 0.025624797063077586
           },
           {
             "symbol": "LNT",
@@ -593722,10 +593692,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "LNT",
-            "price": 72.47,
-            "ma20": 72.8,
+            "price": 72.49,
+            "ma20": 72.76,
             "status": "MA20下方",
-            "weight": 0.030330296730868272
+            "weight": 0.029855991788835207
           },
           {
             "symbol": "ALL",
@@ -593734,10 +593704,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ALL",
-            "price": 266.73,
-            "ma20": 266.84,
+            "price": 265.14,
+            "ma20": 267.05,
             "status": "MA20下方",
-            "weight": 0.10864964014381313
+            "weight": 0.10765984210384459
           },
           {
             "symbol": "GOOGL",
@@ -593746,10 +593716,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "GOOGL",
-            "price": 284.55,
-            "ma20": 285.25,
+            "price": 282.54,
+            "ma20": 285.01,
             "status": "MA20下方",
-            "weight": 2.71253419014032
+            "weight": 2.669588089383365
           },
           {
             "symbol": "GOOG",
@@ -593758,10 +593728,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "GOOG",
-            "price": 280.06,
-            "ma20": 282.32,
+            "price": 278.59,
+            "ma20": 282,
             "status": "MA20下方",
-            "weight": 2.168636269345829
+            "weight": 2.1285105280145986
           },
           {
             "symbol": "MO",
@@ -593770,10 +593740,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "MO",
-            "price": 78.95,
-            "ma20": 76.91,
+            "price": 78.56,
+            "ma20": 77.02,
             "status": "MA20上方",
-            "weight": 0.21273920790640355
+            "weight": 0.21100526930130642
           },
           {
             "symbol": "AMZN",
@@ -593782,10 +593752,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "AMZN",
-            "price": 259.43,
-            "ma20": 258.83,
-            "status": "MA20上方",
-            "weight": 4.025062992015693
+            "price": 257.55,
+            "ma20": 258.17,
+            "status": "MA20下方",
+            "weight": 4.071324748165703
           },
           {
             "symbol": "AMCR",
@@ -593794,10 +593764,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "AMCR",
-            "price": 43.95,
-            "ma20": 44.29,
+            "price": 43.86,
+            "ma20": 44.22,
             "status": "MA20下方",
-            "weight": 0.03308859908811186
+            "weight": 0.0323636263881527
           },
           {
             "symbol": "AEE",
@@ -593806,10 +593776,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "AEE",
-            "price": 111.82,
-            "ma20": 113.47,
+            "price": 110.55,
+            "ma20": 113.31,
             "status": "MA20下方",
-            "weight": 0.05018887051769727
+            "weight": 0.04962228866646214
           },
           {
             "symbol": "AEP",
@@ -593818,10 +593788,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "AEP",
-            "price": 126.19,
-            "ma20": 127.83,
+            "price": 127.67,
+            "ma20": 127.82,
             "status": "MA20下方",
-            "weight": 0.11205565726760684
+            "weight": 0.10963707338327446
           },
           {
             "symbol": "AXP",
@@ -593830,10 +593800,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "AXP",
-            "price": 309.88,
-            "ma20": 314.19,
+            "price": 311.72,
+            "ma20": 313.6,
             "status": "MA20下方",
-            "weight": 0.261101242039187
+            "weight": 0.2610797543709242
           },
           {
             "symbol": "AIG",
@@ -593842,10 +593812,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "AIG",
-            "price": 79.28,
-            "ma20": 81.17,
+            "price": 78.79,
+            "ma20": 80.99,
             "status": "MA20下方",
-            "weight": 0.06642986709444451
+            "weight": 0.06630643090262486
           },
           {
             "symbol": "AMT",
@@ -593854,10 +593824,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "AMT",
-            "price": 186.76,
-            "ma20": 185.63,
+            "price": 190.65,
+            "ma20": 185.64,
             "status": "MA20上方",
-            "weight": 0.14117274212924039
+            "weight": 0.13895163267165725
           },
           {
             "symbol": "AWK",
@@ -593866,10 +593836,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "AWK",
-            "price": 157.53,
-            "ma20": 151.73,
+            "price": 157.17,
+            "ma20": 152.07,
             "status": "MA20上方",
-            "weight": 0.0507844472535034
+            "weight": 0.05007548772239637
           },
           {
             "symbol": "AMP",
@@ -593878,10 +593848,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "AMP",
-            "price": 494.81,
-            "ma20": 503.23,
+            "price": 490.1,
+            "ma20": 501.74,
             "status": "MA20下方",
-            "weight": 0.0697927700774307
+            "weight": 0.06972347157214667
           },
           {
             "symbol": "AME",
@@ -593890,10 +593860,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "AME",
-            "price": 235.65,
-            "ma20": 235.75,
-            "status": "MA20下方",
-            "weight": 0.08665240444204393
+            "price": 236.94,
+            "ma20": 235.69,
+            "status": "MA20上方",
+            "weight": 0.08618201693312091
           },
           {
             "symbol": "AMGN",
@@ -593902,10 +593872,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "AMGN",
-            "price": 481.12,
-            "ma20": 465.59,
+            "price": 481.92,
+            "ma20": 466.42,
             "status": "MA20上方",
-            "weight": 0.4182262162672081
+            "weight": 0.4161139376115749
           },
           {
             "symbol": "APH",
@@ -593914,10 +593884,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "APH",
-            "price": 76.95,
-            "ma20": 77.46,
+            "price": 77.32,
+            "ma20": 77.32,
             "status": "MA20下方",
-            "weight": 0.30153528753557457
+            "weight": 0.3032513302394942
           },
           {
             "symbol": "ADI",
@@ -593926,10 +593896,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ADI",
-            "price": 338.2,
-            "ma20": 365.89,
+            "price": 345.51,
+            "ma20": 363.51,
             "status": "MA20下方",
-            "weight": 0.2653444756181964
+            "weight": 0.26325551090051996
           },
           {
             "symbol": "AON",
@@ -593938,10 +593908,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "AON",
-            "price": 336.02,
-            "ma20": 337.67,
+            "price": 332.96,
+            "ma20": 337.5,
             "status": "MA20下方",
-            "weight": 0.11474978974085785
+            "weight": 0.11378805588674282
           },
           {
             "symbol": "APA",
@@ -593950,10 +593920,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "APA",
-            "price": 44.69,
-            "ma20": 45.99,
+            "price": 44.89,
+            "ma20": 45.98,
             "status": "MA20下方",
-            "weight": 0.02476656725782404
+            "weight": 0.024825682798520994
           },
           {
             "symbol": "APO",
@@ -593962,10 +593932,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "APO",
-            "price": 118.29,
-            "ma20": 120.21,
+            "price": 119.11,
+            "ma20": 120.03,
             "status": "MA20下方",
-            "weight": 0.0895560916927082
+            "weight": 0.0893864952135762
           },
           {
             "symbol": "AAPL",
@@ -593974,10 +593944,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "AAPL",
-            "price": 354.05,
-            "ma20": 351.69,
+            "price": 352.27,
+            "ma20": 351.88,
             "status": "MA20上方",
-            "weight": 8.192668352122094
+            "weight": 8.260724895499509
           },
           {
             "symbol": "AMAT",
@@ -593986,10 +593956,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "AMAT",
-            "price": 316.38,
-            "ma20": 340.94,
+            "price": 325.98,
+            "ma20": 338.61,
             "status": "MA20下方",
-            "weight": 0.39792647452792995
+            "weight": 0.401511302543818
           },
           {
             "symbol": "APP",
@@ -593998,10 +593968,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "APP",
-            "price": 433.38,
-            "ma20": 396.92,
+            "price": 437,
+            "ma20": 399,
             "status": "MA20上方",
-            "weight": 0.16942754417472364
+            "weight": 0.18783697154583695
           },
           {
             "symbol": "APTV",
@@ -594010,10 +593980,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "APTV",
-            "price": 36.36,
-            "ma20": 37.84,
+            "price": 36.8,
+            "ma20": 37.71,
             "status": "MA20下方",
-            "weight": 0.012082988624915489
+            "weight": 0.011887451343265949
           },
           {
             "symbol": "ACGL",
@@ -594022,10 +593992,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ACGL",
-            "price": 104.79,
-            "ma20": 108.12,
+            "price": 103.64,
+            "ma20": 107.84,
             "status": "MA20下方",
-            "weight": 0.057183387872888576
+            "weight": 0.05673711278351807
           },
           {
             "symbol": "ADM",
@@ -594034,10 +594004,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ADM",
-            "price": 64.34,
-            "ma20": 67.87,
+            "price": 63.76,
+            "ma20": 67.59,
             "status": "MA20下方",
-            "weight": 0.05029916250580952
+            "weight": 0.04973458577766708
           },
           {
             "symbol": "ARES",
@@ -594046,10 +594016,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ARES",
-            "price": 133.01,
-            "ma20": 133.32,
-            "status": "MA20下方",
-            "weight": 0.04750877520656963
+            "price": 134.47,
+            "ma20": 133.07,
+            "status": "MA20上方",
+            "weight": 0.047649067998146735
           },
           {
             "symbol": "ANET",
@@ -594058,10 +594028,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ANET",
-            "price": 193.62,
-            "ma20": 187.73,
+            "price": 195,
+            "ma20": 188.23,
             "status": "MA20上方",
-            "weight": 0.32167660987374597
+            "weight": 0.3241957441319944
           },
           {
             "symbol": "AJG",
@@ -594070,10 +594040,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "AJG",
-            "price": 289.47,
-            "ma20": 284.98,
-            "status": "MA20上方",
-            "weight": 0.11987435657032787
+            "price": 283.75,
+            "ma20": 285.04,
+            "status": "MA20下方",
+            "weight": 0.11866796696026469
           },
           {
             "symbol": "AIZ",
@@ -594082,10 +594052,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "AIZ",
-            "price": 314.42,
-            "ma20": 319.9,
+            "price": 313.22,
+            "ma20": 319.46,
             "status": "MA20下方",
-            "weight": 0.02511348569315893
+            "weight": 0.025002149687557332
           },
           {
             "symbol": "T",
@@ -594094,10 +594064,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "T",
-            "price": 22.89,
-            "ma20": 22.56,
-            "status": "MA20上方",
-            "weight": 0.25278923675327303
+            "price": 22.33,
+            "ma20": 22.58,
+            "status": "MA20下方",
+            "weight": 0.25059902487605584
           },
           {
             "symbol": "ATO",
@@ -594106,10 +594076,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ATO",
-            "price": 170.59,
-            "ma20": 172.55,
+            "price": 169.62,
+            "ma20": 172.27,
             "status": "MA20下方",
-            "weight": 0.046781850739466176
+            "weight": 0.046115009246864944
           },
           {
             "symbol": "ADSK",
@@ -594118,10 +594088,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ADSK",
-            "price": 240.1,
-            "ma20": 250.42,
+            "price": 237.44,
+            "ma20": 249.28,
             "status": "MA20下方",
-            "weight": 0.08042892834920096
+            "weight": 0.08081180865085602
           },
           {
             "symbol": "ADP",
@@ -594130,10 +594100,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ADP",
-            "price": 321.71,
-            "ma20": 311.56,
+            "price": 321.89,
+            "ma20": 312.38,
             "status": "MA20上方",
-            "weight": 0.20468488481089725
+            "weight": 0.2044419042124891
           },
           {
             "symbol": "AZO",
@@ -594142,10 +594112,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "AZO",
-            "price": 3018.95,
-            "ma20": 3251.14,
+            "price": 3080.5,
+            "ma20": 3244.3,
             "status": "MA20下方",
-            "weight": 0.08481453885831891
+            "weight": 0.07873030148245014
           },
           {
             "symbol": "AVY",
@@ -594154,10 +594124,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "AVY",
-            "price": 184.31,
-            "ma20": 186.78,
+            "price": 184.68,
+            "ma20": 186.56,
             "status": "MA20下方",
-            "weight": 0.02231808512173213
+            "weight": 0.022136568046274094
           },
           {
             "symbol": "AXON",
@@ -594166,10 +594136,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "AXON",
-            "price": 397.42,
-            "ma20": 332.81,
+            "price": 409.9,
+            "ma20": 338.18,
             "status": "MA20上方",
-            "weight": 0.049676514100194
+            "weight": 0.05164263401537247
           },
           {
             "symbol": "BKR",
@@ -594178,10 +594148,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "BKR",
-            "price": 48.16,
-            "ma20": 47.81,
+            "price": 48.72,
+            "ma20": 47.86,
             "status": "MA20上方",
-            "weight": 0.07624886199974676
+            "weight": 0.07664979696682288
           },
           {
             "symbol": "BALL",
@@ -594190,10 +594160,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "BALL",
-            "price": 66.02,
-            "ma20": 65.68,
-            "status": "MA20上方",
-            "weight": 0.028114430424249465
+            "price": 65.54,
+            "ma20": 65.62,
+            "status": "MA20下方",
+            "weight": 0.027740394425956393
           },
           {
             "symbol": "BAC",
@@ -594202,10 +594172,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "BAC",
-            "price": 46.54,
-            "ma20": 48.72,
+            "price": 46.44,
+            "ma20": 48.51,
             "status": "MA20下方",
-            "weight": 0.48633252158095874
+            "weight": 0.4840155890849771
           },
           {
             "symbol": "BAX",
@@ -594214,10 +594184,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "BAX",
-            "price": 26.24,
-            "ma20": 26.21,
-            "status": "MA20上方",
-            "weight": 0.022559724841141687
+            "price": 25.91,
+            "ma20": 26.19,
+            "status": "MA20下方",
+            "weight": 0.02183677486546804
           },
           {
             "symbol": "BDX",
@@ -594226,10 +594196,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "BDX",
-            "price": 214.56,
-            "ma20": 216.18,
+            "price": 211.51,
+            "ma20": 216.12,
             "status": "MA20下方",
-            "weight": 0.0960232128138355
+            "weight": 0.09324069249457437
           },
           {
             "symbol": "BRK.B",
@@ -594238,10 +594208,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "BRK-B",
-            "price": 577.37,
-            "ma20": 579.71,
+            "price": 571.49,
+            "ma20": 579.12,
             "status": "MA20下方",
-            "weight": 1.7242848890581415
+            "weight": 1.719313891922692
           },
           {
             "symbol": "BBY",
@@ -594250,10 +594220,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "BBY",
-            "price": 101.75,
-            "ma20": 102.2,
+            "price": 100.92,
+            "ma20": 102.04,
             "status": "MA20下方",
-            "weight": 0.03255217896411138
+            "weight": 0.032103939318491266
           },
           {
             "symbol": "BIIB",
@@ -594262,10 +594232,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "BIIB",
-            "price": 300.06,
-            "ma20": 264.68,
+            "price": 302.15,
+            "ma20": 267.12,
             "status": "MA20上方",
-            "weight": 0.06979577804074286
+            "weight": 0.07065694130903774
           },
           {
             "symbol": "BLK",
@@ -594274,10 +594244,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "BLK",
-            "price": 1135.08,
-            "ma20": 1167.14,
+            "price": 1139.51,
+            "ma20": 1163.01,
             "status": "MA20下方",
-            "weight": 0.2611513747610562
+            "weight": 0.26147078895458425
           },
           {
             "symbol": "BX",
@@ -594286,10 +594256,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "BX",
-            "price": 120.23,
-            "ma20": 119.3,
-            "status": "MA20上方",
-            "weight": 0.14422482223663752
+            "price": 118.93,
+            "ma20": 119.12,
+            "status": "MA20下方",
+            "weight": 0.14435392584283782
           },
           {
             "symbol": "XYZ",
@@ -594298,10 +594268,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "XYZ",
-            "price": 77.84,
-            "ma20": 78.58,
+            "price": 77.52,
+            "ma20": 78.18,
             "status": "MA20下方",
-            "weight": 0.06768619310448676
+            "weight": 0.06733816061182027
           },
           {
             "symbol": "BE",
@@ -594310,10 +594280,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "BE",
-            "price": 188.74,
-            "ma20": 186.68,
+            "price": 193.59,
+            "ma20": 187.09,
             "status": "MA20上方",
-            "weight": 0.09242969931025097
+            "weight": 0.08891324310206968
           },
           {
             "symbol": "BNY",
@@ -594322,10 +594292,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "BNY",
-            "price": 147.08,
-            "ma20": 148.38,
+            "price": 142.43,
+            "ma20": 147.95,
             "status": "MA20下方",
-            "weight": 0.15638702056210635
+            "weight": 0.15942379710542953
           },
           {
             "symbol": "BA",
@@ -594334,10 +594304,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "BA",
-            "price": 163.92,
-            "ma20": 167.33,
+            "price": 162.4,
+            "ma20": 166.78,
             "status": "MA20下方",
-            "weight": 0.20958285173751845
+            "weight": 0.20723128424259754
           },
           {
             "symbol": "BKNG",
@@ -594346,10 +594316,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "BKNG",
-            "price": 151.32,
-            "ma20": 151.99,
-            "status": "MA20下方",
-            "weight": 0.17937888946576058
+            "price": 155.42,
+            "ma20": 151.79,
+            "status": "MA20上方",
+            "weight": 0.1816816861379161
           },
           {
             "symbol": "BSX",
@@ -594358,10 +594328,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "BSX",
-            "price": 44.07,
-            "ma20": 44.05,
-            "status": "MA20上方",
-            "weight": 0.10274200019874619
+            "price": 43.87,
+            "ma20": 44.01,
+            "status": "MA20下方",
+            "weight": 0.10195073718240763
           },
           {
             "symbol": "BMY",
@@ -594370,10 +594340,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "BMY",
-            "price": 62.08,
-            "ma20": 61.93,
+            "price": 62.35,
+            "ma20": 61.91,
             "status": "MA20上方",
-            "weight": 0.21248252837043322
+            "weight": 0.20293892769734437
           },
           {
             "symbol": "AVGO",
@@ -594382,10 +594352,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "AVGO",
-            "price": 312.04,
-            "ma20": 329.33,
+            "price": 316.37,
+            "ma20": 328.55,
             "status": "MA20下方",
-            "weight": 2.3709809586998722
+            "weight": 2.3735277848721013
           },
           {
             "symbol": "BR",
@@ -594394,10 +594364,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "BR",
-            "price": 196.54,
-            "ma20": 186.63,
+            "price": 196.15,
+            "ma20": 186.79,
             "status": "MA20上方",
-            "weight": 0.03422460656566802
+            "weight": 0.03584684214106311
           },
           {
             "symbol": "BRO",
@@ -594406,10 +594376,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "BRO",
-            "price": 76,
-            "ma20": 74.25,
+            "price": 74.8,
+            "ma20": 74.39,
             "status": "MA20上方",
-            "weight": 0.03498461862920515
+            "weight": 0.034979547487560665
           },
           {
             "symbol": "BF.B",
@@ -594418,10 +594388,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "BF-B",
-            "price": 29.23,
-            "ma20": 29.81,
+            "price": 28.95,
+            "ma20": 29.72,
             "status": "MA20下方",
-            "weight": 0.008462403451521593
+            "weight": 0.00828090929858582
           },
           {
             "symbol": "BG",
@@ -594430,10 +594400,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "BG",
-            "price": 88.39,
-            "ma20": 93.16,
+            "price": 88.12,
+            "ma20": 92.59,
             "status": "MA20下方",
-            "weight": 0.022629910651758574
+            "weight": 0.022272928824165806
           },
           {
             "symbol": "BXP",
@@ -594442,10 +594412,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "BXP",
-            "price": 61.83,
-            "ma20": 63.05,
-            "status": "MA20下方",
-            "weight": 0.01623197268681079
+            "price": 63.26,
+            "ma20": 63.03,
+            "status": "MA20上方",
+            "weight": 0.015788773304859054
           },
           {
             "symbol": "CHRW",
@@ -594454,10 +594424,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CHRW",
-            "price": 145,
-            "ma20": 140.17,
+            "price": 146.51,
+            "ma20": 141.04,
             "status": "MA20上方",
-            "weight": 0.027363442250648795
+            "weight": 0.026866081203003635
           },
           {
             "symbol": "CDNS",
@@ -594466,10 +594436,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CDNS",
-            "price": 307,
-            "ma20": 307.38,
-            "status": "MA20下方",
-            "weight": 0.12841195910465328
+            "price": 311.87,
+            "ma20": 306.39,
+            "status": "MA20上方",
+            "weight": 0.13522677759910048
           },
           {
             "symbol": "CPT",
@@ -594478,10 +594448,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CPT",
-            "price": 98.05,
-            "ma20": 98.2,
+            "price": 96.92,
+            "ma20": 98.05,
             "status": "MA20下方",
-            "weight": 0.015917139193472193
+            "weight": 0.015805818402095516
           },
           {
             "symbol": "COF",
@@ -594490,10 +594460,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "COF",
-            "price": 176.17,
-            "ma20": 184.75,
+            "price": 173.66,
+            "ma20": 183.64,
             "status": "MA20下方",
-            "weight": 0.17502235593532678
+            "weight": 0.17264978990814725
           },
           {
             "symbol": "CAH",
@@ -594502,10 +594472,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CAH",
-            "price": 269.39,
-            "ma20": 275.41,
+            "price": 267.46,
+            "ma20": 274.94,
             "status": "MA20下方",
-            "weight": 0.09992754919300909
+            "weight": 0.09996347937519164
           },
           {
             "symbol": "CCL",
@@ -594514,10 +594484,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CCL",
-            "price": 29.01,
-            "ma20": 28.82,
+            "price": 29.8,
+            "ma20": 28.77,
             "status": "MA20上方",
-            "weight": 0.058181029038085724
+            "weight": 0.05910638129938662
           },
           {
             "symbol": "CARR",
@@ -594526,10 +594496,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CARR",
-            "price": 53.56,
-            "ma20": 53.41,
+            "price": 54.17,
+            "ma20": 53.47,
             "status": "MA20上方",
-            "weight": 0.07132783402106573
+            "weight": 0.07061884050345035
           },
           {
             "symbol": "CVNA",
@@ -594538,10 +594508,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CVNA",
-            "price": 77.5,
-            "ma20": 71,
+            "price": 75.94,
+            "ma20": 71.15,
             "status": "MA20上方",
-            "weight": 0.08598764455005829
+            "weight": 0.08904759857440414
           },
           {
             "symbol": "CASY",
@@ -594550,10 +594520,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CASY",
-            "price": 720.5,
-            "ma20": 703.22,
+            "price": 737.91,
+            "ma20": 705.19,
             "status": "MA20上方",
-            "weight": 0.042856458617107525
+            "weight": 0.042770159577403474
           },
           {
             "symbol": "CAT",
@@ -594562,10 +594532,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CAT",
-            "price": 563.4,
-            "ma20": 569.54,
-            "status": "MA20下方",
-            "weight": 0.4161447056551987
+            "price": 574.87,
+            "ma20": 569.05,
+            "status": "MA20上方",
+            "weight": 0.4139472049569866
           },
           {
             "symbol": "CBOE",
@@ -594574,10 +594544,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CBOE",
-            "price": 388.74,
-            "ma20": 366.3,
+            "price": 383.82,
+            "ma20": 367.25,
             "status": "MA20上方",
-            "weight": 0.06415484417602005
+            "weight": 0.06471923155407645
           },
           {
             "symbol": "CBRE",
@@ -594586,10 +594556,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CBRE",
-            "price": 138.83,
-            "ma20": 134.12,
+            "price": 140.47,
+            "ma20": 134.41,
             "status": "MA20上方",
-            "weight": 0.06244030508809328
+            "weight": 0.06308189956659727
           },
           {
             "symbol": "CDW",
@@ -594598,10 +594568,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CDW",
-            "price": 184.17,
-            "ma20": 172.6,
+            "price": 183.67,
+            "ma20": 173.32,
             "status": "MA20上方",
-            "weight": 0.03672221876919175
+            "weight": 0.03657276275278077
           },
           {
             "symbol": "COR",
@@ -594610,10 +594580,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "COR",
-            "price": 363.36,
-            "ma20": 350.68,
+            "price": 359.64,
+            "ma20": 351.23,
             "status": "MA20上方",
-            "weight": 0.10975055471606086
+            "weight": 0.11090041588433003
           },
           {
             "symbol": "CNC",
@@ -594622,10 +594592,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CNC",
-            "price": 61.53,
-            "ma20": 66.7,
+            "price": 64.36,
+            "ma20": 66.4,
             "status": "MA20下方",
-            "weight": 0.049741686638623966
+            "weight": 0.04861963588784659
           },
           {
             "symbol": "CNP",
@@ -594634,10 +594604,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CNP",
-            "price": 41.4,
-            "ma20": 40.65,
+            "price": 41.73,
+            "ma20": 40.68,
             "status": "MA20上方",
-            "weight": 0.04409273153840209
+            "weight": 0.04343090775851113
           },
           {
             "symbol": "CF",
@@ -594646,10 +594616,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CF",
-            "price": 116.58,
-            "ma20": 119.24,
+            "price": 117.16,
+            "ma20": 118.98,
             "status": "MA20下方",
-            "weight": 0.028643831967188258
+            "weight": 0.028221667759691857
           },
           {
             "symbol": "CRL",
@@ -594658,10 +594628,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CRL",
-            "price": 341.69,
-            "ma20": 340.85,
+            "price": 341.34,
+            "ma20": 340.63,
             "status": "MA20上方",
-            "weight": 0.02617830470566082
+            "weight": 0.025877465563288703
           },
           {
             "symbol": "SCHW",
@@ -594670,10 +594640,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "SCHW",
-            "price": 94.17,
-            "ma20": 92.47,
+            "price": 93.41,
+            "ma20": 92.49,
             "status": "MA20上方",
-            "weight": 0.23799306522079622
+            "weight": 0.24457207902379782
           },
           {
             "symbol": "CHTR",
@@ -594682,10 +594652,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CHTR",
-            "price": 178.39,
-            "ma20": 143.7,
+            "price": 182.07,
+            "ma20": 146.1,
             "status": "MA20上方",
-            "weight": 0.028756129264175277
+            "weight": 0.03190441141554677
           },
           {
             "symbol": "CVX",
@@ -594694,10 +594664,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CVX",
-            "price": 212.45,
-            "ma20": 212.17,
+            "price": 212.37,
+            "ma20": 212.23,
             "status": "MA20上方",
-            "weight": 0.6731992343851037
+            "weight": 0.6713512342415063
           },
           {
             "symbol": "CMG",
@@ -594706,10 +594676,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CMG",
-            "price": 38.15,
-            "ma20": 36.95,
+            "price": 40.8,
+            "ma20": 37.2,
             "status": "MA20上方",
-            "weight": 0.07798144886754645
+            "weight": 0.07698368034210186
           },
           {
             "symbol": "CB",
@@ -594718,10 +594688,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CB",
-            "price": 378.93,
-            "ma20": 374.92,
-            "status": "MA20上方",
-            "weight": 0.21327161741265446
+            "price": 372.12,
+            "ma20": 375.07,
+            "status": "MA20下方",
+            "weight": 0.2125182723442373
           },
           {
             "symbol": "CHD",
@@ -594730,10 +594700,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CHD",
-            "price": 112.83,
-            "ma20": 112.33,
-            "status": "MA20上方",
-            "weight": 0.04326253366424807
+            "price": 112.03,
+            "ma20": 112.34,
+            "status": "MA20下方",
+            "weight": 0.04277216488296071
           },
           {
             "symbol": "CIEN",
@@ -594742,10 +594712,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CIEN",
-            "price": 263.74,
-            "ma20": 270.07,
+            "price": 264.25,
+            "ma20": 269.68,
             "status": "MA20下方",
-            "weight": 0.0614817674459541
+            "weight": 0.05968290664709056
           },
           {
             "symbol": "CI",
@@ -594754,10 +594724,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CI",
-            "price": 267.6,
-            "ma20": 279.95,
+            "price": 268.19,
+            "ma20": 278.2,
             "status": "MA20下方",
-            "weight": 0.11451216063919784
+            "weight": 0.11310825730284149
           },
           {
             "symbol": "CINF",
@@ -594766,10 +594736,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CINF",
-            "price": 187.26,
-            "ma20": 189.18,
+            "price": 185.53,
+            "ma20": 188.96,
             "status": "MA20下方",
-            "weight": 0.046138146590665605
+            "weight": 0.04597463785785877
           },
           {
             "symbol": "CTAS",
@@ -594778,10 +594748,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CTAS",
-            "price": 221.75,
-            "ma20": 223.78,
-            "status": "MA20下方",
-            "weight": 0.12176235487592209
+            "price": 224.02,
+            "ma20": 223.71,
+            "status": "MA20上方",
+            "weight": 0.12206796253255003
           },
           {
             "symbol": "CSCO",
@@ -594790,10 +594760,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CSCO",
-            "price": 117.01,
-            "ma20": 99.91,
+            "price": 120.57,
+            "ma20": 101.03,
             "status": "MA20上方",
-            "weight": 0.7007712287587282
+            "weight": 0.7375864767968494
           },
           {
             "symbol": "C",
@@ -594802,10 +594772,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "C",
-            "price": 113.36,
-            "ma20": 117.72,
+            "price": 112.55,
+            "ma20": 117.23,
             "status": "MA20下方",
-            "weight": 0.31040376603423675
+            "weight": 0.3038840041428006
           },
           {
             "symbol": "CFG",
@@ -594814,10 +594784,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CFG",
-            "price": 58.53,
-            "ma20": 61.81,
+            "price": 57.89,
+            "ma20": 61.47,
             "status": "MA20下方",
-            "weight": 0.03929603270995667
+            "weight": 0.03922878996333336
           },
           {
             "symbol": "CLX",
@@ -594826,10 +594796,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CLX",
-            "price": 113.39,
-            "ma20": 109.08,
+            "price": 114.94,
+            "ma20": 109.5,
             "status": "MA20上方",
-            "weight": 0.022270960363175076
+            "weight": 0.022110499074030086
           },
           {
             "symbol": "CME",
@@ -594838,10 +594808,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CME",
-            "price": 322.59,
-            "ma20": 314.55,
+            "price": 323.36,
+            "ma20": 315.26,
             "status": "MA20上方",
-            "weight": 0.18481728713413179
+            "weight": 0.18529725205760378
           },
           {
             "symbol": "CMS",
@@ -594850,10 +594820,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CMS",
-            "price": 70.71,
-            "ma20": 70.52,
-            "status": "MA20上方",
-            "weight": 0.03611761814344915
+            "price": 70.42,
+            "ma20": 70.55,
+            "status": "MA20下方",
+            "weight": 0.03546483143241059
           },
           {
             "symbol": "KO",
@@ -594862,10 +594832,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "KO",
-            "price": 97.05,
-            "ma20": 96.88,
-            "status": "MA20上方",
-            "weight": 0.599478064222002
+            "price": 96.08,
+            "ma20": 96.84,
+            "status": "MA20下方",
+            "weight": 0.60101915243274
           },
           {
             "symbol": "CTSH",
@@ -594874,10 +594844,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CTSH",
-            "price": 64.3,
-            "ma20": 62.3,
+            "price": 63.59,
+            "ma20": 62.23,
             "status": "MA20上方",
-            "weight": 0.04624442796102832
+            "weight": 0.04632656898315283
           },
           {
             "symbol": "COHR",
@@ -594886,10 +594856,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "COHR",
-            "price": 230.5,
-            "ma20": 225.68,
+            "price": 240.76,
+            "ma20": 226.99,
             "status": "MA20上方",
-            "weight": 0.07533143318954033
+            "weight": 0.07232234757431817
           },
           {
             "symbol": "COIN",
@@ -594898,10 +594868,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "COIN",
-            "price": 98.67,
-            "ma20": 110.62,
+            "price": 107.39,
+            "ma20": 109.38,
             "status": "MA20下方",
-            "weight": 0.03532953175566527
+            "weight": 0.03520313905719193
           },
           {
             "symbol": "CL",
@@ -594910,10 +594880,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CL",
-            "price": 99.05,
-            "ma20": 98.75,
+            "price": 99.47,
+            "ma20": 98.82,
             "status": "MA20上方",
-            "weight": 0.12644475109850573
+            "weight": 0.12630116256386487
           },
           {
             "symbol": "CMCSA",
@@ -594922,10 +594892,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CMCSA",
-            "price": 27.31,
-            "ma20": 25.28,
+            "price": 27.17,
+            "ma20": 25.4,
             "status": "MA20上方",
-            "weight": 0.14288828387160454
+            "weight": 0.1543593979206424
           },
           {
             "symbol": "FIX",
@@ -594934,10 +594904,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "FIX",
-            "price": 1137.95,
-            "ma20": 1138.72,
-            "status": "MA20下方",
-            "weight": 0.06444862192617358
+            "price": 1159.88,
+            "ma20": 1141.41,
+            "status": "MA20上方",
+            "weight": 0.0641015974424493
           },
           {
             "symbol": "COP",
@@ -594946,10 +594916,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "COP",
-            "price": 136.75,
-            "ma20": 137.34,
+            "price": 136.12,
+            "ma20": 137.36,
             "status": "MA20下方",
-            "weight": 0.26260321838638834
+            "weight": 0.26277423756678453
           },
           {
             "symbol": "ED",
@@ -594958,10 +594928,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ED",
-            "price": 119.95,
-            "ma20": 119.79,
-            "status": "MA20上方",
-            "weight": 0.07197554878761583
+            "price": 118.89,
+            "ma20": 119.77,
+            "status": "MA20下方",
+            "weight": 0.07092364694814947
           },
           {
             "symbol": "STZ",
@@ -594970,10 +594940,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "STZ",
-            "price": 146.05,
-            "ma20": 143.24,
+            "price": 145.15,
+            "ma20": 143.22,
             "status": "MA20上方",
-            "weight": 0.03535860873434941
+            "weight": 0.03510387643210899
           },
           {
             "symbol": "CEG",
@@ -594982,10 +594952,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CEG",
-            "price": 240.12,
-            "ma20": 256.11,
+            "price": 242.32,
+            "ma20": 254.84,
             "status": "MA20下方",
-            "weight": 0.12881001291629474
+            "weight": 0.12655784167519046
           },
           {
             "symbol": "COO",
@@ -594994,10 +594964,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "COO",
-            "price": 59.94,
-            "ma20": 60.98,
-            "status": "MA20下方",
-            "weight": 0.019419411143254767
+            "price": 61.13,
+            "ma20": 60.86,
+            "status": "MA20上方",
+            "weight": 0.018754620224003846
           },
           {
             "symbol": "CPRT",
@@ -595006,10 +594976,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CPRT",
-            "price": 29.68,
-            "ma20": 31.09,
+            "price": 30.58,
+            "ma20": 31.01,
             "status": "MA20下方",
-            "weight": 0.038541033918606464
+            "weight": 0.03979127817213668
           },
           {
             "symbol": "GLW",
@@ -595018,10 +594988,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "GLW",
-            "price": 106.85,
-            "ma20": 109.69,
+            "price": 108.51,
+            "ma20": 109.51,
             "status": "MA20下方",
-            "weight": 0.13640712558835388
+            "weight": 0.1354403426409456
           },
           {
             "symbol": "CPAY",
@@ -595030,10 +595000,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CPAY",
-            "price": 462.34,
-            "ma20": 454.73,
+            "price": 460.93,
+            "ma20": 454.8,
             "status": "MA20上方",
-            "weight": 0.04895159494196532
+            "weight": 0.04847926449884041
           },
           {
             "symbol": "CSGP",
@@ -595042,10 +595012,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CSGP",
-            "price": 34.59,
-            "ma20": 31.76,
+            "price": 33.68,
+            "ma20": 31.93,
             "status": "MA20上方",
-            "weight": 0.021436751871271524
+            "weight": 0.022200737824105487
           },
           {
             "symbol": "COST",
@@ -595054,10 +595024,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "COST",
-            "price": 1085.86,
-            "ma20": 1093.64,
+            "price": 1081.25,
+            "ma20": 1094.4,
             "status": "MA20下方",
-            "weight": 0.7816343064793165
+            "weight": 0.7702017690324345
           },
           {
             "symbol": "CRH",
@@ -595066,10 +595036,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CRH",
-            "price": 92.68,
-            "ma20": 94.03,
-            "status": "MA20下方",
-            "weight": 0.09991250937644831
+            "price": 95.81,
+            "ma20": 93.98,
+            "status": "MA20上方",
+            "weight": 0.09840635961000169
           },
           {
             "symbol": "CRWD",
@@ -595078,10 +595048,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CRWD",
-            "price": 257.23,
-            "ma20": 232.97,
+            "price": 246.37,
+            "ma20": 234,
             "status": "MA20上方",
-            "weight": 0.40142774382327523
+            "weight": 0.4186556624053653
           },
           {
             "symbol": "CCI",
@@ -595090,10 +595060,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CCI",
-            "price": 85.16,
-            "ma20": 85.25,
-            "status": "MA20下方",
-            "weight": 0.05870341199996283
+            "price": 87.26,
+            "ma20": 85.14,
+            "status": "MA20上方",
+            "weight": 0.057953330603978725
           },
           {
             "symbol": "CSX",
@@ -595102,10 +595072,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CSX",
-            "price": 50.78,
-            "ma20": 51.34,
+            "price": 49.7,
+            "ma20": 51.27,
             "status": "MA20下方",
-            "weight": 0.15364275536698613
+            "weight": 0.15024751887554005
           },
           {
             "symbol": "CMI",
@@ -595114,10 +595084,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CMI",
-            "price": 437,
-            "ma20": 437.27,
-            "status": "MA20下方",
-            "weight": 0.09523011315386469
+            "price": 441.97,
+            "ma20": 436.66,
+            "status": "MA20上方",
+            "weight": 0.09606917598304883
           },
           {
             "symbol": "CVS",
@@ -595126,10 +595096,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CVS",
-            "price": 83.31,
-            "ma20": 84.22,
+            "price": 83.76,
+            "ma20": 83.96,
             "status": "MA20下方",
-            "weight": 0.17219186245859153
+            "weight": 0.17043091930907103
           },
           {
             "symbol": "DHR",
@@ -595138,10 +595108,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "DHR",
-            "price": 235.62,
-            "ma20": 229.61,
+            "price": 230.65,
+            "ma20": 229.33,
             "status": "MA20上方",
-            "weight": 0.23459807729581372
+            "weight": 0.2358028778220262
           },
           {
             "symbol": "DRI",
@@ -595150,10 +595120,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "DRI",
-            "price": 239.6,
-            "ma20": 236.38,
-            "status": "MA20上方",
-            "weight": 0.04349916011147072
+            "price": 233.89,
+            "ma20": 236.64,
+            "status": "MA20下方",
+            "weight": 0.04352014385580791
           },
           {
             "symbol": "DDOG",
@@ -595162,10 +595132,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "DDOG",
-            "price": 188.88,
-            "ma20": 175.16,
+            "price": 184.83,
+            "ma20": 175.48,
             "status": "MA20上方",
-            "weight": 0.09400486943138135
+            "weight": 0.10118571311232398
           },
           {
             "symbol": "DVA",
@@ -595174,10 +595144,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "DVA",
-            "price": 159.78,
-            "ma20": 166.14,
+            "price": 161.08,
+            "ma20": 165.23,
             "status": "MA20下方",
-            "weight": 0.008678976809996554
+            "weight": 0.008647880215559112
           },
           {
             "symbol": "DECK",
@@ -595186,10 +595156,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "DECK",
-            "price": 75.75,
-            "ma20": 82.64,
+            "price": 78.42,
+            "ma20": 82.07,
             "status": "MA20下方",
-            "weight": 0.01643751684647453
+            "weight": 0.016307144791403293
           },
           {
             "symbol": "DE",
@@ -595198,10 +595168,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "DE",
-            "price": 652.69,
-            "ma20": 653.17,
-            "status": "MA20下方",
-            "weight": 0.2665075547655619
+            "price": 663.88,
+            "ma20": 651.98,
+            "status": "MA20上方",
+            "weight": 0.261815701510428
           },
           {
             "symbol": "DELL",
@@ -595210,10 +595180,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "DELL",
-            "price": 341.99,
-            "ma20": 333.05,
+            "price": 354.01,
+            "ma20": 334.03,
             "status": "MA20上方",
-            "weight": 0.16234379057460516
+            "weight": 0.16536551747150527
           },
           {
             "symbol": "DAL",
@@ -595222,10 +595192,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "DAL",
-            "price": 79.44,
-            "ma20": 84.45,
+            "price": 82.14,
+            "ma20": 83.95,
             "status": "MA20下方",
-            "weight": 0.07690259269292118
+            "weight": 0.0754255579241333
           },
           {
             "symbol": "DVN",
@@ -595234,10 +595204,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "DVN",
-            "price": 43.38,
+            "price": 43.45,
             "ma20": 43.45,
-            "status": "MA20下方",
-            "weight": 0.07638622565766838
+            "status": "MA20上方",
+            "weight": 0.07614445996640064
           },
           {
             "symbol": "DXCM",
@@ -595246,10 +595216,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "DXCM",
-            "price": 78.05,
-            "ma20": 80.92,
+            "price": 77.86,
+            "ma20": 80.82,
             "status": "MA20下方",
-            "weight": 0.04605392361792534
+            "weight": 0.046928160650322154
           },
           {
             "symbol": "FANG",
@@ -595258,10 +595228,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "FANG",
-            "price": 181.09,
-            "ma20": 180.09,
+            "price": 182.25,
+            "ma20": 180.3,
             "status": "MA20上方",
-            "weight": 0.0591907020565315
+            "weight": 0.05920965453558402
           },
           {
             "symbol": "DLR",
@@ -595270,10 +595240,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "DLR",
-            "price": 166.61,
-            "ma20": 172.04,
+            "price": 170.56,
+            "ma20": 171.53,
             "status": "MA20下方",
-            "weight": 0.09400988270356826
+            "weight": 0.09367985441160799
           },
           {
             "symbol": "DG",
@@ -595282,10 +595252,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "DG",
-            "price": 136.71,
-            "ma20": 135.81,
-            "status": "MA20上方",
-            "weight": 0.0495882805097042
+            "price": 134.67,
+            "ma20": 135.68,
+            "status": "MA20下方",
+            "weight": 0.048344909026505935
           },
           {
             "symbol": "DLTR",
@@ -595294,10 +595264,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "DLTR",
-            "price": 149.9,
-            "ma20": 144.78,
+            "price": 145.84,
+            "ma20": 145.03,
             "status": "MA20上方",
-            "weight": 0.046380788964512545
+            "weight": 0.04607690844127756
           },
           {
             "symbol": "D",
@@ -595306,10 +595276,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "D",
-            "price": 67.79,
-            "ma20": 67.97,
+            "price": 67.25,
+            "ma20": 67.91,
             "status": "MA20下方",
-            "weight": 0.09703288583228126
+            "weight": 0.095124677065593
           },
           {
             "symbol": "DPZ",
@@ -595318,10 +595288,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "DPZ",
-            "price": 363.31,
-            "ma20": 350.47,
+            "price": 369.92,
+            "ma20": 352.47,
             "status": "MA20上方",
-            "weight": 0.01930911915514252
+            "weight": 0.019220853766060076
           },
           {
             "symbol": "DASH",
@@ -595330,10 +595300,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "DASH",
-            "price": 174.04,
-            "ma20": 169.06,
+            "price": 172.5,
+            "ma20": 168.77,
             "status": "MA20上方",
-            "weight": 0.1092071160109987
+            "weight": 0.10474513047640918
           },
           {
             "symbol": "DOV",
@@ -595342,10 +595312,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "DOV",
-            "price": 206.36,
-            "ma20": 206.69,
-            "status": "MA20下方",
-            "weight": 0.04495401170011501
+            "price": 207.62,
+            "ma20": 206.47,
+            "status": "MA20上方",
+            "weight": 0.04460802212060578
           },
           {
             "symbol": "DOW",
@@ -595354,10 +595324,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "DOW",
-            "price": 28.36,
-            "ma20": 30.26,
+            "price": 28.21,
+            "ma20": 30.1,
             "status": "MA20下方",
-            "weight": 0.033304169792149445
+            "weight": 0.032672443443966276
           },
           {
             "symbol": "DHI",
@@ -595366,10 +595336,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "DHI",
-            "price": 144.98,
-            "ma20": 147.96,
-            "status": "MA20下方",
-            "weight": 0.0607327845812282
+            "price": 148.31,
+            "ma20": 147.89,
+            "status": "MA20上方",
+            "weight": 0.05881160138247365
           },
           {
             "symbol": "DTE",
@@ -595378,10 +595348,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "DTE",
-            "price": 136.62,
-            "ma20": 137.97,
+            "price": 137,
+            "ma20": 137.87,
             "status": "MA20下方",
-            "weight": 0.04629055006514798
+            "weight": 0.04558961919087041
           },
           {
             "symbol": "DUK",
@@ -595390,10 +595360,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "DUK",
-            "price": 130.67,
-            "ma20": 130.39,
-            "status": "MA20上方",
-            "weight": 0.16557133520854447
+            "price": 129.78,
+            "ma20": 130.43,
+            "status": "MA20下方",
+            "weight": 0.16301128874731596
           },
           {
             "symbol": "DD",
@@ -595402,10 +595372,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "DD",
-            "price": 155.98,
-            "ma20": 154.13,
+            "price": 159.39,
+            "ma20": 154.25,
             "status": "MA20上方",
-            "weight": 0.033954892522011705
+            "weight": 0.03347556831963734
           },
           {
             "symbol": "ETN",
@@ -595414,10 +595384,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ETN",
-            "price": 329.02,
-            "ma20": 338.52,
+            "price": 336.56,
+            "ma20": 337.64,
             "status": "MA20下方",
-            "weight": 0.20464578128783928
+            "weight": 0.20417419592059874
           },
           {
             "symbol": "EBAY",
@@ -595426,10 +595396,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "EBAY",
-            "price": 108.15,
-            "ma20": 115.09,
+            "price": 106.58,
+            "ma20": 114.24,
             "status": "MA20下方",
-            "weight": 0.07049362552916216
+            "weight": 0.0692802990439986
           },
           {
             "symbol": "ECHO",
@@ -595438,10 +595408,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ECHO",
-            "price": 94.93,
-            "ma20": 93.85,
+            "price": 96.43,
+            "ma20": 93.46,
             "status": "MA20上方",
-            "weight": 0.02059351948943152
+            "weight": 0.021022620809232218
           },
           {
             "symbol": "ECL",
@@ -595450,10 +595420,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ECL",
-            "price": 309.57,
-            "ma20": 306.87,
+            "price": 309.81,
+            "ma20": 307.05,
             "status": "MA20上方",
-            "weight": 0.1252114861405233
+            "weight": 0.12469892342363723
           },
           {
             "symbol": "EIX",
@@ -595462,10 +595432,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "EIX",
-            "price": 63.45,
-            "ma20": 62.46,
+            "price": 63.73,
+            "ma20": 62.64,
             "status": "MA20上方",
-            "weight": 0.03961387416660742
+            "weight": 0.0391606095743875
           },
           {
             "symbol": "EW",
@@ -595474,10 +595444,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "EW",
-            "price": 107.05,
-            "ma20": 105.57,
+            "price": 106.31,
+            "ma20": 105.68,
             "status": "MA20上方",
-            "weight": 0.10011604822723727
+            "weight": 0.09887259315205792
           },
           {
             "symbol": "ELV",
@@ -595486,10 +595456,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ELV",
-            "price": 383.02,
-            "ma20": 401.65,
+            "price": 387.73,
+            "ma20": 399.55,
             "status": "MA20下方",
-            "weight": 0.133755104601473
+            "weight": 0.13266399709695914
           },
           {
             "symbol": "EME",
@@ -595498,10 +595468,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "EME",
-            "price": 648.67,
-            "ma20": 651.35,
-            "status": "MA20下方",
-            "weight": 0.04620833240128249
+            "price": 667.05,
+            "ma20": 652.44,
+            "status": "MA20上方",
+            "weight": 0.045772101996578426
           },
           {
             "symbol": "EMR",
@@ -595510,10 +595480,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "EMR",
-            "price": 161.98,
-            "ma20": 162.77,
+            "price": 161.46,
+            "ma20": 162.46,
             "status": "MA20下方",
-            "weight": 0.14596543033993625
+            "weight": 0.1442807321899989
           },
           {
             "symbol": "ETR",
@@ -595522,10 +595492,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ETR",
-            "price": 106.31,
-            "ma20": 108.6,
+            "price": 107.02,
+            "ma20": 108.37,
             "status": "MA20下方",
-            "weight": 0.0804961061965057
+            "weight": 0.07935094355241316
           },
           {
             "symbol": "EOG",
@@ -595534,10 +595504,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "EOG",
-            "price": 149.72,
-            "ma20": 151.14,
+            "price": 150.11,
+            "ma20": 151.07,
             "status": "MA20下方",
-            "weight": 0.1261198910607933
+            "weight": 0.12561133745217737
           },
           {
             "symbol": "EQT",
@@ -595546,10 +595516,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "EQT",
-            "price": 50.46,
-            "ma20": 51.05,
-            "status": "MA20下方",
-            "weight": 0.050633046433458416
+            "price": 51.11,
+            "ma20": 51.01,
+            "status": "MA20上方",
+            "weight": 0.05062293613952045
           },
           {
             "symbol": "EFX",
@@ -595558,10 +595528,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "EFX",
-            "price": 182.81,
-            "ma20": 182.21,
-            "status": "MA20上方",
-            "weight": 0.034342919789279336
+            "price": 180.27,
+            "ma20": 181.81,
+            "status": "MA20下方",
+            "weight": 0.03435389215370456
           },
           {
             "symbol": "EQIX",
@@ -595570,10 +595540,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "EQIX",
-            "price": 993.56,
-            "ma20": 1016.33,
-            "status": "MA20下方",
-            "weight": 0.15956142451086433
+            "price": 1015.58,
+            "ma20": 1014.61,
+            "status": "MA20上方",
+            "weight": 0.15654919158913874
           },
           {
             "symbol": "ERIE",
@@ -595582,10 +595552,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ERIE",
-            "price": 275.38,
-            "ma20": 274.62,
-            "status": "MA20上方",
-            "weight": 0.0113079367448176
+            "price": 274.45,
+            "ma20": 274.73,
+            "status": "MA20下方",
+            "weight": 0.011216676634372149
           },
           {
             "symbol": "ESS",
@@ -595594,10 +595564,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ESS",
-            "price": 274.27,
-            "ma20": 274.19,
-            "status": "MA20上方",
-            "weight": 0.0284021922477787
+            "price": 269.07,
+            "ma20": 273.85,
+            "status": "MA20下方",
+            "weight": 0.028258765912500636
           },
           {
             "symbol": "EL",
@@ -595606,10 +595576,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "EL",
-            "price": 115.18,
-            "ma20": 110.39,
+            "price": 112.42,
+            "ma20": 110.34,
             "status": "MA20上方",
-            "weight": 0.04507031961485156
+            "weight": 0.045543497163054086
           },
           {
             "symbol": "EG",
@@ -595618,10 +595588,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "EG",
-            "price": 414.03,
-            "ma20": 424.19,
+            "price": 412.79,
+            "ma20": 423.71,
             "status": "MA20下方",
-            "weight": 0.023839111903243768
+            "weight": 0.0236265100752968
           },
           {
             "symbol": "EVRG",
@@ -595630,10 +595600,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "EVRG",
-            "price": 86.37,
-            "ma20": 87.55,
+            "price": 85.46,
+            "ma20": 87.4,
             "status": "MA20下方",
-            "weight": 0.032367690547632715
+            "weight": 0.031940506915576934
           },
           {
             "symbol": "P",
@@ -595642,10 +595612,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "P",
-            "price": 112.43,
-            "ma20": 105.07,
+            "price": 113.28,
+            "ma20": 105.63,
             "status": "MA20上方",
-            "weight": 0.057803028315191934
+            "weight": 0.0597761533555018
           },
           {
             "symbol": "ES",
@@ -595654,10 +595624,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ES",
-            "price": 71.47,
-            "ma20": 71.73,
+            "price": 71.18,
+            "ma20": 71.81,
             "status": "MA20下方",
-            "weight": 0.04368164321907462
+            "weight": 0.04305190500819444
           },
           {
             "symbol": "EXC",
@@ -595666,10 +595636,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "EXC",
-            "price": 45.35,
-            "ma20": 45.96,
+            "price": 45.16,
+            "ma20": 45.95,
             "status": "MA20下方",
-            "weight": 0.07624986465418415
+            "weight": 0.07487911215978782
           },
           {
             "symbol": "EXE",
@@ -595678,10 +595648,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "EXE",
-            "price": 83.82,
-            "ma20": 85.48,
+            "price": 84.79,
+            "ma20": 85.32,
             "status": "MA20下方",
-            "weight": 0.030889777906928585
+            "weight": 0.03084561008132875
           },
           {
             "symbol": "EXPE",
@@ -595690,10 +595660,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "EXPE",
-            "price": 251.76,
-            "ma20": 249.21,
+            "price": 259.61,
+            "ma20": 249.5,
             "status": "MA20上方",
-            "weight": 0.04695230199382147
+            "weight": 0.04622730635806989
           },
           {
             "symbol": "EXPD",
@@ -595702,10 +595672,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "EXPD",
-            "price": 205.71,
-            "ma20": 198.21,
+            "price": 203.9,
+            "ma20": 198.94,
             "status": "MA20上方",
-            "weight": 0.04315524963944798
+            "weight": 0.04256662106334452
           },
           {
             "symbol": "EXR",
@@ -595714,10 +595684,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "EXR",
-            "price": 160.99,
-            "ma20": 158.89,
+            "price": 159.76,
+            "ma20": 158.93,
             "status": "MA20上方",
-            "weight": 0.05487928797577997
+            "weight": 0.05454731911502172
           },
           {
             "symbol": "XOM",
@@ -595726,10 +595696,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "XOM",
-            "price": 162.74,
-            "ma20": 162.69,
+            "price": 163.31,
+            "ma20": 162.63,
             "status": "MA20上方",
-            "weight": 1.0711216982952843
+            "weight": 1.0698966898661795
           },
           {
             "symbol": "FFIV",
@@ -595738,10 +595708,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "FFIV",
-            "price": 412.53,
-            "ma20": 334.25,
+            "price": 401.31,
+            "ma20": 338.45,
             "status": "MA20上方",
-            "weight": 0.035958196087905084
+            "weight": 0.037290662142269504
           },
           {
             "symbol": "FDS",
@@ -595750,10 +595720,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "FDS",
-            "price": 338.01,
-            "ma20": 324.32,
+            "price": 330.46,
+            "ma20": 324.54,
             "status": "MA20上方",
-            "weight": 0.01873359550808406
+            "weight": 0.01923990416885377
           },
           {
             "symbol": "FICO",
@@ -595762,10 +595732,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "FICO",
-            "price": 644.11,
-            "ma20": 693.84,
+            "price": 643.17,
+            "ma20": 689.46,
             "status": "MA20下方",
-            "weight": 0.022648961086068873
+            "weight": 0.022227809449128107
           },
           {
             "symbol": "FAST",
@@ -595774,10 +595744,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "FAST",
-            "price": 52.89,
-            "ma20": 53.6,
+            "price": 53.44,
+            "ma20": 53.53,
             "status": "MA20下方",
-            "weight": 0.09758033515509297
+            "weight": 0.09684021596980419
           },
           {
             "symbol": "FRT",
@@ -595786,10 +595756,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "FRT",
-            "price": 112.09,
-            "ma20": 112.55,
+            "price": 111.9,
+            "ma20": 112.46,
             "status": "MA20下方",
-            "weight": 0.01425774609960155
+            "weight": 0.01418252355351694
           },
           {
             "symbol": "FDX",
@@ -595798,10 +595768,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "FDX",
-            "price": 308.09,
-            "ma20": 316.92,
+            "price": 307.16,
+            "ma20": 316.31,
             "status": "MA20下方",
-            "weight": 0.10936754072098014
+            "weight": 0.10847399616008041
           },
           {
             "symbol": "FDXF",
@@ -595810,10 +595780,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "FDXF",
-            "price": 122.93,
-            "ma20": 126.76,
+            "price": 123.12,
+            "ma20": 126.42,
             "status": "MA20下方",
-            "weight": 0.023826077395557775
+            "weight": 0.023519226227984934
           },
           {
             "symbol": "FERG",
@@ -595822,10 +595792,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "FERG",
-            "price": 258.29,
-            "ma20": 255.32,
+            "price": 259.82,
+            "ma20": 255.34,
             "status": "MA20上方",
-            "weight": 0.07877555118195463
+            "weight": 0.07992245563622404
           },
           {
             "symbol": "FIS",
@@ -595834,10 +595804,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "FIS",
-            "price": 25.19,
-            "ma20": 27.26,
+            "price": 24.7,
+            "ma20": 27.08,
             "status": "MA20下方",
-            "weight": 0.02147485273989212
+            "weight": 0.020883252073004656
           },
           {
             "symbol": "FITB",
@@ -595846,10 +595816,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "FITB",
-            "price": 49.25,
-            "ma20": 51.58,
+            "price": 48.86,
+            "ma20": 51.31,
             "status": "MA20下方",
-            "weight": 0.07202467885504764
+            "weight": 0.0714209627263428
           },
           {
             "symbol": "FSLR",
@@ -595858,10 +595828,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "FSLR",
-            "price": 145.04,
-            "ma20": 155.07,
+            "price": 146.32,
+            "ma20": 153.34,
             "status": "MA20下方",
-            "weight": 0.025458398819619053
+            "weight": 0.02497608071531333
           },
           {
             "symbol": "FE",
@@ -595870,10 +595840,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "FE",
-            "price": 46.7,
+            "price": 46.42,
             "ma20": 47.1,
             "status": "MA20下方",
-            "weight": 0.03945846272881289
+            "weight": 0.03899517186591594
           },
           {
             "symbol": "FISV",
@@ -595882,10 +595852,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "FISV",
-            "price": 52.33,
-            "ma20": 58.88,
+            "price": 51.58,
+            "ma20": 58.29,
             "status": "MA20下方",
-            "weight": 0.046560264108804296
+            "weight": 0.044322266078700344
           },
           {
             "symbol": "FLEX",
@@ -595894,10 +595864,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "FLEX",
-            "price": 69.98,
-            "ma20": 73.88,
+            "price": 71.66,
+            "ma20": 73.66,
             "status": "MA20下方",
-            "weight": 0.04121711861198456
+            "weight": 0.04127420163170908
           },
           {
             "symbol": "F",
@@ -595906,10 +595876,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "F",
-            "price": 11.79,
-            "ma20": 11.82,
+            "price": 11.52,
+            "ma20": 11.78,
             "status": "MA20下方",
-            "weight": 0.07638722831210577
+            "weight": 0.07401482546462121
           },
           {
             "symbol": "FTNT",
@@ -595918,10 +595888,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "FTNT",
-            "price": 184.56,
-            "ma20": 140.78,
+            "price": 175.81,
+            "ma20": 143.39,
             "status": "MA20上方",
-            "weight": 0.16679256831327827
+            "weight": 0.18193335198534863
           },
           {
             "symbol": "FTV",
@@ -595930,10 +595900,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "FTV",
-            "price": 66.23,
-            "ma20": 66.86,
-            "status": "MA20下方",
-            "weight": 0.032514078095490784
+            "price": 66.92,
+            "ma20": 66.82,
+            "status": "MA20上方",
+            "weight": 0.03179311695712045
           },
           {
             "symbol": "FOXA",
@@ -595943,9 +595913,9 @@ window.MARKET_SNAPSHOT = {
             "sectorMarket": "sp500",
             "sourceSymbol": "FOXA",
             "price": 71.03,
-            "ma20": 66.75,
+            "ma20": 66.93,
             "status": "MA20上方",
-            "weight": 0.03683351341174138
+            "weight": 0.0373036966283915
           },
           {
             "symbol": "FOX",
@@ -595954,10 +595924,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "FOX",
-            "price": 63.73,
-            "ma20": 59.74,
+            "price": 63.72,
+            "ma20": 59.91,
             "status": "MA20上方",
-            "weight": 0.01347768094731674
+            "weight": 0.013697239608667016
           },
           {
             "symbol": "BEN",
@@ -595966,10 +595936,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "BEN",
-            "price": 33.54,
-            "ma20": 34.44,
+            "price": 33.83,
+            "ma20": 34.31,
             "status": "MA20下方",
-            "weight": 0.015703573798309382
+            "weight": 0.015600274582479328
           },
           {
             "symbol": "FCX",
@@ -595978,10 +595948,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "FCX",
-            "price": 52.81,
-            "ma20": 53.27,
-            "status": "MA20下方",
-            "weight": 0.1211066188738729
+            "price": 53.89,
+            "ma20": 52.95,
+            "status": "MA20上方",
+            "weight": 0.12114852993455956
           },
           {
             "symbol": "GRMN",
@@ -595990,10 +595960,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "GRMN",
-            "price": 287.05,
-            "ma20": 283.78,
+            "price": 286.68,
+            "ma20": 283.68,
             "status": "MA20上方",
-            "weight": 0.0764223212174142
+            "weight": 0.07615348384140819
           },
           {
             "symbol": "IT",
@@ -596002,10 +595972,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "IT",
-            "price": 191.17,
-            "ma20": 184.41,
+            "price": 185.69,
+            "ma20": 184.25,
             "status": "MA20上方",
-            "weight": 0.018773701685579423
+            "weight": 0.019099532779847595
           },
           {
             "symbol": "GE",
@@ -596014,10 +595984,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "GE",
-            "price": 334.71,
-            "ma20": 329.11,
+            "price": 346.12,
+            "ma20": 329.52,
             "status": "MA20上方",
-            "weight": 0.5545330764118235
+            "weight": 0.555376392644603
           },
           {
             "symbol": "GEHC",
@@ -596026,10 +595996,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "GEHC",
-            "price": 82.74,
-            "ma20": 82.9,
+            "price": 80.53,
+            "ma20": 82.74,
             "status": "MA20下方",
-            "weight": 0.06115891271711643
+            "weight": 0.05977715600828042
           },
           {
             "symbol": "GEV",
@@ -596038,10 +596008,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "GEV",
-            "price": 739.55,
-            "ma20": 771.08,
+            "price": 741.49,
+            "ma20": 768.31,
             "status": "MA20下方",
-            "weight": 0.31283319773601836
+            "weight": 0.31480189024914534
           },
           {
             "symbol": "GEN",
@@ -596050,10 +596020,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "GEN",
-            "price": 32.81,
-            "ma20": 30.55,
+            "price": 32.66,
+            "ma20": 30.68,
             "status": "MA20上方",
-            "weight": 0.027317320146529125
+            "weight": 0.028272803051401254
           },
           {
             "symbol": "GNRC",
@@ -596062,10 +596032,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "GNRC",
-            "price": 212.68,
-            "ma20": 206.6,
+            "price": 221.83,
+            "ma20": 208.6,
             "status": "MA20上方",
-            "weight": 0.020203486913289114
+            "weight": 0.01989563908606834
           },
           {
             "symbol": "GD",
@@ -596074,10 +596044,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "GD",
-            "price": 376.93,
-            "ma20": 362.05,
+            "price": 379.42,
+            "ma20": 362.65,
             "status": "MA20上方",
-            "weight": 0.1517868420033882
+            "weight": 0.1528514081416046
           },
           {
             "symbol": "GIS",
@@ -596086,10 +596056,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "GIS",
-            "price": 32.72,
-            "ma20": 34.43,
+            "price": 32.05,
+            "ma20": 34.3,
             "status": "MA20下方",
-            "weight": 0.02855559837669846
+            "weight": 0.028008102717846747
           },
           {
             "symbol": "GM",
@@ -596098,10 +596068,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "GM",
-            "price": 83.71,
-            "ma20": 83.96,
+            "price": 83.08,
+            "ma20": 83.68,
             "status": "MA20下方",
-            "weight": 0.11875038094602032
+            "weight": 0.11728731408411107
           },
           {
             "symbol": "GPC",
@@ -596110,10 +596080,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "GPC",
-            "price": 124.22,
-            "ma20": 122.81,
+            "price": 126.62,
+            "ma20": 122.91,
             "status": "MA20上方",
-            "weight": 0.02765421203749018
+            "weight": 0.0274245588006925
           },
           {
             "symbol": "GILD",
@@ -596122,10 +596092,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "GILD",
-            "price": 171.72,
-            "ma20": 171.72,
+            "price": 171.57,
+            "ma20": 171.76,
             "status": "MA20下方",
-            "weight": 0.3453131855806381
+            "weight": 0.34043671384000906
           },
           {
             "symbol": "GPN",
@@ -596134,10 +596104,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "GPN",
-            "price": 93.29,
-            "ma20": 92.89,
-            "status": "MA20上方",
-            "weight": 0.03348966086306549
+            "price": 92.43,
+            "ma20": 92.43,
+            "status": "MA20下方",
+            "weight": 0.03316675126382375
           },
           {
             "symbol": "GL",
@@ -596146,10 +596116,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "GL",
-            "price": 154.84,
-            "ma20": 156.22,
+            "price": 154.47,
+            "ma20": 155.77,
             "status": "MA20下方",
-            "weight": 0.01894716090324687
+            "weight": 0.018823803265728318
           },
           {
             "symbol": "GDDY",
@@ -596158,10 +596128,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "GDDY",
-            "price": 100.4,
-            "ma20": 104.84,
+            "price": 102.1,
+            "ma20": 104.29,
             "status": "MA20下方",
-            "weight": 0.020449137250448213
+            "weight": 0.020337808961437796
           },
           {
             "symbol": "GS",
@@ -596170,10 +596140,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "GS",
-            "price": 806.23,
-            "ma20": 849.37,
+            "price": 816.21,
+            "ma20": 844.67,
             "status": "MA20下方",
-            "weight": 0.37504991088457496
+            "weight": 0.3754663939665005
           },
           {
             "symbol": "HAL",
@@ -596182,10 +596152,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "HAL",
-            "price": 31.54,
-            "ma20": 31.93,
+            "price": 31.47,
+            "ma20": 31.91,
             "status": "MA20下方",
-            "weight": 0.04168636088868031
+            "weight": 0.04181864209049732
           },
           {
             "symbol": "HIG",
@@ -596194,10 +596164,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "HIG",
-            "price": 134.66,
-            "ma20": 136.64,
+            "price": 133.37,
+            "ma20": 136.42,
             "status": "MA20下方",
-            "weight": 0.058265252010825996
+            "weight": 0.058142831979137076
           },
           {
             "symbol": "HAS",
@@ -596206,10 +596176,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "HAS",
-            "price": 117.08,
-            "ma20": 115.49,
+            "price": 120.2,
+            "ma20": 115.41,
             "status": "MA20上方",
-            "weight": 0.025852442013510998
+            "weight": 0.02641589010540526
           },
           {
             "symbol": "HCA",
@@ -596218,10 +596188,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "HCA",
-            "price": 466.82,
-            "ma20": 483.87,
+            "price": 476.05,
+            "ma20": 482.45,
             "status": "MA20下方",
-            "weight": 0.11241360490175296
+            "weight": 0.1099238320779585
           },
           {
             "symbol": "DOC",
@@ -596230,10 +596200,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "DOC",
-            "price": 20.13,
-            "ma20": 20.16,
-            "status": "MA20下方",
-            "weight": 0.02267703541031563
+            "price": 20.2,
+            "ma20": 20.14,
+            "status": "MA20上方",
+            "weight": 0.022347125129783357
           },
           {
             "symbol": "HSIC",
@@ -596242,10 +596212,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "HSIC",
-            "price": 85.98,
-            "ma20": 85.82,
+            "price": 86.18,
+            "ma20": 85.69,
             "status": "MA20上方",
-            "weight": 0.013353351797081112
+            "weight": 0.013346311136151574
           },
           {
             "symbol": "HSY",
@@ -596254,10 +596224,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "HSY",
-            "price": 183.56,
-            "ma20": 176.97,
+            "price": 178.28,
+            "ma20": 177.19,
             "status": "MA20上方",
-            "weight": 0.0426188295154475
+            "weight": 0.04274108264682363
           },
           {
             "symbol": "HPE",
@@ -596266,10 +596236,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "HPE",
-            "price": 47.18,
-            "ma20": 45.8,
+            "price": 47.15,
+            "ma20": 45.77,
             "status": "MA20上方",
-            "weight": 0.09376824298415871
+            "weight": 0.09977397800003329
           },
           {
             "symbol": "HLT",
@@ -596278,10 +596248,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "HLT",
-            "price": 375.16,
-            "ma20": 370.15,
+            "price": 371.97,
+            "ma20": 369.76,
             "status": "MA20上方",
-            "weight": 0.1336297727968
+            "weight": 0.13479964751541026
           },
           {
             "symbol": "HD",
@@ -596290,10 +596260,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "HD",
-            "price": 348.43,
-            "ma20": 350.07,
-            "status": "MA20下方",
-            "weight": 0.5639911157196675
+            "price": 350.62,
+            "ma20": 350.06,
+            "status": "MA20上方",
+            "weight": 0.5552951777695351
           },
           {
             "symbol": "HONA",
@@ -596302,10 +596272,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "HONA",
-            "price": 164.95,
-            "ma20": 162.91,
+            "price": 171.39,
+            "ma20": 163.15,
             "status": "MA20上方",
-            "weight": 0.0829957237089042
+            "weight": 0.08339363955579106
           },
           {
             "symbol": "HON",
@@ -596314,10 +596284,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "HON",
-            "price": 231.7,
-            "ma20": 226.13,
+            "price": 235.83,
+            "ma20": 226.51,
             "status": "MA20上方",
-            "weight": 0.11702581531371971
+            "weight": 0.11720409390348599
           },
           {
             "symbol": "HRL",
@@ -596326,10 +596296,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "HRL",
-            "price": 19.4,
-            "ma20": 22.04,
+            "price": 19.41,
+            "ma20": 21.9,
             "status": "MA20下方",
-            "weight": 0.009326691576546666
+            "weight": 0.00907601295202795
           },
           {
             "symbol": "HST",
@@ -596338,10 +596308,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "HST",
-            "price": 26.04,
-            "ma20": 25.35,
+            "price": 25.66,
+            "ma20": 25.33,
             "status": "MA20上方",
-            "weight": 0.028463354168459125
+            "weight": 0.028536500732177145
           },
           {
             "symbol": "HWM",
@@ -596350,10 +596320,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "HWM",
-            "price": 229.01,
-            "ma20": 220.55,
+            "price": 233.17,
+            "ma20": 221.26,
             "status": "MA20上方",
-            "weight": 0.145591440234792
+            "weight": 0.1458719421496618
           },
           {
             "symbol": "HPQ",
@@ -596362,10 +596332,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "HPQ",
-            "price": 31.19,
-            "ma20": 29.79,
+            "price": 31.11,
+            "ma20": 29.93,
             "status": "MA20上方",
-            "weight": 0.04606094219898703
+            "weight": 0.04532792681565174
           },
           {
             "symbol": "HUBB",
@@ -596374,10 +596344,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "HUBB",
-            "price": 433.18,
-            "ma20": 433.93,
-            "status": "MA20下方",
-            "weight": 0.037265657474253915
+            "price": 442.48,
+            "ma20": 434.17,
+            "status": "MA20上方",
+            "weight": 0.036735192502916486
           },
           {
             "symbol": "HUM",
@@ -596386,10 +596356,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "HUM",
-            "price": 421.05,
-            "ma20": 420.13,
+            "price": 424,
+            "ma20": 419.43,
             "status": "MA20上方",
-            "weight": 0.08227481516842505
+            "weight": 0.0806363444145983
           },
           {
             "symbol": "HBAN",
@@ -596398,10 +596368,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "HBAN",
-            "price": 14.03,
-            "ma20": 14.92,
+            "price": 14.02,
+            "ma20": 14.83,
             "status": "MA20下方",
-            "weight": 0.04545634157324443
+            "weight": 0.04514343870438649
           },
           {
             "symbol": "HII",
@@ -596410,10 +596380,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "HII",
-            "price": 306.52,
-            "ma20": 301.62,
+            "price": 307.98,
+            "ma20": 301.34,
             "status": "MA20上方",
-            "weight": 0.019377299656884634
+            "weight": 0.019284020891112856
           },
           {
             "symbol": "IBM",
@@ -596422,10 +596392,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "IBM",
-            "price": 286.19,
-            "ma20": 246.96,
+            "price": 283.59,
+            "ma20": 248.91,
             "status": "MA20上方",
-            "weight": 0.4059206383571933
+            "weight": 0.4312780582353564
           },
           {
             "symbol": "IEX",
@@ -596434,10 +596404,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "IEX",
-            "price": 232.38,
-            "ma20": 232.74,
-            "status": "MA20下方",
-            "weight": 0.027876801322589444
+            "price": 234.42,
+            "ma20": 232.61,
+            "status": "MA20上方",
+            "weight": 0.027589996509164064
           },
           {
             "symbol": "IDXX",
@@ -596446,10 +596416,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "IDXX",
-            "price": 722.32,
-            "ma20": 704.91,
+            "price": 719.47,
+            "ma20": 706.05,
             "status": "MA20上方",
-            "weight": 0.09074523985544572
+            "weight": 0.09080625154809581
           },
           {
             "symbol": "ITW",
@@ -596458,10 +596428,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ITW",
-            "price": 284.55,
-            "ma20": 284,
+            "price": 285.69,
+            "ma20": 283.89,
             "status": "MA20上方",
-            "weight": 0.11759432037971647
+            "weight": 0.11796209940411935
           },
           {
             "symbol": "ILMN",
@@ -596470,10 +596440,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ILMN",
-            "price": 215.36,
-            "ma20": 207.87,
+            "price": 211.94,
+            "ma20": 207.72,
             "status": "MA20上方",
-            "weight": 0.051505355793982556
+            "weight": 0.052011610237903
           },
           {
             "symbol": "INCY",
@@ -596482,10 +596452,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "INCY",
-            "price": 116.84,
-            "ma20": 119.41,
+            "price": 118.8,
+            "ma20": 119.34,
             "status": "MA20下方",
-            "weight": 0.03286400449413783
+            "weight": 0.031817180623807215
           },
           {
             "symbol": "IR",
@@ -596494,10 +596464,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "IR",
-            "price": 87.48,
-            "ma20": 84.77,
+            "price": 88.1,
+            "ma20": 84.89,
             "status": "MA20上方",
-            "weight": 0.04871095787699314
+            "weight": 0.04807720073461558
           },
           {
             "symbol": "PODD",
@@ -596506,10 +596476,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "PODD",
-            "price": 137.6,
-            "ma20": 140.19,
+            "price": 137.24,
+            "ma20": 139.65,
             "status": "MA20下方",
-            "weight": 0.014999710383265764
+            "weight": 0.015285441609994045
           },
           {
             "symbol": "INTC",
@@ -596518,10 +596488,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "INTC",
-            "price": 55.35,
-            "ma20": 57.75,
+            "price": 57.55,
+            "ma20": 57.72,
             "status": "MA20下方",
-            "weight": 0.44403353883103674
+            "weight": 0.43961511608954473
           },
           {
             "symbol": "IBKR",
@@ -596530,10 +596500,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "IBKR",
-            "price": 77.98,
-            "ma20": 77.16,
+            "price": 79.73,
+            "ma20": 77.26,
             "status": "MA20上方",
-            "weight": 0.0551670497993092
+            "weight": 0.0565135212138868
           },
           {
             "symbol": "ICE",
@@ -596542,10 +596512,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ICE",
-            "price": 181.1,
-            "ma20": 176.45,
+            "price": 184.09,
+            "ma20": 176.83,
             "status": "MA20上方",
-            "weight": 0.1606071930890559
+            "weight": 0.16261624355254142
           },
           {
             "symbol": "IFF",
@@ -596554,10 +596524,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "IFF",
-            "price": 82.44,
-            "ma20": 82.75,
-            "status": "MA20下方",
-            "weight": 0.03503374869663697
+            "price": 82.93,
+            "ma20": 82.74,
+            "status": "MA20上方",
+            "weight": 0.03383652331993894
           },
           {
             "symbol": "IP",
@@ -596566,10 +596536,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "IP",
-            "price": 30.75,
-            "ma20": 32.41,
+            "price": 31.21,
+            "ma20": 32.21,
             "status": "MA20下方",
-            "weight": 0.027291251131157143
+            "weight": 0.02605894571621812
           },
           {
             "symbol": "INTU",
@@ -596578,10 +596548,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "INTU",
-            "price": 283,
-            "ma20": 297.51,
+            "price": 284.44,
+            "ma20": 294.71,
             "status": "MA20下方",
-            "weight": 0.12017314759266833
+            "weight": 0.1236331035199689
           },
           {
             "symbol": "ISRG",
@@ -596590,10 +596560,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ISRG",
-            "price": 423.17,
-            "ma20": 426.78,
+            "price": 412.63,
+            "ma20": 424.91,
             "status": "MA20下方",
-            "weight": 0.23807829084797386
+            "weight": 0.23911463994979337
           },
           {
             "symbol": "IVZ",
@@ -596602,10 +596572,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "IVZ",
-            "price": 28.81,
-            "ma20": 28.63,
+            "price": 29,
+            "ma20": 28.64,
             "status": "MA20上方",
-            "weight": 0.02048021953800712
+            "weight": 0.020525305031038905
           },
           {
             "symbol": "INVH",
@@ -596614,10 +596584,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "INVH",
-            "price": 27.53,
+            "price": 27.08,
             "ma20": 27.16,
-            "status": "MA20上方",
-            "weight": 0.023807026961247483
+            "status": "MA20下方",
+            "weight": 0.023668621491998647
           },
           {
             "symbol": "IQV",
@@ -596626,10 +596596,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "IQV",
-            "price": 266.06,
-            "ma20": 259.54,
+            "price": 260.69,
+            "ma20": 258.82,
             "status": "MA20上方",
-            "weight": 0.0695661701745819
+            "weight": 0.06984278725280192
           },
           {
             "symbol": "IRM",
@@ -596638,10 +596608,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "IRM",
-            "price": 105.18,
-            "ma20": 108.11,
+            "price": 106.7,
+            "ma20": 107.91,
             "status": "MA20下方",
-            "weight": 0.050396419986235765
+            "weight": 0.05019079279193715
           },
           {
             "symbol": "JBHT",
@@ -596650,10 +596620,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "JBHT",
-            "price": 232.46,
-            "ma20": 229.93,
+            "price": 233.04,
+            "ma20": 230.27,
             "status": "MA20上方",
-            "weight": 0.02774645624572951
+            "weight": 0.027761450134307326
           },
           {
             "symbol": "JBL",
@@ -596662,10 +596632,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "JBL",
-            "price": 235.9,
-            "ma20": 245.11,
+            "price": 240.19,
+            "ma20": 244.63,
             "status": "MA20下方",
-            "weight": 0.03982844221620762
+            "weight": 0.039546630894154486
           },
           {
             "symbol": "JKHY",
@@ -596674,10 +596644,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "JKHY",
-            "price": 162.39,
-            "ma20": 175.32,
+            "price": 162.1,
+            "ma20": 174.66,
             "status": "MA20下方",
-            "weight": 0.019877624221139287
+            "weight": 0.01843377133484687
           },
           {
             "symbol": "J",
@@ -596686,10 +596656,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "J",
-            "price": 152.7,
-            "ma20": 153.72,
+            "price": 152.1,
+            "ma20": 153.47,
             "status": "MA20下方",
-            "weight": 0.028357072798096416
+            "weight": 0.02837707894037727
           },
           {
             "symbol": "JNJ",
@@ -596698,10 +596668,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "JNJ",
-            "price": 267.84,
-            "ma20": 273.54,
+            "price": 266.58,
+            "ma20": 272.82,
             "status": "MA20下方",
-            "weight": 1.0370545084762852
+            "weight": 1.0318430089593835
           },
           {
             "symbol": "JCI",
@@ -596710,10 +596680,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "JCI",
-            "price": 137.53,
-            "ma20": 139.37,
+            "price": 139.27,
+            "ma20": 139.27,
             "status": "MA20下方",
-            "weight": 0.13318760218991363
+            "weight": 0.13302595475003934
           },
           {
             "symbol": "JPM",
@@ -596722,10 +596692,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "JPM",
-            "price": 311.53,
-            "ma20": 325.38,
+            "price": 312.69,
+            "ma20": 323.91,
             "status": "MA20下方",
-            "weight": 1.3442608095097044
+            "weight": 1.3240441029257557
           },
           {
             "symbol": "KDP",
@@ -596734,10 +596704,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "KDP",
-            "price": 34.59,
-            "ma20": 35.38,
+            "price": 34.18,
+            "ma20": 35.21,
             "status": "MA20下方",
-            "weight": 0.07924679876752515
+            "weight": 0.07843852952387301
           },
           {
             "symbol": "KEY",
@@ -596746,10 +596716,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "KEY",
-            "price": 19.27,
-            "ma20": 20.26,
+            "price": 18.98,
+            "ma20": 20.14,
             "status": "MA20下方",
-            "weight": 0.027771522606664115
+            "weight": 0.02795797007891597
           },
           {
             "symbol": "KEYS",
@@ -596758,10 +596728,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "KEYS",
-            "price": 295.17,
-            "ma20": 288.68,
+            "price": 300.67,
+            "ma20": 289.14,
             "status": "MA20上方",
-            "weight": 0.07956865084192542
+            "weight": 0.08045887487278335
           },
           {
             "symbol": "KMB",
@@ -596770,10 +596740,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "KMB",
-            "price": 108.21,
-            "ma20": 108.55,
+            "price": 106.94,
+            "ma20": 108.36,
             "status": "MA20下方",
-            "weight": 0.10772519275254504
+            "weight": 0.10604557113027355
           },
           {
             "symbol": "KIM",
@@ -596782,10 +596752,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "KIM",
-            "price": 25.29,
-            "ma20": 25.54,
+            "price": 25.15,
+            "ma20": 25.51,
             "status": "MA20下方",
-            "weight": 0.02696839640231947
+            "weight": 0.026925237716941955
           },
           {
             "symbol": "KMI",
@@ -596794,10 +596764,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "KMI",
-            "price": 33.27,
-            "ma20": 31.95,
+            "price": 32.91,
+            "ma20": 32.04,
             "status": "MA20上方",
-            "weight": 0.10422091549388769
+            "weight": 0.10447842483729745
           },
           {
             "symbol": "KKR",
@@ -596806,10 +596776,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "KKR",
-            "price": 93.14,
-            "ma20": 95.12,
+            "price": 92.89,
+            "ma20": 94.73,
             "status": "MA20下方",
-            "weight": 0.10290041959985287
+            "weight": 0.1027408275719567
           },
           {
             "symbol": "KLAC",
@@ -596818,10 +596788,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "KLAC",
-            "price": 139.71,
-            "ma20": 145.27,
+            "price": 143.6,
+            "ma20": 144.8,
             "status": "MA20下方",
-            "weight": 0.29435928972721676
+            "weight": 0.2919744944384052
           },
           {
             "symbol": "KHC",
@@ -596830,10 +596800,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "KHC",
-            "price": 25.34,
-            "ma20": 25.27,
-            "status": "MA20上方",
-            "weight": 0.03572758556730674
+            "price": 24.63,
+            "ma20": 25.29,
+            "status": "MA20下方",
+            "weight": 0.035086831334872524
           },
           {
             "symbol": "KR",
@@ -596842,10 +596812,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "KR",
-            "price": 69.51,
-            "ma20": 69.02,
-            "status": "MA20上方",
-            "weight": 0.0642962184516912
+            "price": 68.12,
+            "ma20": 68.99,
+            "status": "MA20下方",
+            "weight": 0.06325235053896192
           },
           {
             "symbol": "LHX",
@@ -596854,10 +596824,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "LHX",
-            "price": 262.01,
-            "ma20": 264.54,
+            "price": 263.5,
+            "ma20": 263.92,
             "status": "MA20下方",
-            "weight": 0.0788216732860743
+            "weight": 0.07780886357890246
           },
           {
             "symbol": "LH",
@@ -596866,10 +596836,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "LH",
-            "price": 383.96,
-            "ma20": 373.57,
+            "price": 386.38,
+            "ma20": 374.35,
             "status": "MA20上方",
-            "weight": 0.04985398393561099
+            "weight": 0.0495681454164169
           },
           {
             "symbol": "LRCX",
@@ -596878,10 +596848,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "LRCX",
-            "price": 188.97,
-            "ma20": 205.64,
+            "price": 191.72,
+            "ma20": 204.11,
             "status": "MA20下方",
-            "weight": 0.38268412177081734
+            "weight": 0.37794996489913124
           },
           {
             "symbol": "LVS",
@@ -596890,10 +596860,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "LVS",
-            "price": 37.26,
-            "ma20": 38.79,
+            "price": 37.09,
+            "ma20": 38.61,
             "status": "MA20下方",
-            "weight": 0.01507190150275742
+            "weight": 0.015253356721078349
           },
           {
             "symbol": "LDOS",
@@ -596902,10 +596872,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "LDOS",
-            "price": 142.33,
-            "ma20": 131.61,
+            "price": 142.39,
+            "ma20": 131.86,
             "status": "MA20上方",
-            "weight": 0.02794999509651848
+            "weight": 0.028721991496221018
           },
           {
             "symbol": "LEN",
@@ -596914,10 +596884,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "LEN",
-            "price": 76.32,
-            "ma20": 82.25,
+            "price": 79.22,
+            "ma20": 81.88,
             "status": "MA20下方",
-            "weight": 0.024253208185883394
+            "weight": 0.023446032575146
           },
           {
             "symbol": "LII",
@@ -596926,10 +596896,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "LII",
-            "price": 361.85,
-            "ma20": 348.35,
+            "price": 369.34,
+            "ma20": 349.42,
             "status": "MA20上方",
-            "weight": 0.018555123018229695
+            "weight": 0.01836559094590101
           },
           {
             "symbol": "LLY",
@@ -596938,10 +596908,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "LLY",
-            "price": 1424.1,
-            "ma20": 1403.74,
+            "price": 1407.69,
+            "ma20": 1402.51,
             "status": "MA20上方",
-            "weight": 1.8363987002831168
+            "weight": 1.8219694940084665
           },
           {
             "symbol": "LIN",
@@ -596950,10 +596920,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "LIN",
-            "price": 517.4,
-            "ma20": 521.28,
+            "price": 519.96,
+            "ma20": 521.19,
             "status": "MA20下方",
-            "weight": 0.3867288297712247
+            "weight": 0.3813790374019964
           },
           {
             "symbol": "LYV",
@@ -596962,10 +596932,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "LYV",
-            "price": 192.35,
-            "ma20": 183.17,
+            "price": 193.55,
+            "ma20": 183.94,
             "status": "MA20上方",
-            "weight": 0.0488142312840437
+            "weight": 0.04883019297135585
           },
           {
             "symbol": "LMT",
@@ -596974,10 +596944,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "LMT",
-            "price": 623.01,
-            "ma20": 598.55,
+            "price": 621.81,
+            "ma20": 599.48,
             "status": "MA20上方",
-            "weight": 0.20187745238622185
+            "weight": 0.20246667823861647
           },
           {
             "symbol": "L",
@@ -596986,10 +596956,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "L",
-            "price": 109.3,
-            "ma20": 110.22,
+            "price": 109.08,
+            "ma20": 110.13,
             "status": "MA20下方",
-            "weight": 0.02877517969848557
+            "weight": 0.02874505251012918
           },
           {
             "symbol": "LOW",
@@ -596998,10 +596968,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "LOW",
-            "price": 230.36,
-            "ma20": 230.36,
-            "status": "MA20下方",
-            "weight": 0.2102034948342592
+            "price": 235.15,
+            "ma20": 230.53,
+            "status": "MA20上方",
+            "weight": 0.2065204034225591
           },
           {
             "symbol": "LULU",
@@ -597010,10 +596980,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "LULU",
-            "price": 96.12,
-            "ma20": 104.51,
+            "price": 99.64,
+            "ma20": 103.97,
             "status": "MA20下方",
-            "weight": 0.01634727794710996
+            "weight": 0.01614070443015311
           },
           {
             "symbol": "LITE",
@@ -597022,10 +596992,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "LITE",
-            "price": 557.22,
-            "ma20": 557.44,
-            "status": "MA20下方",
-            "weight": 0.07863417690628348
+            "price": 582.62,
+            "ma20": 557.29,
+            "status": "MA20上方",
+            "weight": 0.07895890631597449
           },
           {
             "symbol": "LYB",
@@ -597034,10 +597004,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "LYB",
-            "price": 53.04,
-            "ma20": 57.92,
+            "price": 53,
+            "ma20": 57.54,
             "status": "MA20下方",
-            "weight": 0.02229201610636014
+            "weight": 0.02204432399064146
           },
           {
             "symbol": "MTB",
@@ -597046,10 +597016,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "MTB",
-            "price": 203.49,
-            "ma20": 213.37,
+            "price": 200.53,
+            "ma20": 212.37,
             "status": "MA20下方",
-            "weight": 0.0471768965877955
+            "weight": 0.04682388476134614
           },
           {
             "symbol": "MPC",
@@ -597058,10 +597028,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "MPC",
-            "price": 362.08,
-            "ma20": 378.01,
+            "price": 365.9,
+            "ma20": 376.83,
             "status": "MA20下方",
-            "weight": 0.16690687091914005
+            "weight": 0.16242373421904724
           },
           {
             "symbol": "MAR",
@@ -597070,10 +597040,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "MAR",
-            "price": 432.09,
-            "ma20": 422.48,
+            "price": 426.33,
+            "ma20": 422.39,
             "status": "MA20上方",
-            "weight": 0.1460897594901719
+            "weight": 0.1475333378038277
           },
           {
             "symbol": "MRSH",
@@ -597082,10 +597052,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "MRSH",
-            "price": 215.69,
-            "ma20": 210.79,
+            "price": 213.17,
+            "ma20": 211.1,
             "status": "MA20上方",
-            "weight": 0.1656585661445969
+            "weight": 0.1646395968597876
           },
           {
             "symbol": "MLM",
@@ -597094,10 +597064,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "MLM",
-            "price": 534.84,
-            "ma20": 528.35,
+            "price": 554.17,
+            "ma20": 529.65,
             "status": "MA20上方",
-            "weight": 0.05214304401615883
+            "weight": 0.051523318334717225
           },
           {
             "symbol": "MRVL",
@@ -597106,10 +597076,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "MRVL",
-            "price": 146.79,
-            "ma20": 147.6,
-            "status": "MA20下方",
-            "weight": 0.20621393282790795
+            "price": 153.88,
+            "ma20": 147.57,
+            "status": "MA20上方",
+            "weight": 0.20534328906046448
           },
           {
             "symbol": "MAS",
@@ -597118,10 +597088,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "MAS",
-            "price": 85.24,
-            "ma20": 85.28,
-            "status": "MA20下方",
-            "weight": 0.02690222120945212
+            "price": 85.36,
+            "ma20": 85.31,
+            "status": "MA20上方",
+            "weight": 0.026629455147250364
           },
           {
             "symbol": "MA",
@@ -597130,10 +597100,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "MA",
-            "price": 677.43,
-            "ma20": 656.52,
+            "price": 676.7,
+            "ma20": 657.41,
             "status": "MA20上方",
-            "weight": 0.8760673093554608
+            "weight": 0.8756156689121805
           },
           {
             "symbol": "MKC",
@@ -597142,10 +597112,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "MKC",
-            "price": 48.74,
-            "ma20": 47.79,
+            "price": 48.17,
+            "ma20": 47.86,
             "status": "MA20上方",
-            "weight": 0.020418054962889304
+            "weight": 0.01991669479441927
           },
           {
             "symbol": "MCD",
@@ -597154,10 +597124,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "MCD",
-            "price": 283.35,
-            "ma20": 277.89,
+            "price": 282.3,
+            "ma20": 277.9,
             "status": "MA20上方",
-            "weight": 0.3227644899383076
+            "weight": 0.3204117325454994
           },
           {
             "symbol": "MCK",
@@ -597166,10 +597136,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "MCK",
-            "price": 1084.41,
-            "ma20": 1075.21,
-            "status": "MA20上方",
-            "weight": 0.20211909210563142
+            "price": 1073.41,
+            "ma20": 1074.75,
+            "status": "MA20下方",
+            "weight": 0.2019613412381942
           },
           {
             "symbol": "MDT",
@@ -597178,10 +597148,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "MDT",
-            "price": 93.7,
-            "ma20": 97.95,
+            "price": 93,
+            "ma20": 97.53,
             "status": "MA20下方",
-            "weight": 0.18500578616836003
+            "weight": 0.18330297568093745
           },
           {
             "symbol": "MRK",
@@ -597190,10 +597160,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "MRK",
-            "price": 143.85,
-            "ma20": 142.05,
+            "price": 141.91,
+            "ma20": 141.74,
             "status": "MA20上方",
-            "weight": 0.5671324320719918
+            "weight": 0.5675877008353617
           },
           {
             "symbol": "META",
@@ -597202,10 +597172,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "META",
-            "price": 660.62,
-            "ma20": 623.63,
+            "price": 651.17,
+            "ma20": 624.12,
             "status": "MA20上方",
-            "weight": 2.3049431294904448
+            "weight": 2.3292897416268046
           },
           {
             "symbol": "MET",
@@ -597214,10 +597184,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "MET",
-            "price": 99.56,
-            "ma20": 100.25,
+            "price": 99.05,
+            "ma20": 100.08,
             "status": "MA20下方",
-            "weight": 0.08470926014239359
+            "weight": 0.08479935875141006
           },
           {
             "symbol": "MTD",
@@ -597226,10 +597196,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "MTD",
-            "price": 1718.87,
-            "ma20": 1710.46,
+            "price": 1712.7,
+            "ma20": 1708.53,
             "status": "MA20上方",
-            "weight": 0.054635642947495636
+            "weight": 0.05484610964304915
           },
           {
             "symbol": "MGM",
@@ -597238,10 +597208,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "MGM",
-            "price": 33.71,
-            "ma20": 33.63,
-            "status": "MA20上方",
-            "weight": 0.009298617252299912
+            "price": 33.3,
+            "ma20": 33.64,
+            "status": "MA20下方",
+            "weight": 0.009496124466267866
           },
           {
             "symbol": "MCHP",
@@ -597250,10 +597220,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "MCHP",
-            "price": 58.6,
-            "ma20": 60.51,
-            "status": "MA20下方",
-            "weight": 0.05282585168801737
+            "price": 60.91,
+            "ma20": 60.54,
+            "status": "MA20上方",
+            "weight": 0.050871594028617115
           },
           {
             "symbol": "MU",
@@ -597262,10 +597232,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "MU",
-            "price": 665.15,
-            "ma20": 704.68,
-            "status": "MA20下方",
-            "weight": 1.230413408762492
+            "price": 739.08,
+            "ma20": 705.37,
+            "status": "MA20上方",
+            "weight": 1.201130904100833
           },
           {
             "symbol": "MSFT",
@@ -597274,10 +597244,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "MSFT",
-            "price": 476.88,
-            "ma20": 493.98,
+            "price": 457.89,
+            "ma20": 490.22,
             "status": "MA20下方",
-            "weight": 5.47000133623757
+            "weight": 5.661306458174776
           },
           {
             "symbol": "MAA",
@@ -597286,10 +597256,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "MAA",
-            "price": 116.88,
-            "ma20": 116.51,
-            "status": "MA20上方",
-            "weight": 0.021911007420154196
+            "price": 115.33,
+            "ma20": 116.33,
+            "status": "MA20下方",
+            "weight": 0.021812711198781268
           },
           {
             "symbol": "MRNA",
@@ -597298,10 +597268,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "MRNA",
-            "price": 256.68,
-            "ma20": 230.29,
+            "price": 250.36,
+            "ma20": 230.26,
             "status": "MA20上方",
-            "weight": 0.1542002312341717
+            "weight": 0.15245034703015836
           },
           {
             "symbol": "MDLZ",
@@ -597310,10 +597280,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "MDLZ",
-            "price": 67.01,
+            "price": 66.5,
             "ma20": 66.79,
-            "status": "MA20上方",
-            "weight": 0.1359840054157778
+            "status": "MA20下方",
+            "weight": 0.13657935619745287
           },
           {
             "symbol": "MPWR",
@@ -597322,10 +597292,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "MPWR",
-            "price": 1299.29,
-            "ma20": 1327.79,
-            "status": "MA20下方",
-            "weight": 0.10343984768716549
+            "price": 1357.8,
+            "ma20": 1327.8,
+            "status": "MA20上方",
+            "weight": 0.10232071605771678
           },
           {
             "symbol": "MNST",
@@ -597334,10 +597304,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "MNST",
-            "price": 43.91,
-            "ma20": 44.09,
-            "status": "MA20下方",
-            "weight": 0.10394117490585753
+            "price": 44.1,
+            "ma20": 44.03,
+            "status": "MA20上方",
+            "weight": 0.10051594105620881
           },
           {
             "symbol": "MCO",
@@ -597346,10 +597316,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "MCO",
-            "price": 503.53,
-            "ma20": 490.86,
+            "price": 498.46,
+            "ma20": 490.25,
             "status": "MA20上方",
-            "weight": 0.11894890652462238
+            "weight": 0.11994935721133537
           },
           {
             "symbol": "MS",
@@ -597358,10 +597328,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "MS",
-            "price": 168.5,
-            "ma20": 176.49,
+            "price": 168.44,
+            "ma20": 175.54,
             "status": "MA20下方",
-            "weight": 0.32065691031092625
+            "weight": 0.321437446338023
           },
           {
             "symbol": "MOS",
@@ -597370,10 +597340,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "MOS",
-            "price": 20.16,
-            "ma20": 20.98,
-            "status": "MA20下方",
-            "weight": 0.010736423715508677
+            "price": 21.07,
+            "ma20": 20.89,
+            "status": "MA20上方",
+            "weight": 0.010352389939205545
           },
           {
             "symbol": "MSI",
@@ -597382,10 +597352,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "MSI",
-            "price": 553.33,
-            "ma20": 539.53,
+            "price": 550.51,
+            "ma20": 540.69,
             "status": "MA20上方",
-            "weight": 0.14731299790378047
+            "weight": 0.1462399157194137
           },
           {
             "symbol": "MSCI",
@@ -597394,10 +597364,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "MSCI",
-            "price": 665.2,
-            "ma20": 646.3,
+            "price": 662.56,
+            "ma20": 646.58,
             "status": "MA20上方",
-            "weight": 0.07683140422786691
+            "weight": 0.07711402520332189
           },
           {
             "symbol": "NDAQ",
@@ -597406,10 +597376,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "NDAQ",
-            "price": 116.02,
-            "ma20": 108.79,
+            "price": 115.96,
+            "ma20": 109.08,
             "status": "MA20上方",
-            "weight": 0.0797411074051555
+            "weight": 0.0819458089434702
           },
           {
             "symbol": "NTAP",
@@ -597418,10 +597388,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "NTAP",
-            "price": 176.27,
-            "ma20": 173.13,
+            "price": 180.82,
+            "ma20": 173.37,
             "status": "MA20上方",
-            "weight": 0.05440001915471038
+            "weight": 0.05532136706011292
           },
           {
             "symbol": "NFLX",
@@ -597430,10 +597400,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "NFLX",
-            "price": 59.46,
-            "ma20": 60.22,
+            "price": 59.94,
+            "ma20": 60.05,
             "status": "MA20下方",
-            "weight": 0.3944111680704615
+            "weight": 0.3957259960112063
           },
           {
             "symbol": "NEM",
@@ -597442,10 +597412,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "NEM",
-            "price": 111.36,
-            "ma20": 108.14,
+            "price": 114.58,
+            "ma20": 107.87,
             "status": "MA20上方",
-            "weight": 0.19036296882730314
+            "weight": 0.1875020855177794
           },
           {
             "symbol": "NWSA",
@@ -597454,10 +597424,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "NWSA",
-            "price": 27.06,
-            "ma20": 26.16,
+            "price": 26.94,
+            "ma20": 26.18,
             "status": "MA20上方",
-            "weight": 0.015594284464634522
+            "weight": 0.015830884721560905
           },
           {
             "symbol": "NWS",
@@ -597466,10 +597436,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "NWS",
-            "price": 30.4,
-            "ma20": 29.11,
+            "price": 30.41,
+            "ma20": 29.14,
             "status": "MA20上方",
-            "weight": 0.00587054173088376
+            "weight": 0.005944728324411591
           },
           {
             "symbol": "NEE",
@@ -597478,10 +597448,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "NEE",
-            "price": 85.39,
-            "ma20": 85.44,
+            "price": 84.91,
+            "ma20": 85.38,
             "status": "MA20下方",
-            "weight": 0.29147966618304977
+            "weight": 0.2846240469183745
           },
           {
             "symbol": "NKE",
@@ -597490,10 +597460,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "NKE",
-            "price": 34.38,
-            "ma20": 36.02,
+            "price": 35.25,
+            "ma20": 35.85,
             "status": "MA20下方",
-            "weight": 0.06610099643898253
+            "weight": 0.06615202237471808
           },
           {
             "symbol": "NI",
@@ -597502,10 +597472,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "NI",
-            "price": 44.7,
-            "ma20": 45.03,
+            "price": 44.61,
+            "ma20": 45,
             "status": "MA20下方",
-            "weight": 0.03441009763658408
+            "weight": 0.03427668788975116
           },
           {
             "symbol": "NDSN",
@@ -597514,10 +597484,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "NDSN",
-            "price": 332.03,
-            "ma20": 325.54,
+            "price": 331.47,
+            "ma20": 325.86,
             "status": "MA20上方",
-            "weight": 0.028025194179322286
+            "weight": 0.02823470224581386
           },
           {
             "symbol": "NSC",
@@ -597526,10 +597496,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "NSC",
-            "price": 329.53,
-            "ma20": 327.34,
+            "price": 329.77,
+            "ma20": 327.43,
             "status": "MA20上方",
-            "weight": 0.12089706409645963
+            "weight": 0.11843334621006865
           },
           {
             "symbol": "NTRS",
@@ -597538,10 +597508,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "NTRS",
-            "price": 169.27,
-            "ma20": 170.87,
+            "price": 158.29,
+            "ma20": 169.89,
             "status": "MA20下方",
-            "weight": 0.0488643640059129
+            "weight": 0.04953906848583705
           },
           {
             "symbol": "NOC",
@@ -597550,10 +597520,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "NOC",
-            "price": 573.85,
-            "ma20": 556.42,
+            "price": 572.13,
+            "ma20": 557.6,
             "status": "MA20上方",
-            "weight": 0.12315604454388594
+            "weight": 0.1223045885883033
           },
           {
             "symbol": "NCLH",
@@ -597562,10 +597532,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "NCLH",
-            "price": 18.15,
-            "ma20": 17.89,
+            "price": 19.07,
+            "ma20": 17.92,
             "status": "MA20上方",
-            "weight": 0.013588975589866372
+            "weight": 0.013457605594577902
           },
           {
             "symbol": "NRG",
@@ -597574,10 +597544,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "NRG",
-            "price": 97.07,
-            "ma20": 96.13,
+            "price": 101.45,
+            "ma20": 96.35,
             "status": "MA20上方",
-            "weight": 0.03354982012930853
+            "weight": 0.032842894416330926
           },
           {
             "symbol": "NUE",
@@ -597586,10 +597556,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "NUE",
-            "price": 263.76,
-            "ma20": 256.38,
+            "price": 266.22,
+            "ma20": 256.87,
             "status": "MA20上方",
-            "weight": 0.0969857610737242
+            "weight": 0.09550969573258136
           },
           {
             "symbol": "NVDA",
@@ -597598,10 +597568,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "NVDA",
-            "price": 129.86,
-            "ma20": 151.85,
+            "price": 132.82,
+            "ma20": 150.05,
             "status": "MA20下方",
-            "weight": 5.087542811715164
+            "weight": 5.024224893253571
           },
           {
             "symbol": "NVR",
@@ -597610,10 +597580,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "NVR",
-            "price": 5452.5,
-            "ma20": 5737.52,
+            "price": 5565.15,
+            "ma20": 5713.96,
             "status": "MA20下方",
-            "weight": 0.022837460120297078
+            "weight": 0.022268918213051346
           },
           {
             "symbol": "NXPI",
@@ -597622,10 +597592,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "NXPI",
-            "price": 255.08,
-            "ma20": 258.07,
-            "status": "MA20下方",
-            "weight": 0.10467210999071051
+            "price": 262.06,
+            "ma20": 258.1,
+            "status": "MA20上方",
+            "weight": 0.10248114050229527
           },
           {
             "symbol": "ORLY",
@@ -597634,10 +597604,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ORLY",
-            "price": 90.07,
-            "ma20": 92.72,
+            "price": 91.14,
+            "ma20": 92.81,
             "status": "MA20下方",
-            "weight": 0.12003177331699717
+            "weight": 0.11654835898627142
           },
           {
             "symbol": "OXY",
@@ -597646,10 +597616,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "OXY",
-            "price": 54.42,
-            "ma20": 55.32,
+            "price": 54.4,
+            "ma20": 55.2,
             "status": "MA20下方",
-            "weight": 0.06385705580811697
+            "weight": 0.06338971396963225
           },
           {
             "symbol": "OKTA",
@@ -597658,10 +597628,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "OKTA",
-            "price": 223.47,
-            "ma20": 200.6,
+            "price": 208.56,
+            "ma20": 202.11,
             "status": "MA20上方",
-            "weight": 0.055669379672438624
+            "weight": 0.05931393042456004
           },
           {
             "symbol": "ODFL",
@@ -597670,10 +597640,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ODFL",
-            "price": 174.49,
-            "ma20": 175.03,
-            "status": "MA20下方",
-            "weight": 0.05288400564538566
+            "price": 177.14,
+            "ma20": 175.48,
+            "status": "MA20上方",
+            "weight": 0.05208881450185639
           },
           {
             "symbol": "OMC",
@@ -597682,10 +597652,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "OMC",
-            "price": 94.92,
-            "ma20": 89.84,
+            "price": 94.74,
+            "ma20": 90.13,
             "status": "MA20上方",
-            "weight": 0.04164625471118494
+            "weight": 0.04165821764591883
           },
           {
             "symbol": "ON",
@@ -597694,10 +597664,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ON",
-            "price": 62.22,
-            "ma20": 67.45,
+            "price": 64.49,
+            "ma20": 67.19,
             "status": "MA20下方",
-            "weight": 0.04000591205162459
+            "weight": 0.03874450867126205
           },
           {
             "symbol": "OKE",
@@ -597706,10 +597676,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "OKE",
-            "price": 93.59,
-            "ma20": 88.48,
+            "price": 93.21,
+            "ma20": 88.77,
             "status": "MA20上方",
-            "weight": 0.09296110616206453
+            "weight": 0.09411701102308435
           },
           {
             "symbol": "ORCL",
@@ -597718,10 +597688,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ORCL",
-            "price": 97.18,
-            "ma20": 110.84,
+            "price": 99.35,
+            "ma20": 109.91,
             "status": "MA20下方",
-            "weight": 0.29897952137468264
+            "weight": 0.30502402035208653
           },
           {
             "symbol": "OTIS",
@@ -597730,10 +597700,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "OTIS",
-            "price": 73.54,
-            "ma20": 77.67,
+            "price": 73.76,
+            "ma20": 77.45,
             "status": "MA20下方",
-            "weight": 0.04756793181837529
+            "weight": 0.044777470440191806
           },
           {
             "symbol": "PCAR",
@@ -597742,10 +597712,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "PCAR",
-            "price": 110.5,
-            "ma20": 107.59,
+            "price": 110.87,
+            "ma20": 107.85,
             "status": "MA20上方",
-            "weight": 0.09404798357218885
+            "weight": 0.09279250670253322
           },
           {
             "symbol": "PKG",
@@ -597754,10 +597724,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "PKG",
-            "price": 244.96,
-            "ma20": 246.06,
+            "price": 245.3,
+            "ma20": 245.61,
             "status": "MA20下方",
-            "weight": 0.03503976462326128
+            "weight": 0.03478102223739478
           },
           {
             "symbol": "PLTR",
@@ -597766,10 +597736,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "PLTR",
-            "price": 184.42,
-            "ma20": 168.12,
+            "price": 188.41,
+            "ma20": 169.1,
             "status": "MA20上方",
-            "weight": 0.6564809742961615
+            "weight": 0.6785954005670036
           },
           {
             "symbol": "PANW",
@@ -597778,10 +597748,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "PANW",
-            "price": 471.11,
-            "ma20": 373.31,
+            "price": 455.87,
+            "ma20": 379.79,
             "status": "MA20上方",
-            "weight": 0.5960138931408401
+            "weight": 0.6139874634713535
           },
           {
             "symbol": "PH",
@@ -597790,10 +597760,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "PH",
-            "price": 945.82,
-            "ma20": 934.47,
+            "price": 965.9,
+            "ma20": 934.5,
             "status": "MA20上方",
-            "weight": 0.19228004411158148
+            "weight": 0.19091110496507224
           },
           {
             "symbol": "PAYX",
@@ -597802,10 +597772,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "PAYX",
-            "price": 115.8,
-            "ma20": 115.26,
+            "price": 115.41,
+            "ma20": 115.22,
             "status": "MA20上方",
-            "weight": 0.05943434708481582
+            "weight": 0.05908933620215015
           },
           {
             "symbol": "PYPL",
@@ -597814,10 +597784,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "PYPL",
-            "price": 57.11,
-            "ma20": 57.85,
+            "price": 56.81,
+            "ma20": 57.75,
             "status": "MA20下方",
-            "weight": 0.07929693148939435
+            "weight": 0.07792316599566462
           },
           {
             "symbol": "PNR",
@@ -597826,10 +597796,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "PNR",
-            "price": 69.32,
-            "ma20": 69.88,
-            "status": "MA20下方",
-            "weight": 0.017788092373630878
+            "price": 70.53,
+            "ma20": 69.93,
+            "status": "MA20上方",
+            "weight": 0.017498296292398564
           },
           {
             "symbol": "PEP",
@@ -597838,10 +597808,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "PEP",
-            "price": 137.1,
-            "ma20": 141.69,
+            "price": 136.46,
+            "ma20": 141.33,
             "status": "MA20下方",
-            "weight": 0.3016676379213093
+            "weight": 0.29903116469430135
           },
           {
             "symbol": "PFE",
@@ -597850,10 +597820,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "PFE",
-            "price": 28.73,
-            "ma20": 28.5,
-            "status": "MA20上方",
-            "weight": 0.2646486334386519
+            "price": 28.37,
+            "ma20": 28.45,
+            "status": "MA20下方",
+            "weight": 0.2616572823714068
           },
           {
             "symbol": "PCG",
@@ -597862,10 +597832,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "PCG",
-            "price": 14.3,
-            "ma20": 13.97,
+            "price": 14.33,
+            "ma20": 14.03,
             "status": "MA20上方",
-            "weight": 0.05096592770666992
+            "weight": 0.050511641681094135
           },
           {
             "symbol": "PM",
@@ -597874,10 +597844,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "PM",
-            "price": 188.61,
-            "ma20": 189.15,
+            "price": 187.47,
+            "ma20": 188.81,
             "status": "MA20下方",
-            "weight": 0.4731997537601021
+            "weight": 0.47012283218448
           },
           {
             "symbol": "PSX",
@@ -597886,10 +597856,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "PSX",
-            "price": 247.11,
-            "ma20": 249.19,
-            "status": "MA20下方",
-            "weight": 0.16024423218272288
+            "price": 249.67,
+            "ma20": 249.14,
+            "status": "MA20上方",
+            "weight": 0.15754382314552537
           },
           {
             "symbol": "PNW",
@@ -597898,10 +597868,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "PNW",
-            "price": 101.45,
-            "ma20": 103.99,
+            "price": 101.56,
+            "ma20": 103.77,
             "status": "MA20下方",
-            "weight": 0.02028871254046676
+            "weight": 0.01973120403037539
           },
           {
             "symbol": "PNC",
@@ -597910,10 +597880,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "PNC",
-            "price": 209.59,
-            "ma20": 220.85,
+            "price": 207.95,
+            "ma20": 219.68,
             "status": "MA20下方",
-            "weight": 0.1351979243368687
+            "weight": 0.1337508727089784
           },
           {
             "symbol": "PPG",
@@ -597922,10 +597892,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "PPG",
-            "price": 122.79,
-            "ma20": 122.8,
-            "status": "MA20下方",
-            "weight": 0.04400148998460014
+            "price": 123.14,
+            "ma20": 122.74,
+            "status": "MA20上方",
+            "weight": 0.04344494489741174
           },
           {
             "symbol": "PPL",
@@ -597934,10 +597904,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "PPL",
-            "price": 35.24,
-            "ma20": 35.35,
+            "price": 34.74,
+            "ma20": 35.3,
             "status": "MA20下方",
-            "weight": 0.04318833723588165
+            "weight": 0.042524509646642665
           },
           {
             "symbol": "PFG",
@@ -597946,10 +597916,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "PFG",
-            "price": 108.41,
-            "ma20": 110.14,
+            "price": 107.47,
+            "ma20": 109.72,
             "status": "MA20下方",
-            "weight": 0.033567867909181454
+            "weight": 0.03378839598656539
           },
           {
             "symbol": "PG",
@@ -597958,10 +597928,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "PG",
-            "price": 177.08,
-            "ma20": 171.94,
+            "price": 176.53,
+            "ma20": 172.33,
             "status": "MA20上方",
-            "weight": 0.6602800319594098
+            "weight": 0.6582866685361457
           },
           {
             "symbol": "PGR",
@@ -597970,10 +597940,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "PGR",
-            "price": 231.57,
-            "ma20": 232.41,
+            "price": 230.86,
+            "ma20": 232.37,
             "status": "MA20下方",
-            "weight": 0.2142121072749207
+            "weight": 0.21533973726326144
           },
           {
             "symbol": "PLD",
@@ -597982,10 +597952,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "PLD",
-            "price": 128.08,
-            "ma20": 127.14,
+            "price": 127.3,
+            "ma20": 127,
             "status": "MA20上方",
-            "weight": 0.19487591644996885
+            "weight": 0.19469210859323147
           },
           {
             "symbol": "PRU",
@@ -597994,10 +597964,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "PRU",
-            "price": 117.51,
-            "ma20": 120.76,
+            "price": 117.65,
+            "ma20": 120.48,
             "status": "MA20下方",
-            "weight": 0.06516150923115366
+            "weight": 0.06464102463734445
           },
           {
             "symbol": "PTC",
@@ -598006,10 +597976,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "PTC",
-            "price": 196.9,
-            "ma20": 196.21,
+            "price": 196.85,
+            "ma20": 196.23,
             "status": "MA20上方",
-            "weight": 0.033906765109017266
+            "weight": 0.03387863473664079
           },
           {
             "symbol": "PEG",
@@ -598018,10 +597988,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "PEG",
-            "price": 75.96,
-            "ma20": 75.23,
+            "price": 75.66,
+            "ma20": 75.28,
             "status": "MA20上方",
-            "weight": 0.06127522063185298
+            "weight": 0.060711628397950114
           },
           {
             "symbol": "PSA",
@@ -598030,10 +598000,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "PSA",
-            "price": 337.31,
+            "price": 335.93,
             "ma20": 333.37,
             "status": "MA20上方",
-            "weight": 0.09137490684212292
+            "weight": 0.0907410791174858
           },
           {
             "symbol": "PHM",
@@ -598042,10 +598012,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "PHM",
-            "price": 123.12,
-            "ma20": 127.73,
-            "status": "MA20下方",
-            "weight": 0.038621246273597185
+            "price": 128.05,
+            "ma20": 127.61,
+            "status": "MA20上方",
+            "weight": 0.036911659391952824
           },
           {
             "symbol": "Q",
@@ -598054,10 +598024,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "Q",
-            "price": 109.83,
-            "ma20": 115.31,
+            "price": 111.05,
+            "ma20": 114.68,
             "status": "MA20下方",
-            "weight": 0.03723958845888193
+            "weight": 0.036854508183571735
           },
           {
             "symbol": "QCOM",
@@ -598066,10 +598036,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "QCOM",
-            "price": 156.7,
-            "ma20": 166.83,
+            "price": 160.97,
+            "ma20": 166.2,
             "status": "MA20下方",
-            "weight": 0.26766562064074056
+            "weight": 0.2677052839320157
           },
           {
             "symbol": "PWR",
@@ -598078,10 +598048,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "PWR",
-            "price": 621.05,
-            "ma20": 609.24,
+            "price": 640.31,
+            "ma20": 612.1,
             "status": "MA20上方",
-            "weight": 0.1502216984266317
+            "weight": 0.14911051062459
           },
           {
             "symbol": "DGX",
@@ -598090,10 +598060,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "DGX",
-            "price": 271.62,
-            "ma20": 263.16,
+            "price": 269.91,
+            "ma20": 263.73,
             "status": "MA20上方",
-            "weight": 0.04778249986797548
+            "weight": 0.04772627226210014
           },
           {
             "symbol": "RL",
@@ -598102,10 +598072,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "RL",
-            "price": 392.07,
-            "ma20": 392.63,
+            "price": 391.92,
+            "ma20": 392.25,
             "status": "MA20下方",
-            "weight": 0.023503222666720103
+            "weight": 0.02364856843642634
           },
           {
             "symbol": "RJF",
@@ -598114,10 +598084,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "RJF",
-            "price": 160.03,
-            "ma20": 162.91,
+            "price": 158.54,
+            "ma20": 162.43,
             "status": "MA20下方",
-            "weight": 0.044160912040144204
+            "weight": 0.04410168246740493
           },
           {
             "symbol": "RDDT",
@@ -598126,10 +598096,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "RDDT",
-            "price": 96.7,
-            "ma20": 95.16,
+            "price": 96.29,
+            "ma20": 95.04,
             "status": "MA20上方",
-            "weight": 0.022672022138128706
+            "weight": 0.022594780366101398
           },
           {
             "symbol": "O",
@@ -598138,10 +598108,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "O",
-            "price": 59.26,
-            "ma20": 59.17,
+            "price": 59.3,
+            "ma20": 59.15,
             "status": "MA20上方",
-            "weight": 0.0909858769204179
+            "weight": 0.0896892963527181
           },
           {
             "symbol": "REG",
@@ -598150,10 +598120,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "REG",
-            "price": 75.39,
-            "ma20": 75.21,
+            "price": 75.3,
+            "ma20": 75.15,
             "status": "MA20上方",
-            "weight": 0.020100213506238553
+            "weight": 0.019932737238877115
           },
           {
             "symbol": "REGN",
@@ -598162,10 +598132,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "REGN",
-            "price": 1060.48,
-            "ma20": 972.36,
+            "price": 1052.01,
+            "ma20": 979.15,
             "status": "MA20上方",
-            "weight": 0.1628741947719813
+            "weight": 0.16604932666652109
           },
           {
             "symbol": "RF",
@@ -598174,10 +598144,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "RF",
-            "price": 26.07,
-            "ma20": 27.55,
+            "price": 25.78,
+            "ma20": 27.41,
             "status": "MA20下方",
-            "weight": 0.03603239251627151
+            "weight": 0.03568340973814878
           },
           {
             "symbol": "RSG",
@@ -598186,10 +598156,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "RSG",
-            "price": 249.96,
-            "ma20": 250.41,
+            "price": 249.45,
+            "ma20": 250.5,
             "status": "MA20下方",
-            "weight": 0.07882067063163692
+            "weight": 0.07811667798193743
           },
           {
             "symbol": "RMD",
@@ -598198,10 +598168,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "RMD",
-            "price": 239.31,
-            "ma20": 238.86,
-            "status": "MA20上方",
-            "weight": 0.055380615194472
+            "price": 238.17,
+            "ma20": 239.07,
+            "status": "MA20下方",
+            "weight": 0.0552100726016866
           },
           {
             "symbol": "RVTY",
@@ -598210,10 +598180,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "RVTY",
-            "price": 155.06,
-            "ma20": 153.47,
-            "status": "MA20上方",
-            "weight": 0.02827284982535615
+            "price": 151.54,
+            "ma20": 153.09,
+            "status": "MA20下方",
+            "weight": 0.027745407689849472
           },
           {
             "symbol": "HOOD",
@@ -598222,10 +598192,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "HOOD",
-            "price": 69.38,
-            "ma20": 71.62,
-            "status": "MA20下方",
-            "weight": 0.08788566940002633
+            "price": 74.35,
+            "ma20": 71.27,
+            "status": "MA20上方",
+            "weight": 0.08783438871227933
           },
           {
             "symbol": "RKT",
@@ -598234,10 +598204,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "RKT",
-            "price": 15.26,
-            "ma20": 14.4,
+            "price": 15.43,
+            "ma20": 14.45,
             "status": "MA20上方",
-            "weight": 0.023773939364813805
+            "weight": 0.023864138783828683
           },
           {
             "symbol": "ROK",
@@ -598246,10 +598216,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ROK",
-            "price": 394.23,
-            "ma20": 393.46,
+            "price": 399.31,
+            "ma20": 393.56,
             "status": "MA20上方",
-            "weight": 0.06955012770358375
+            "weight": 0.06982273419722962
           },
           {
             "symbol": "ROL",
@@ -598258,10 +598228,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ROL",
-            "price": 37.95,
-            "ma20": 37.99,
+            "price": 37.37,
+            "ma20": 37.94,
             "status": "MA20下方",
-            "weight": 0.017825190587814083
+            "weight": 0.017886322917722783
           },
           {
             "symbol": "ROP",
@@ -598270,10 +598240,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ROP",
-            "price": 486.53,
-            "ma20": 478.46,
+            "price": 483.73,
+            "ma20": 478.92,
             "status": "MA20上方",
-            "weight": 0.07782603742975192
+            "weight": 0.0769606193281937
           },
           {
             "symbol": "ROST",
@@ -598282,10 +598252,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ROST",
-            "price": 194.67,
-            "ma20": 219.22,
+            "price": 194.99,
+            "ma20": 217.02,
             "status": "MA20下方",
-            "weight": 0.10103949296406801
+            "weight": 0.09970980822220189
           },
           {
             "symbol": "RCL",
@@ -598294,10 +598264,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "RCL",
-            "price": 329.88,
-            "ma20": 321.04,
+            "price": 336.33,
+            "ma20": 320.86,
             "status": "MA20上方",
-            "weight": 0.1295630063987702
+            "weight": 0.1309775351233278
           },
           {
             "symbol": "RTX",
@@ -598306,10 +598276,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "RTX",
-            "price": 203.59,
-            "ma20": 198.94,
+            "price": 205.62,
+            "ma20": 199.2,
             "status": "MA20上方",
-            "weight": 0.44006001929568367
+            "weight": 0.4388912007833843
           },
           {
             "symbol": "SPGI",
@@ -598318,10 +598288,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "SPGI",
-            "price": 478.61,
-            "ma20": 462.35,
+            "price": 474.97,
+            "ma20": 462.43,
             "status": "MA20上方",
-            "weight": 0.23072482320419907
+            "weight": 0.231210728095967
           },
           {
             "symbol": "CRM",
@@ -598330,10 +598300,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "CRM",
-            "price": 183.38,
-            "ma20": 195.59,
+            "price": 174.77,
+            "ma20": 193.66,
             "status": "MA20下方",
-            "weight": 0.23725511155488155
+            "weight": 0.24027871982576604
           },
           {
             "symbol": "SNDK",
@@ -598342,10 +598312,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "SNDK",
-            "price": 89.6,
-            "ma20": 95.57,
+            "price": 93.42,
+            "ma20": 94.87,
             "status": "MA20下方",
-            "weight": 0.17048434195172643
+            "weight": 0.1673738309870722
           },
           {
             "symbol": "SBAC",
@@ -598354,10 +598324,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "SBAC",
-            "price": 179.51,
-            "ma20": 178.98,
+            "price": 185.39,
+            "ma20": 178.68,
             "status": "MA20上方",
-            "weight": 0.031097327375467092
+            "weight": 0.03052877180328624
           },
           {
             "symbol": "SLB",
@@ -598366,10 +598336,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "SLB",
-            "price": 48.12,
-            "ma20": 48.9,
+            "price": 48.6,
+            "ma20": 48.83,
             "status": "MA20下方",
-            "weight": 0.11275651271933833
+            "weight": 0.11404373234528978
           },
           {
             "symbol": "STX",
@@ -598378,10 +598348,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "STX",
-            "price": 513.79,
-            "ma20": 524.59,
-            "status": "MA20下方",
-            "weight": 0.18563745846391197
+            "price": 537.92,
+            "ma20": 526.41,
+            "status": "MA20上方",
+            "weight": 0.1862608013778533
           },
           {
             "symbol": "SRE",
@@ -598390,10 +598360,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "SRE",
-            "price": 80.87,
-            "ma20": 79.06,
+            "price": 82.18,
+            "ma20": 79.25,
             "status": "MA20上方",
-            "weight": 0.08571492254308981
+            "weight": 0.08434615969547585
           },
           {
             "symbol": "NOW",
@@ -598402,10 +598372,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "NOW",
-            "price": 86.17,
-            "ma20": 92.31,
+            "price": 83.98,
+            "ma20": 91.53,
             "status": "MA20下方",
-            "weight": 0.13872726795646065
+            "weight": 0.14249801554962044
           },
           {
             "symbol": "SN",
@@ -598414,10 +598384,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "SN",
-            "price": 254.95,
-            "ma20": 234.94,
+            "price": 248.93,
+            "ma20": 236.06,
             "status": "MA20上方",
-            "weight": 0.035037759314386505
+            "weight": 0.03364501663922337
           },
           {
             "symbol": "SHW",
@@ -598426,10 +598396,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "SHW",
-            "price": 354.73,
-            "ma20": 353.57,
+            "price": 359.14,
+            "ma20": 353.76,
             "status": "MA20上方",
-            "weight": 0.13189618327456293
+            "weight": 0.12925196969133043
           },
           {
             "symbol": "SPG",
@@ -598438,10 +598408,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "SPG",
-            "price": 231,
-            "ma20": 231.36,
-            "status": "MA20下方",
-            "weight": 0.11998364590400272
+            "price": 231.85,
+            "ma20": 231.23,
+            "status": "MA20上方",
+            "weight": 0.11954729344711053
           },
           {
             "symbol": "SKYD",
@@ -598450,10 +598420,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "SKYD",
-            "price": 6.52,
-            "ma20": 6.77,
+            "price": 6.45,
+            "ma20": 6.69,
             "status": "MA20下方",
-            "weight": 0.005642939173597575
+            "weight": 0.005686043907528779
           },
           {
             "symbol": "SWKS",
@@ -598462,10 +598432,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "SWKS",
-            "price": 76.05,
-            "ma20": 82.46,
+            "price": 78.32,
+            "ma20": 82.24,
             "status": "MA20下方",
-            "weight": 0.028734070866552823
+            "weight": 0.027810580120459488
           },
           {
             "symbol": "SJM",
@@ -598474,10 +598444,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "SJM",
-            "price": 135.36,
-            "ma20": 132.5,
-            "status": "MA20上方",
-            "weight": 0.023235513931938557
+            "price": 132.44,
+            "ma20": 132.44,
+            "status": "MA20下方",
+            "weight": 0.023159273880461954
           },
           {
             "symbol": "SW",
@@ -598486,10 +598456,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "SW",
-            "price": 40.47,
-            "ma20": 41.46,
+            "price": 41.16,
+            "ma20": 41.3,
             "status": "MA20下方",
-            "weight": 0.03488836380321628
+            "weight": 0.0340661308062419
           },
           {
             "symbol": "SNA",
@@ -598498,10 +598468,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "SNA",
-            "price": 354.59,
-            "ma20": 361.1,
+            "price": 354.74,
+            "ma20": 360.17,
             "status": "MA20下方",
-            "weight": 0.029819945622239778
+            "weight": 0.029461949246839293
           },
           {
             "symbol": "SOLV",
@@ -598510,10 +598480,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "SOLV",
-            "price": 87.8,
-            "ma20": 86.98,
-            "status": "MA20上方",
-            "weight": 0.020462171758134206
+            "price": 86.81,
+            "ma20": 86.82,
+            "status": "MA20下方",
+            "weight": 0.020322769169758562
           },
           {
             "symbol": "SO",
@@ -598522,10 +598492,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "SO",
-            "price": 95.31,
-            "ma20": 94.35,
+            "price": 94.54,
+            "ma20": 94.4,
             "status": "MA20上方",
-            "weight": 0.1766015366742067
+            "weight": 0.17537399750764568
           },
           {
             "symbol": "LUV",
@@ -598534,10 +598504,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "LUV",
-            "price": 44.11,
-            "ma20": 45.96,
+            "price": 42.84,
+            "ma20": 45.78,
             "status": "MA20下方",
-            "weight": 0.0357997766867984
+            "weight": 0.03457146780666413
           },
           {
             "symbol": "SWK",
@@ -598546,10 +598516,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "SWK",
-            "price": 107.15,
-            "ma20": 110.74,
+            "price": 106.98,
+            "ma20": 110.27,
             "status": "MA20下方",
-            "weight": 0.026427965660569454
+            "weight": 0.025633820938085125
           },
           {
             "symbol": "SBUX",
@@ -598558,10 +598528,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "SBUX",
-            "price": 108.55,
-            "ma20": 108.05,
+            "price": 108.08,
+            "ma20": 107.96,
             "status": "MA20上方",
-            "weight": 0.20024112034441105
+            "weight": 0.198028937040464
           },
           {
             "symbol": "STT",
@@ -598570,10 +598540,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "STT",
-            "price": 162.95,
-            "ma20": 165.4,
+            "price": 158.62,
+            "ma20": 164.75,
             "status": "MA20下方",
-            "weight": 0.07078840593375309
+            "weight": 0.07141996007356417
           },
           {
             "symbol": "STLD",
@@ -598582,10 +598552,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "STLD",
-            "price": 222.23,
-            "ma20": 224.11,
-            "status": "MA20下方",
-            "weight": 0.048668846390623
+            "price": 225.17,
+            "ma20": 223.56,
+            "status": "MA20上方",
+            "weight": 0.047891709970571704
           },
           {
             "symbol": "STE",
@@ -598594,10 +598564,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "STE",
-            "price": 258.36,
+            "price": 257.04,
             "ma20": 258.34,
-            "status": "MA20上方",
-            "weight": 0.04068270379685884
+            "status": "MA20下方",
+            "weight": 0.040067007686255963
           },
           {
             "symbol": "SYK",
@@ -598606,10 +598576,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "SYK",
-            "price": 305.72,
-            "ma20": 317.49,
+            "price": 305.85,
+            "ma20": 316.57,
             "status": "MA20下方",
-            "weight": 0.17608316433007912
+            "weight": 0.1706936143370683
           },
           {
             "symbol": "SMCI",
@@ -598618,10 +598588,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "SMCI",
-            "price": 22.34,
-            "ma20": 24.81,
+            "price": 23.87,
+            "ma20": 24.61,
             "status": "MA20下方",
-            "weight": 0.02093041138039257
+            "weight": 0.02016334737795869
           },
           {
             "symbol": "SYF",
@@ -598630,10 +598600,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "SYF",
-            "price": 65.85,
-            "ma20": 68.93,
+            "price": 65.72,
+            "ma20": 68.63,
             "status": "MA20下方",
-            "weight": 0.03457553561875244
+            "weight": 0.03408919182015005
           },
           {
             "symbol": "SNPS",
@@ -598642,10 +598612,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "SNPS",
-            "price": 419.81,
-            "ma20": 429.38,
-            "status": "MA20下方",
-            "weight": 0.12307482953445782
+            "price": 457.33,
+            "ma20": 429.25,
+            "status": "MA20上方",
+            "weight": 0.12858620824632971
           },
           {
             "symbol": "SYY",
@@ -598654,10 +598624,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "SYY",
-            "price": 82.57,
-            "ma20": 79.91,
+            "price": 80.14,
+            "ma20": 80.03,
             "status": "MA20上方",
-            "weight": 0.06413479108727237
+            "weight": 0.06333055745569392
           },
           {
             "symbol": "TMUS",
@@ -598666,10 +598636,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "TMUS",
-            "price": 165.34,
-            "ma20": 168.33,
+            "price": 163.15,
+            "ma20": 168.03,
             "status": "MA20下方",
-            "weight": 0.13100682878860326
+            "weight": 0.12765674912055308
           },
           {
             "symbol": "TROW",
@@ -598678,10 +598648,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "TROW",
-            "price": 101.33,
-            "ma20": 105.69,
+            "price": 101.43,
+            "ma20": 105.22,
             "status": "MA20下方",
-            "weight": 0.03501971153451359
+            "weight": 0.03436592398704794
           },
           {
             "symbol": "TTWO",
@@ -598690,10 +598660,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "TTWO",
-            "price": 237.24,
-            "ma20": 225.01,
+            "price": 240.51,
+            "ma20": 225.81,
             "status": "MA20上方",
-            "weight": 0.06555053915285868
+            "weight": 0.06670247875017801
           },
           {
             "symbol": "TPR",
@@ -598702,10 +598672,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "TPR",
-            "price": 123.1,
-            "ma20": 129.13,
+            "price": 126.37,
+            "ma20": 128.66,
             "status": "MA20下方",
-            "weight": 0.03988860148245066
+            "weight": 0.03904129389373225
           },
           {
             "symbol": "TRGP",
@@ -598714,10 +598684,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "TRGP",
-            "price": 314.63,
-            "ma20": 293.38,
+            "price": 312.59,
+            "ma20": 294.95,
             "status": "MA20上方",
-            "weight": 0.10662026756254779
+            "weight": 0.1079125106040557
           },
           {
             "symbol": "TGT",
@@ -598726,10 +598696,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "TGT",
-            "price": 173.68,
-            "ma20": 168.9,
+            "price": 171.77,
+            "ma20": 169.4,
             "status": "MA20上方",
-            "weight": 0.13056766614502904
+            "weight": 0.12629514664719316
           },
           {
             "symbol": "TEL",
@@ -598738,10 +598708,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "TEL",
-            "price": 210.82,
-            "ma20": 213.74,
+            "price": 210.02,
+            "ma20": 213.36,
             "status": "MA20下方",
-            "weight": 0.0985148090907349
+            "weight": 0.0976202798315671
           },
           {
             "symbol": "TDY",
@@ -598750,10 +598720,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "TDY",
-            "price": 657.31,
-            "ma20": 642.91,
+            "price": 663.48,
+            "ma20": 643.78,
             "status": "MA20上方",
-            "weight": 0.04851544026170324
+            "weight": 0.048856261943599856
           },
           {
             "symbol": "TER",
@@ -598762,10 +598732,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "TER",
-            "price": 221.44,
-            "ma20": 234.99,
+            "price": 228.66,
+            "ma20": 234.16,
             "status": "MA20下方",
-            "weight": 0.05592605920840894
+            "weight": 0.05556701699087372
           },
           {
             "symbol": "TSLA",
@@ -598774,10 +598744,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "TSLA",
-            "price": 364.7,
-            "ma20": 390.17,
+            "price": 349.02,
+            "ma20": 388.63,
             "status": "MA20下方",
-            "weight": 1.6667626039854173
+            "weight": 1.6434100686231592
           },
           {
             "symbol": "TXN",
@@ -598786,10 +598756,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "TXN",
-            "price": 276.17,
-            "ma20": 287.58,
+            "price": 284.52,
+            "ma20": 286.78,
             "status": "MA20下方",
-            "weight": 0.4026219052581997
+            "weight": 0.40342035343430205
           },
           {
             "symbol": "TPL",
@@ -598798,10 +598768,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "TPL",
-            "price": 268.13,
+            "price": 274.65,
             "ma20": 274.31,
-            "status": "MA20下方",
-            "weight": 0.025754181878647354
+            "status": "MA20上方",
+            "weight": 0.025146531687677973
           },
           {
             "symbol": "TXT",
@@ -598810,10 +598780,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "TXT",
-            "price": 81.82,
-            "ma20": 82.68,
+            "price": 82.34,
+            "ma20": 82.46,
             "status": "MA20下方",
-            "weight": 0.022130588741941307
+            "weight": 0.022301003101967046
           },
           {
             "symbol": "TMO",
@@ -598822,10 +598792,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "TMO",
-            "price": 714.15,
-            "ma20": 695.41,
+            "price": 696.4,
+            "ma20": 694.32,
             "status": "MA20上方",
-            "weight": 0.4212010919829266
+            "weight": 0.4220346022692997
           },
           {
             "symbol": "TJX",
@@ -598834,10 +598804,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "TJX",
-            "price": 136.87,
-            "ma20": 137.96,
+            "price": 137.61,
+            "ma20": 137.99,
             "status": "MA20下方",
-            "weight": 0.2437132087860724
+            "weight": 0.24184486346596354
           },
           {
             "symbol": "TKO",
@@ -598846,10 +598816,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "TKO",
-            "price": 211.05,
-            "ma20": 195.68,
+            "price": 213.28,
+            "ma20": 196.38,
             "status": "MA20上方",
-            "weight": 0.02004005423999551
+            "weight": 0.02001696007228082
           },
           {
             "symbol": "TSCO",
@@ -598858,10 +598828,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "TSCO",
-            "price": 34.97,
-            "ma20": 37.88,
+            "price": 35.09,
+            "ma20": 37.76,
             "status": "MA20下方",
-            "weight": 0.028928585827405335
+            "weight": 0.028938564496401975
           },
           {
             "symbol": "TT",
@@ -598870,10 +598840,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "TT",
-            "price": 408.69,
-            "ma20": 412.5,
-            "status": "MA20下方",
-            "weight": 0.14320913329156745
+            "price": 413.26,
+            "ma20": 412.12,
+            "status": "MA20上方",
+            "weight": 0.1435738619810749
           },
           {
             "symbol": "TDG",
@@ -598882,10 +598852,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "TDG",
-            "price": 1207.92,
-            "ma20": 1187.65,
+            "price": 1277.99,
+            "ma20": 1190.27,
             "status": "MA20上方",
-            "weight": 0.10584120506470036
+            "weight": 0.10657497179738255
           },
           {
             "symbol": "TRV",
@@ -598894,10 +598864,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "TRV",
-            "price": 408.5,
-            "ma20": 401.57,
+            "price": 406.16,
+            "ma20": 401.84,
             "status": "MA20上方",
-            "weight": 0.1368152059443692
+            "weight": 0.13608705368315263
           },
           {
             "symbol": "TRMB",
@@ -598906,10 +598876,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "TRMB",
-            "price": 54.76,
-            "ma20": 54.55,
-            "status": "MA20上方",
-            "weight": 0.020595524798306286
+            "price": 54.46,
+            "ma20": 54.54,
+            "status": "MA20下方",
+            "weight": 0.02047517239210813
           },
           {
             "symbol": "TFC",
@@ -598918,10 +598888,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "TFC",
-            "price": 45.13,
-            "ma20": 47.75,
+            "price": 44.45,
+            "ma20": 47.46,
             "status": "MA20下方",
-            "weight": 0.08959018194357928
+            "weight": 0.08799280785130059
           },
           {
             "symbol": "TWLO",
@@ -598930,10 +598900,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "TWLO",
-            "price": 184.47,
-            "ma20": 192.49,
+            "price": 180.92,
+            "ma20": 190.83,
             "status": "MA20下方",
-            "weight": 0.04474144895938959
+            "weight": 0.0451123564682494
           },
           {
             "symbol": "TYL",
@@ -598942,10 +598912,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "TYL",
-            "price": 423.29,
-            "ma20": 417.55,
+            "price": 422.38,
+            "ma20": 417.58,
             "status": "MA20上方",
-            "weight": 0.026029911848927976
+            "weight": 0.02578622416043469
           },
           {
             "symbol": "TSN",
@@ -598954,10 +598924,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "TSN",
-            "price": 64,
-            "ma20": 62.68,
-            "status": "MA20上方",
-            "weight": 0.029100039736198013
+            "price": 62.61,
+            "ma20": 62.8,
+            "status": "MA20下方",
+            "weight": 0.02896162551031014
           },
           {
             "symbol": "USB",
@@ -598966,10 +598936,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "USB",
-            "price": 56.01,
-            "ma20": 58.43,
+            "price": 55.37,
+            "ma20": 58.16,
             "status": "MA20下方",
-            "weight": 0.14060323440880623
+            "weight": 0.13958430657496368
           },
           {
             "symbol": "UBER",
@@ -598978,10 +598948,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "UBER",
-            "price": 62.38,
-            "ma20": 66.6,
+            "price": 61.57,
+            "ma20": 66.18,
             "status": "MA20下方",
-            "weight": 0.2096359924226998
+            "weight": 0.20380221173973237
           },
           {
             "symbol": "UDR",
@@ -598990,10 +598960,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "UDR",
-            "price": 36.83,
-            "ma20": 36.4,
+            "price": 36.45,
+            "ma20": 36.39,
             "status": "MA20上方",
-            "weight": 0.017236632433069634
+            "weight": 0.01701000438921279
           },
           {
             "symbol": "ULTA",
@@ -599002,10 +598972,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ULTA",
-            "price": 662.44,
-            "ma20": 647.19,
+            "price": 657.96,
+            "ma20": 646.86,
             "status": "MA20上方",
-            "weight": 0.04499913114979729
+            "weight": 0.04530887641285805
           },
           {
             "symbol": "UNP",
@@ -599014,10 +598984,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "UNP",
-            "price": 294,
-            "ma20": 298.38,
+            "price": 293.05,
+            "ma20": 298,
             "status": "MA20下方",
-            "weight": 0.2853985670203153
+            "weight": 0.27905531338594375
           },
           {
             "symbol": "UAL",
@@ -599026,10 +598996,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "UAL",
-            "price": 101.06,
-            "ma20": 107.99,
+            "price": 106.32,
+            "ma20": 107.28,
             "status": "MA20下方",
-            "weight": 0.053356255885393555
+            "weight": 0.05261320190507233
           },
           {
             "symbol": "UPS",
@@ -599038,10 +599008,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "UPS",
-            "price": 114.55,
-            "ma20": 112.68,
+            "price": 113.8,
+            "ma20": 112.82,
             "status": "MA20上方",
-            "weight": 0.13967577905422598
+            "weight": 0.1371889690868511
           },
           {
             "symbol": "URI",
@@ -599050,10 +599020,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "URI",
-            "price": 1127.06,
-            "ma20": 1092.11,
+            "price": 1168.47,
+            "ma20": 1095.28,
             "status": "MA20上方",
-            "weight": 0.11354560176155958
+            "weight": 0.1122078751076447
           },
           {
             "symbol": "UNH",
@@ -599062,10 +599032,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "UNH",
-            "price": 361.58,
-            "ma20": 366.42,
+            "price": 359.68,
+            "ma20": 364.15,
             "status": "MA20下方",
-            "weight": 0.5172333286866986
+            "weight": 0.5190472745170257
           },
           {
             "symbol": "UHS",
@@ -599074,10 +599044,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "UHS",
-            "price": 174.91,
-            "ma20": 185.36,
+            "price": 175.67,
+            "ma20": 184.37,
             "status": "MA20下方",
-            "weight": 0.01499168914776669
+            "weight": 0.01446226367875068
           },
           {
             "symbol": "VLO",
@@ -599086,10 +599056,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "VLO",
-            "price": 346.19,
-            "ma20": 349.18,
+            "price": 347.56,
+            "ma20": 349.03,
             "status": "MA20下方",
-            "weight": 0.16238891002428743
+            "weight": 0.1594328209804371
           },
           {
             "symbol": "VEEV",
@@ -599098,10 +599068,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "VEEV",
-            "price": 279.52,
-            "ma20": 279.97,
+            "price": 276.22,
+            "ma20": 278.51,
             "status": "MA20下方",
-            "weight": 0.06746360381938749
+            "weight": 0.06680875994471126
           },
           {
             "symbol": "VTR",
@@ -599110,10 +599080,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "VTR",
-            "price": 89.63,
-            "ma20": 88.51,
+            "price": 88.79,
+            "ma20": 88.43,
             "status": "MA20上方",
-            "weight": 0.07407009390731116
+            "weight": 0.07353756274200023
           },
           {
             "symbol": "VLTO",
@@ -599122,10 +599092,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "VLTO",
-            "price": 118.42,
-            "ma20": 118.66,
+            "price": 118.31,
+            "ma20": 118.67,
             "status": "MA20下方",
-            "weight": 0.04672570209097267
+            "weight": 0.04617917902469634
           },
           {
             "symbol": "VRSN",
@@ -599134,10 +599104,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "VRSN",
-            "price": 331.19,
-            "ma20": 318.15,
+            "price": 327.25,
+            "ma20": 318.95,
             "status": "MA20上方",
-            "weight": 0.04263386933200826
+            "weight": 0.04305190500819444
           },
           {
             "symbol": "VRSK",
@@ -599146,10 +599116,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "VRSK",
-            "price": 210.9,
-            "ma20": 204.11,
+            "price": 208.55,
+            "ma20": 204.34,
             "status": "MA20上方",
-            "weight": 0.04215359785650129
+            "weight": 0.04369761339762286
           },
           {
             "symbol": "VZ",
@@ -599158,10 +599128,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "VZ",
-            "price": 49.03,
-            "ma20": 47.02,
+            "price": 48.4,
+            "ma20": 47.12,
             "status": "MA20上方",
-            "weight": 0.32501645180467226
+            "weight": 0.32552526171643864
           },
           {
             "symbol": "VRTX",
@@ -599170,10 +599140,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "VRTX",
-            "price": 540,
-            "ma20": 538.24,
+            "price": 541.07,
+            "ma20": 537.9,
             "status": "MA20上方",
-            "weight": 0.22242785773484586
+            "weight": 0.21891619972458312
           },
           {
             "symbol": "VRT",
@@ -599182,10 +599152,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "VRT",
-            "price": 178.85,
-            "ma20": 189.68,
+            "price": 185.03,
+            "ma20": 189.22,
             "status": "MA20下方",
-            "weight": 0.10814029168962204
+            "weight": 0.11013839977258222
           },
           {
             "symbol": "VTRS",
@@ -599194,10 +599164,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "VTRS",
-            "price": 20.21,
-            "ma20": 20.22,
-            "status": "MA20下方",
-            "weight": 0.03784318643018715
+            "price": 20.19,
+            "ma20": 20.19,
+            "status": "MA20上方",
+            "weight": 0.03713023769769101
           },
           {
             "symbol": "VICI",
@@ -599206,10 +599176,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "VICI",
-            "price": 24.27,
-            "ma20": 24.62,
+            "price": 24.32,
+            "ma20": 24.59,
             "status": "MA20下方",
-            "weight": 0.043302639841743436
+            "weight": 0.04274409060515948
           },
           {
             "symbol": "V",
@@ -599218,10 +599188,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "V",
-            "price": 437.47,
-            "ma20": 422.82,
+            "price": 439.72,
+            "ma20": 423.66,
             "status": "MA20上方",
-            "weight": 1.186931293776457
+            "weight": 1.1919305622042564
           },
           {
             "symbol": "VST",
@@ -599230,10 +599200,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "VST",
-            "price": 131.05,
-            "ma20": 127.9,
+            "price": 137.04,
+            "ma20": 128.2,
             "status": "MA20上方",
-            "weight": 0.06551243828423808
+            "weight": 0.06612896136080992
           },
           {
             "symbol": "VMRK",
@@ -599242,10 +599212,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "VMRK",
-            "price": 65.66,
-            "ma20": 64.67,
+            "price": 65.5,
+            "ma20": 64.66,
             "status": "MA20上方",
-            "weight": 0.0759560869040306
+            "weight": 0.07536339345185913
           },
           {
             "symbol": "VMC",
@@ -599254,10 +599224,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "VMC",
-            "price": 278.15,
-            "ma20": 283.32,
-            "status": "MA20下方",
-            "weight": 0.058298339607259664
+            "price": 290.63,
+            "ma20": 283.49,
+            "status": "MA20上方",
+            "weight": 0.057437967075770334
           },
           {
             "symbol": "VYLR",
@@ -599266,10 +599236,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "VYLR",
-            "price": 69.86,
-            "ma20": 70.14,
-            "status": "MA20下方",
-            "weight": 0.07641630529078991
+            "price": 70.62,
+            "ma20": 70.04,
+            "status": "MA20上方",
+            "weight": 0.07437076720102974
           },
           {
             "symbol": "WRB",
@@ -599278,10 +599248,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "WRB",
-            "price": 76.86,
-            "ma20": 77.58,
+            "price": 76.5,
+            "ma20": 77.56,
             "status": "MA20下方",
-            "weight": 0.028082345482253177
+            "weight": 0.027839657051039336
           },
           {
             "symbol": "GWW",
@@ -599290,10 +599260,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "GWW",
-            "price": 1460.38,
-            "ma20": 1447.72,
+            "price": 1462.24,
+            "ma20": 1447.19,
             "status": "MA20上方",
-            "weight": 0.10222362785461861
+            "weight": 0.10121579269568245
           },
           {
             "symbol": "WAB",
@@ -599302,10 +599272,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "WAB",
-            "price": 293.82,
-            "ma20": 292.83,
+            "price": 293.2,
+            "ma20": 292.32,
             "status": "MA20上方",
-            "weight": 0.07949345175912163
+            "weight": 0.07917547931615544
           },
           {
             "symbol": "WMT",
@@ -599314,10 +599284,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "WMT",
-            "price": 126.31,
-            "ma20": 127.93,
+            "price": 126.22,
+            "ma20": 127.96,
             "status": "MA20下方",
-            "weight": 0.899907423913142
+            "weight": 0.899821712293517
           },
           {
             "symbol": "DIS",
@@ -599326,10 +599296,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "DIS",
-            "price": 133.07,
-            "ma20": 124.24,
+            "price": 133.17,
+            "ma20": 124.94,
             "status": "MA20上方",
-            "weight": 0.3685847950723225
+            "weight": 0.3671874899734719
           },
           {
             "symbol": "WM",
@@ -599338,10 +599308,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "WM",
-            "price": 243.54,
-            "ma20": 242.87,
+            "price": 244.16,
+            "ma20": 243.21,
             "status": "MA20上方",
-            "weight": 0.14602859756949146
+            "weight": 0.1448101328571079
           },
           {
             "symbol": "WAT",
@@ -599350,10 +599320,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "WAT",
-            "price": 480.19,
-            "ma20": 465.98,
+            "price": 475.31,
+            "ma20": 465.97,
             "status": "MA20上方",
-            "weight": 0.07612252754063636
+            "weight": 0.07552883116033068
           },
           {
             "symbol": "WEC",
@@ -599362,10 +599332,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "WEC",
-            "price": 118.64,
-            "ma20": 117.91,
+            "price": 118.09,
+            "ma20": 117.96,
             "status": "MA20上方",
-            "weight": 0.06258067670932704
+            "weight": 0.06197998416289879
           },
           {
             "symbol": "WFC",
@@ -599374,10 +599344,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "WFC",
-            "price": 79.4,
-            "ma20": 82.05,
+            "price": 79.37,
+            "ma20": 81.74,
             "status": "MA20下方",
-            "weight": 0.3879630973836445
+            "weight": 0.38393880994580193
           },
           {
             "symbol": "WELL",
@@ -599386,10 +599356,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "WELL",
-            "price": 254.4,
-            "ma20": 246.69,
+            "price": 252.41,
+            "ma20": 246.93,
             "status": "MA20上方",
-            "weight": 0.294798452370791
+            "weight": 0.29329097753672734
           },
           {
             "symbol": "WST",
@@ -599398,10 +599368,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "WST",
-            "price": 359.82,
-            "ma20": 388.72,
+            "price": 360.39,
+            "ma20": 386.11,
             "status": "MA20下方",
-            "weight": 0.04206937488376103
+            "weight": 0.04030463639478784
           },
           {
             "symbol": "WDC",
@@ -599410,10 +599380,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "WDC",
-            "price": 298.52,
-            "ma20": 299.01,
-            "status": "MA20下方",
-            "weight": 0.17315741868179238
+            "price": 315.12,
+            "ma20": 300.31,
+            "status": "MA20上方",
+            "weight": 0.17215447943551115
           },
           {
             "symbol": "WY",
@@ -599422,10 +599392,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "WY",
-            "price": 20.12,
+            "price": 20.64,
             "ma20": 20.37,
-            "status": "MA20下方",
-            "weight": 0.02358744563946037
+            "status": "MA20上方",
+            "weight": 0.023096106755409174
           },
           {
             "symbol": "WSM",
@@ -599434,10 +599404,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "WSM",
-            "price": 187.8,
-            "ma20": 221.72,
+            "price": 189.4,
+            "ma20": 218.11,
             "status": "MA20下方",
-            "weight": 0.0358569279897293
+            "weight": 0.03546382877963197
           },
           {
             "symbol": "WMB",
@@ -599446,10 +599416,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "WMB",
-            "price": 73.53,
-            "ma20": 68.8,
+            "price": 73.34,
+            "ma20": 69.1,
             "status": "MA20上方",
-            "weight": 0.14283213522311103
+            "weight": 0.14399196818975762
           },
           {
             "symbol": "WTW",
@@ -599458,10 +599428,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "WTW",
-            "price": 360.07,
-            "ma20": 343.75,
+            "price": 355.59,
+            "ma20": 344.89,
             "status": "MA20上方",
-            "weight": 0.053244961242843926
+            "weight": 0.05349653900303262
           },
           {
             "symbol": "WDAY",
@@ -599470,10 +599440,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "WDAY",
-            "price": 176.4,
-            "ma20": 180.28,
+            "price": 172.24,
+            "ma20": 179.45,
             "status": "MA20下方",
-            "weight": 0.0551229330040643
+            "weight": 0.05653056631112327
           },
           {
             "symbol": "WYNN",
@@ -599482,10 +599452,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "WYNN",
-            "price": 84.2,
-            "ma20": 83.94,
+            "price": 84.64,
+            "ma20": 83.81,
             "status": "MA20上方",
-            "weight": 0.009575349877017917
+            "weight": 0.009629477285823732
           },
           {
             "symbol": "XEL",
@@ -599494,10 +599464,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "XEL",
-            "price": 79.78,
-            "ma20": 80.92,
+            "price": 79.29,
+            "ma20": 80.88,
             "status": "MA20下方",
-            "weight": 0.08140852173452522
+            "weight": 0.07988936809452972
           },
           {
             "symbol": "XYL",
@@ -599506,10 +599476,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "XYL",
-            "price": 99.23,
-            "ma20": 96.54,
+            "price": 99.17,
+            "ma20": 96.65,
             "status": "MA20上方",
-            "weight": 0.0371724106115772
+            "weight": 0.03705904935040931
           },
           {
             "symbol": "YUM",
@@ -599518,10 +599488,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "YUM",
-            "price": 168.54,
-            "ma20": 163.74,
+            "price": 169.14,
+            "ma20": 164.18,
             "status": "MA20上方",
-            "weight": 0.073362219874518
+            "weight": 0.07357165293647314
           },
           {
             "symbol": "ZBRA",
@@ -599530,10 +599500,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ZBRA",
-            "price": 325.84,
-            "ma20": 322.22,
+            "price": 323.63,
+            "ma20": 322.34,
             "status": "MA20上方",
-            "weight": 0.024565033715909842
+            "weight": 0.024448685353761546
           },
           {
             "symbol": "ZBH",
@@ -599542,10 +599512,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ZBH",
-            "price": 107.32,
-            "ma20": 105.95,
+            "price": 107.11,
+            "ma20": 105.94,
             "status": "MA20上方",
-            "weight": 0.033460583884381355
+            "weight": 0.03273962118013352
           },
           {
             "symbol": "ZTS",
@@ -599554,10 +599524,10 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "source_field",
             "sectorMarket": "sp500",
             "sourceSymbol": "ZTS",
-            "price": 83.98,
-            "ma20": 81.87,
+            "price": 83.38,
+            "ma20": 81.92,
             "status": "MA20上方",
-            "weight": 0.05533549574478973
+            "weight": 0.055507860476935414
           }
         ],
         "missingSamples": [],
@@ -599569,23 +599539,18 @@ window.MARKET_SNAPSHOT = {
         "sourceUrl": "https://yfiua.github.io/index-constituents/constituents-csi300.csv",
         "weightSourceUrl": "https://stock.finance.sina.com.cn/fundInfo/view/FundInfo_CGMX.php?symbol=510300",
         "benchmarkCode": "CSI300",
-        "generatedAt": "2026-12-09T10:36:43.477Z",
+        "generatedAt": "2026-12-10T02:42:14.589Z",
         "coverage": {
           "total": 300,
           "effective": 299,
-          "aboveMa20": 153,
+          "aboveMa20": 170,
           "missing": 1,
           "weightCovered": 280,
           "weightMissing": 19,
           "effectiveWeight": 99.945,
-          "aboveWeight": 43.0803
+          "aboveWeight": 48.9439
         },
         "series": [
-          {
-            "value": 58.7,
-            "aboveWeight": 58.6469,
-            "effectiveWeight": 99.945
-          },
           {
             "value": 50.7,
             "aboveWeight": 50.6601,
@@ -600780,6 +600745,11 @@ window.MARKET_SNAPSHOT = {
             "value": 43,
             "aboveWeight": 43.0143,
             "effectiveWeight": 99.945
+          },
+          {
+            "value": 48.7,
+            "aboveWeight": 48.6689,
+            "effectiveWeight": 99.945
           }
         ],
         "benchmarkSeries": [],
@@ -600788,96 +600758,96 @@ window.MARKET_SNAPSHOT = {
             "sector": "电子",
             "total": 34,
             "effective": 34,
-            "aboveMa20": 17,
+            "aboveMa20": 19,
             "missing": 0,
             "weightCovered": 33,
             "weightMissing": 1,
             "effectiveWeight": 21.3421,
-            "aboveWeight": 8.2618,
+            "aboveWeight": 11.1001,
             "sourceCounts": {
               "source_field": 0,
               "manual_map": 33,
               "rule_infer": 1,
               "unknown": 0
             },
-            "breadth": 50,
-            "weightedBreadth": 38.7
+            "breadth": 55.9,
+            "weightedBreadth": 52
           },
           {
             "sector": "非银金融",
             "total": 29,
             "effective": 28,
-            "aboveMa20": 10,
+            "aboveMa20": 16,
             "missing": 1,
             "weightCovered": 27,
             "weightMissing": 1,
             "effectiveWeight": 8.3828,
-            "aboveWeight": 3.4433,
+            "aboveWeight": 6.2266,
             "sourceCounts": {
               "source_field": 0,
               "manual_map": 13,
               "rule_infer": 16,
               "unknown": 0
             },
-            "breadth": 35.7,
-            "weightedBreadth": 41.1
+            "breadth": 57.1,
+            "weightedBreadth": 74.3
           },
           {
             "sector": "银行",
             "total": 24,
             "effective": 24,
-            "aboveMa20": 9,
+            "aboveMa20": 6,
             "missing": 0,
             "weightCovered": 24,
             "weightMissing": 0,
             "effectiveWeight": 9.89,
-            "aboveWeight": 2.2992,
+            "aboveWeight": 1.3091,
             "sourceCounts": {
               "source_field": 0,
               "manual_map": 2,
               "rule_infer": 22,
               "unknown": 0
             },
-            "breadth": 37.5,
-            "weightedBreadth": 23.2
+            "breadth": 25,
+            "weightedBreadth": 13.2
           },
           {
             "sector": "交通运输",
             "total": 17,
             "effective": 17,
-            "aboveMa20": 10,
+            "aboveMa20": 11,
             "missing": 0,
             "weightCovered": 15,
             "weightMissing": 2,
             "effectiveWeight": 2.2882,
-            "aboveWeight": 1.2761,
+            "aboveWeight": 1.1991,
             "sourceCounts": {
               "source_field": 0,
               "manual_map": 16,
               "rule_infer": 1,
               "unknown": 0
             },
-            "breadth": 58.8,
-            "weightedBreadth": 55.8
+            "breadth": 64.7,
+            "weightedBreadth": 52.4
           },
           {
             "sector": "医药生物",
             "total": 16,
             "effective": 16,
-            "aboveMa20": 7,
+            "aboveMa20": 12,
             "missing": 0,
             "weightCovered": 12,
             "weightMissing": 4,
             "effectiveWeight": 2.0242,
-            "aboveWeight": 1.6612,
+            "aboveWeight": 1.9362,
             "sourceCounts": {
               "source_field": 0,
               "manual_map": 6,
               "rule_infer": 10,
               "unknown": 0
             },
-            "breadth": 43.8,
-            "weightedBreadth": 82.1
+            "breadth": 75,
+            "weightedBreadth": 95.7
           },
           {
             "sector": "电力设备",
@@ -600888,7 +600858,7 @@ window.MARKET_SNAPSHOT = {
             "weightCovered": 15,
             "weightMissing": 1,
             "effectiveWeight": 7.5688,
-            "aboveWeight": 0.6161,
+            "aboveWeight": 1.0121,
             "sourceCounts": {
               "source_field": 0,
               "manual_map": 16,
@@ -600896,26 +600866,26 @@ window.MARKET_SNAPSHOT = {
               "unknown": 0
             },
             "breadth": 25,
-            "weightedBreadth": 8.1
+            "weightedBreadth": 13.4
           },
           {
             "sector": "计算机",
             "total": 14,
             "effective": 14,
-            "aboveMa20": 13,
+            "aboveMa20": 12,
             "missing": 0,
             "weightCovered": 14,
             "weightMissing": 0,
             "effectiveWeight": 3.0253,
-            "aboveWeight": 2.7283,
+            "aboveWeight": 2.5303,
             "sourceCounts": {
               "source_field": 0,
               "manual_map": 13,
               "rule_infer": 1,
               "unknown": 0
             },
-            "breadth": 92.9,
-            "weightedBreadth": 90.2
+            "breadth": 85.7,
+            "weightedBreadth": 83.6
           },
           {
             "sector": "公用事业",
@@ -600940,58 +600910,58 @@ window.MARKET_SNAPSHOT = {
             "sector": "汽车",
             "total": 13,
             "effective": 13,
-            "aboveMa20": 2,
+            "aboveMa20": 3,
             "missing": 0,
             "weightCovered": 13,
             "weightMissing": 0,
             "effectiveWeight": 2.8713,
-            "aboveWeight": 0.242,
+            "aboveWeight": 0.429,
             "sourceCounts": {
               "source_field": 0,
               "manual_map": 10,
               "rule_infer": 3,
               "unknown": 0
             },
-            "breadth": 15.4,
-            "weightedBreadth": 8.4
+            "breadth": 23.1,
+            "weightedBreadth": 14.9
           },
           {
             "sector": "食品饮料",
             "total": 13,
             "effective": 13,
-            "aboveMa20": 12,
+            "aboveMa20": 13,
             "missing": 0,
             "weightCovered": 13,
             "weightMissing": 0,
             "effectiveWeight": 5.0605,
-            "aboveWeight": 5.0055,
+            "aboveWeight": 5.0605,
             "sourceCounts": {
               "source_field": 0,
               "manual_map": 10,
               "rule_infer": 3,
               "unknown": 0
             },
-            "breadth": 92.3,
-            "weightedBreadth": 98.9
+            "breadth": 100,
+            "weightedBreadth": 100
           },
           {
             "sector": "国防军工",
             "total": 11,
             "effective": 11,
-            "aboveMa20": 3,
+            "aboveMa20": 5,
             "missing": 0,
             "weightCovered": 11,
             "weightMissing": 0,
             "effectiveWeight": 1.9362,
-            "aboveWeight": 0.9241,
+            "aboveWeight": 1.1001,
             "sourceCounts": {
               "source_field": 0,
               "manual_map": 9,
               "rule_infer": 2,
               "unknown": 0
             },
-            "breadth": 27.3,
-            "weightedBreadth": 47.7
+            "breadth": 45.5,
+            "weightedBreadth": 56.8
           },
           {
             "sector": "建筑装饰",
@@ -601021,7 +600991,7 @@ window.MARKET_SNAPSHOT = {
             "weightCovered": 7,
             "weightMissing": 1,
             "effectiveWeight": 1.4081,
-            "aboveWeight": 1.0891,
+            "aboveWeight": 0.9791,
             "sourceCounts": {
               "source_field": 0,
               "manual_map": 7,
@@ -601029,18 +600999,37 @@ window.MARKET_SNAPSHOT = {
               "unknown": 0
             },
             "breadth": 75,
-            "weightedBreadth": 77.3
+            "weightedBreadth": 69.5
           },
           {
             "sector": "机械设备",
             "total": 8,
             "effective": 8,
-            "aboveMa20": 5,
+            "aboveMa20": 6,
             "missing": 0,
             "weightCovered": 7,
             "weightMissing": 1,
             "effectiveWeight": 1.7382,
-            "aboveWeight": 1.1001,
+            "aboveWeight": 1.4411,
+            "sourceCounts": {
+              "source_field": 0,
+              "manual_map": 7,
+              "rule_infer": 1,
+              "unknown": 0
+            },
+            "breadth": 75,
+            "weightedBreadth": 82.9
+          },
+          {
+            "sector": "通信",
+            "total": 8,
+            "effective": 8,
+            "aboveMa20": 5,
+            "missing": 0,
+            "weightCovered": 8,
+            "weightMissing": 0,
+            "effectiveWeight": 10.6821,
+            "aboveWeight": 2.0242,
             "sourceCounts": {
               "source_field": 0,
               "manual_map": 7,
@@ -601048,83 +601037,64 @@ window.MARKET_SNAPSHOT = {
               "unknown": 0
             },
             "breadth": 62.5,
-            "weightedBreadth": 63.3
-          },
-          {
-            "sector": "通信",
-            "total": 8,
-            "effective": 8,
-            "aboveMa20": 4,
-            "missing": 0,
-            "weightCovered": 8,
-            "weightMissing": 0,
-            "effectiveWeight": 10.6821,
-            "aboveWeight": 1.3971,
-            "sourceCounts": {
-              "source_field": 0,
-              "manual_map": 7,
-              "rule_infer": 1,
-              "unknown": 0
-            },
-            "breadth": 50,
-            "weightedBreadth": 13.1
+            "weightedBreadth": 18.9
           },
           {
             "sector": "石油石化",
             "total": 7,
             "effective": 7,
-            "aboveMa20": 3,
+            "aboveMa20": 2,
             "missing": 0,
             "weightCovered": 6,
             "weightMissing": 1,
             "effectiveWeight": 1.2761,
-            "aboveWeight": 0.6601,
+            "aboveWeight": 0.143,
             "sourceCounts": {
               "source_field": 0,
               "manual_map": 5,
               "rule_infer": 2,
               "unknown": 0
             },
-            "breadth": 42.9,
-            "weightedBreadth": 51.7
+            "breadth": 28.6,
+            "weightedBreadth": 11.2
           },
           {
             "sector": "家用电器",
             "total": 5,
             "effective": 5,
-            "aboveMa20": 3,
+            "aboveMa20": 4,
             "missing": 0,
             "weightCovered": 4,
             "weightMissing": 1,
             "effectiveWeight": 2.6513,
-            "aboveWeight": 0.6491,
+            "aboveWeight": 2.0242,
             "sourceCounts": {
               "source_field": 0,
               "manual_map": 5,
               "rule_infer": 0,
               "unknown": 0
             },
-            "breadth": 60,
-            "weightedBreadth": 24.5
+            "breadth": 80,
+            "weightedBreadth": 76.3
           },
           {
             "sector": "有色金属",
             "total": 5,
             "effective": 5,
-            "aboveMa20": 2,
+            "aboveMa20": 3,
             "missing": 0,
             "weightCovered": 5,
             "weightMissing": 0,
             "effectiveWeight": 0.9571,
-            "aboveWeight": 0.264,
+            "aboveWeight": 0.451,
             "sourceCounts": {
               "source_field": 0,
               "manual_map": 2,
               "rule_infer": 3,
               "unknown": 0
             },
-            "breadth": 40,
-            "weightedBreadth": 27.6
+            "breadth": 60,
+            "weightedBreadth": 47.1
           },
           {
             "sector": "煤炭",
@@ -601154,7 +601124,7 @@ window.MARKET_SNAPSHOT = {
             "weightCovered": 3,
             "weightMissing": 1,
             "effectiveWeight": 0.7481,
-            "aboveWeight": 0.385,
+            "aboveWeight": 0.143,
             "sourceCounts": {
               "source_field": 0,
               "manual_map": 4,
@@ -601162,7 +601132,7 @@ window.MARKET_SNAPSHOT = {
               "unknown": 0
             },
             "breadth": 50,
-            "weightedBreadth": 51.5
+            "weightedBreadth": 19.1
           },
           {
             "sector": "传媒",
@@ -601187,20 +601157,20 @@ window.MARKET_SNAPSHOT = {
             "sector": "建筑材料",
             "total": 3,
             "effective": 3,
-            "aboveMa20": 2,
+            "aboveMa20": 3,
             "missing": 0,
             "weightCovered": 2,
             "weightMissing": 1,
             "effectiveWeight": 0.8031,
-            "aboveWeight": 0.6491,
+            "aboveWeight": 0.8031,
             "sourceCounts": {
               "source_field": 0,
               "manual_map": 3,
               "rule_infer": 0,
               "unknown": 0
             },
-            "breadth": 66.7,
-            "weightedBreadth": 80.8
+            "breadth": 100,
+            "weightedBreadth": 100
           },
           {
             "sector": "房地产",
@@ -601282,20 +601252,20 @@ window.MARKET_SNAPSHOT = {
             "sector": "美容护理",
             "total": 1,
             "effective": 1,
-            "aboveMa20": 0,
+            "aboveMa20": 1,
             "missing": 0,
             "weightCovered": 1,
             "weightMissing": 0,
             "effectiveWeight": 0.055,
-            "aboveWeight": 0,
+            "aboveWeight": 0.055,
             "sourceCounts": {
               "source_field": 0,
               "manual_map": 1,
               "rule_infer": 0,
               "unknown": 0
             },
-            "breadth": 0,
-            "weightedBreadth": 0
+            "breadth": 100,
+            "weightedBreadth": 100
           },
           {
             "sector": "轻工制造",
@@ -601339,20 +601309,20 @@ window.MARKET_SNAPSHOT = {
             "sector": "未分类",
             "total": 26,
             "effective": 26,
-            "aboveMa20": 17,
+            "aboveMa20": 15,
             "missing": 0,
             "weightCovered": 25,
             "weightMissing": 1,
             "effectiveWeight": 9.4829,
-            "aboveWeight": 7.8328,
+            "aboveWeight": 6.3806,
             "sourceCounts": {
               "source_field": 0,
               "manual_map": 0,
               "rule_infer": 0,
               "unknown": 26
             },
-            "breadth": 65.4,
-            "weightedBreadth": 82.6
+            "breadth": 57.7,
+            "weightedBreadth": 67.3
           }
         ],
         "divergence": {
@@ -601368,8 +601338,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "000001.SZ",
-            "price": 12.08,
-            "ma20": 12.19,
+            "price": 12.05,
+            "ma20": 12.2,
             "status": "MA20下方",
             "weight": 0.3630363036303629
           },
@@ -601380,7 +601350,7 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "000002.SZ",
-            "price": 3.06,
+            "price": 3.19,
             "ma20": 2.95,
             "status": "MA20上方",
             "weight": 0.07700770077007697
@@ -601392,8 +601362,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "000063.SZ",
-            "price": 27.35,
-            "ma20": 27.24,
+            "price": 27.37,
+            "ma20": 27.21,
             "status": "MA20上方",
             "weight": 0.44004400440043984
           },
@@ -601404,8 +601374,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "000100.SZ",
-            "price": 4.89,
-            "ma20": 4.82,
+            "price": 4.93,
+            "ma20": 4.84,
             "status": "MA20上方",
             "weight": 0.4510451045104508
           },
@@ -601416,7 +601386,7 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "000157.SZ",
-            "price": 6.02,
+            "price": 6.06,
             "ma20": 5.97,
             "status": "MA20上方",
             "weight": 0.13201320132013192
@@ -601428,8 +601398,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "000166.SZ",
-            "price": 4.31,
-            "ma20": 4.32,
+            "price": 4.32,
+            "ma20": 4.33,
             "status": "MA20下方",
             "weight": 0.15401540154015395
           },
@@ -601440,8 +601410,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "000301.SZ",
-            "price": 9.18,
-            "ma20": 9.49,
+            "price": 9.19,
+            "ma20": 9.46,
             "status": "MA20下方",
             "weight": 0.11001100110010996
           },
@@ -601452,9 +601422,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "000333.SZ",
-            "price": 92.6,
-            "ma20": 92.92,
-            "status": "MA20下方",
+            "price": 93.36,
+            "ma20": 93.18,
+            "status": "MA20上方",
             "weight": 1.3751375137513744
           },
           {
@@ -601464,8 +601434,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "000338.SZ",
-            "price": 18.63,
-            "ma20": 18.96,
+            "price": 18.79,
+            "ma20": 18.91,
             "status": "MA20下方",
             "weight": 0.5500550055005498
           },
@@ -601476,8 +601446,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "unknown",
             "sectorMarket": "csi300",
             "sourceSymbol": "000408.SZ",
-            "price": 62.2,
-            "ma20": 62.28,
+            "price": 62.14,
+            "ma20": 62.16,
             "status": "MA20下方",
             "weight": 0.2090209020902089
           },
@@ -601488,8 +601458,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "000425.SZ",
-            "price": 6.17,
-            "ma20": 6.37,
+            "price": 6.29,
+            "ma20": 6.36,
             "status": "MA20下方",
             "weight": 0.2530253025302529
           },
@@ -601500,8 +601470,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "unknown",
             "sectorMarket": "csi300",
             "sourceSymbol": "000538.SZ",
-            "price": 57.49,
-            "ma20": 55.77,
+            "price": 57.89,
+            "ma20": 55.93,
             "status": "MA20上方",
             "weight": 0.16501650165016493
           },
@@ -601512,8 +601482,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "000568.SZ",
-            "price": 88.25,
-            "ma20": 81.39,
+            "price": 92.71,
+            "ma20": 82.19,
             "status": "MA20上方",
             "weight": 0.22002200220021992
           },
@@ -601524,8 +601494,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "000596.SZ",
-            "price": 114.21,
-            "ma20": 108.73,
+            "price": 121.34,
+            "ma20": 109.51,
             "status": "MA20上方",
             "weight": 0.05500550055005498
           },
@@ -601536,8 +601506,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "000617.SZ",
-            "price": 6.23,
-            "ma20": 6.13,
+            "price": 6.31,
+            "ma20": 6.14,
             "status": "MA20上方",
             "weight": 0.06600660066006596
           },
@@ -601548,8 +601518,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "000625.SZ",
-            "price": 6.38,
-            "ma20": 6.6,
+            "price": 6.42,
+            "ma20": 6.58,
             "status": "MA20下方",
             "weight": 0.13201320132013192
           },
@@ -601561,8 +601531,8 @@ window.MARKET_SNAPSHOT = {
             "sectorMarket": "csi300",
             "sourceSymbol": "000630.SZ",
             "price": 4.43,
-            "ma20": 4.44,
-            "status": "MA20下方",
+            "ma20": 4.42,
+            "status": "MA20上方",
             "weight": 0.18701870187018693
           },
           {
@@ -601572,8 +601542,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "000651.SZ",
-            "price": 38.98,
-            "ma20": 40.31,
+            "price": 39.19,
+            "ma20": 40.33,
             "status": "MA20下方",
             "weight": 0.6270627062706267
           },
@@ -601584,9 +601554,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "000661.SZ",
-            "price": 70.73,
-            "ma20": 70.95,
-            "status": "MA20下方",
+            "price": 72.97,
+            "ma20": 71.04,
+            "status": "MA20上方",
             "weight": null
           },
           {
@@ -601596,7 +601566,7 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "000708.SZ",
-            "price": 12.4,
+            "price": 12.23,
             "ma20": 12.68,
             "status": "MA20下方",
             "weight": 0.04400440044004398
@@ -601608,7 +601578,7 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "000725.SZ",
-            "price": 4.35,
+            "price": 4.36,
             "ma20": 4.43,
             "status": "MA20下方",
             "weight": 1.1771177117711766
@@ -601620,8 +601590,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "000768.SZ",
-            "price": 19.54,
-            "ma20": 20.44,
+            "price": 19.67,
+            "ma20": 20.26,
             "status": "MA20下方",
             "weight": 0.11001100110010996
           },
@@ -601632,8 +601602,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "000776.SZ",
-            "price": 19.14,
-            "ma20": 18.82,
+            "price": 19.46,
+            "ma20": 18.86,
             "status": "MA20上方",
             "weight": 0.2530253025302529
           },
@@ -601644,8 +601614,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "000786.SZ",
-            "price": 16.45,
-            "ma20": 15.7,
+            "price": 16.9,
+            "ma20": 15.74,
             "status": "MA20上方",
             "weight": null
           },
@@ -601656,8 +601626,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "unknown",
             "sectorMarket": "csi300",
             "sourceSymbol": "000792.SZ",
-            "price": 23.76,
-            "ma20": 22.25,
+            "price": 23.8,
+            "ma20": 22.36,
             "status": "MA20上方",
             "weight": 0.3630363036303629
           },
@@ -601668,8 +601638,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "unknown",
             "sectorMarket": "csi300",
             "sourceSymbol": "000807.SZ",
-            "price": 20.66,
-            "ma20": 21.32,
+            "price": 20.21,
+            "ma20": 21.17,
             "status": "MA20下方",
             "weight": 0.17601760176017592
           },
@@ -601680,8 +601650,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "000858.SZ",
-            "price": 77,
-            "ma20": 73.47,
+            "price": 79.19,
+            "ma20": 73.8,
             "status": "MA20上方",
             "weight": 0.5390539053905388
           },
@@ -601692,9 +601662,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "000876.SZ",
-            "price": 6.83,
+            "price": 6.89,
             "ma20": 6.84,
-            "status": "MA20下方",
+            "status": "MA20上方",
             "weight": null
           },
           {
@@ -601704,8 +601674,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "000895.SZ",
-            "price": 27.04,
-            "ma20": 25.83,
+            "price": 27.47,
+            "ma20": 25.98,
             "status": "MA20上方",
             "weight": 0.08800880088008796
           },
@@ -601716,8 +601686,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "000938.SZ",
-            "price": 26.04,
-            "ma20": 24.37,
+            "price": 25.86,
+            "ma20": 24.4,
             "status": "MA20上方",
             "weight": 0.24202420242024192
           },
@@ -601728,9 +601698,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "000963.SZ",
-            "price": 24.12,
-            "ma20": 24.67,
-            "status": "MA20下方",
+            "price": 24.68,
+            "ma20": 24.59,
+            "status": "MA20上方",
             "weight": 0.09900990099009895
           },
           {
@@ -601740,8 +601710,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "000975.SZ",
-            "price": 25.63,
-            "ma20": 22.63,
+            "price": 25.37,
+            "ma20": 22.78,
             "status": "MA20上方",
             "weight": 0.11001100110010996
           },
@@ -601752,8 +601722,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "000977.SZ",
-            "price": 49.05,
-            "ma20": 48.3,
+            "price": 48.65,
+            "ma20": 47.93,
             "status": "MA20上方",
             "weight": 0.26402640264026384
           },
@@ -601764,7 +601734,7 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "000983.SZ",
-            "price": 6.17,
+            "price": 6.12,
             "ma20": 6.21,
             "status": "MA20下方",
             "weight": null
@@ -601776,8 +601746,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "000999.SZ",
-            "price": 26.68,
-            "ma20": 25.97,
+            "price": 27.03,
+            "ma20": 26.07,
             "status": "MA20上方",
             "weight": 0.05500550055005498
           },
@@ -601788,8 +601758,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "001391.SZ",
-            "price": 3.68,
-            "ma20": 3.82,
+            "price": 3.72,
+            "ma20": 3.81,
             "status": "MA20下方",
             "weight": 0.02200220022002199
           },
@@ -601800,8 +601770,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "001965.SZ",
-            "price": 10.79,
-            "ma20": 10.73,
+            "price": 10.78,
+            "ma20": 10.76,
             "status": "MA20上方",
             "weight": 0.06600660066006596
           },
@@ -601812,8 +601782,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "001979.SZ",
-            "price": 7.53,
-            "ma20": 7.41,
+            "price": 7.76,
+            "ma20": 7.43,
             "status": "MA20上方",
             "weight": 0.08800880088008796
           },
@@ -601824,9 +601794,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "002001.SZ",
-            "price": 25.3,
-            "ma20": 25.19,
-            "status": "MA20上方",
+            "price": 25.16,
+            "ma20": 25.17,
+            "status": "MA20下方",
             "weight": 0.16501650165016493
           },
           {
@@ -601836,8 +601806,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "002027.SZ",
-            "price": 5.5,
-            "ma20": 5.43,
+            "price": 5.62,
+            "ma20": 5.45,
             "status": "MA20上方",
             "weight": 0.18701870187018693
           },
@@ -601848,8 +601818,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "002028.SZ",
-            "price": 102,
-            "ma20": 107.98,
+            "price": 102.71,
+            "ma20": 107.46,
             "status": "MA20下方",
             "weight": 0.4070407040704068
           },
@@ -601860,8 +601830,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "002049.SZ",
-            "price": 53,
-            "ma20": 50.36,
+            "price": 53.27,
+            "ma20": 50.44,
             "status": "MA20上方",
             "weight": 0.2310231023102309
           },
@@ -601872,8 +601842,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "002050.SZ",
-            "price": 33.59,
-            "ma20": 33.41,
+            "price": 33.35,
+            "ma20": 33.34,
             "status": "MA20上方",
             "weight": 0.3630363036303629
           },
@@ -601884,8 +601854,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "002074.SZ",
-            "price": 21.21,
-            "ma20": 21.97,
+            "price": 21.46,
+            "ma20": 21.85,
             "status": "MA20下方",
             "weight": 0.11001100110010996
           },
@@ -601896,8 +601866,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "002142.SZ",
-            "price": 35.22,
-            "ma20": 34.94,
+            "price": 35.24,
+            "ma20": 35.03,
             "status": "MA20上方",
             "weight": 0.37403740374037386
           },
@@ -601908,8 +601878,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "002179.SZ",
-            "price": 35.24,
-            "ma20": 34.55,
+            "price": 35.29,
+            "ma20": 34.63,
             "status": "MA20上方",
             "weight": 0.22002200220021992
           },
@@ -601920,8 +601890,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "002230.SZ",
-            "price": 35.91,
-            "ma20": 36.04,
+            "price": 35.97,
+            "ma20": 35.98,
             "status": "MA20下方",
             "weight": 0.2970297029702969
           },
@@ -601932,8 +601902,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "002236.SZ",
-            "price": 14.98,
-            "ma20": 14.39,
+            "price": 14.97,
+            "ma20": 14.44,
             "status": "MA20上方",
             "weight": 0.12101210121012096
           },
@@ -601944,8 +601914,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "002241.SZ",
-            "price": 21.41,
-            "ma20": 22.54,
+            "price": 21.44,
+            "ma20": 22.38,
             "status": "MA20下方",
             "weight": 0.2090209020902089
           },
@@ -601956,8 +601926,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "002252.SZ",
-            "price": 4.57,
-            "ma20": 4.61,
+            "price": 4.6,
+            "ma20": 4.6,
             "status": "MA20下方",
             "weight": null
           },
@@ -601968,8 +601938,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "002304.SZ",
-            "price": 37.34,
-            "ma20": 35.42,
+            "price": 38.94,
+            "ma20": 35.57,
             "status": "MA20上方",
             "weight": 0.08800880088008796
           },
@@ -601980,8 +601950,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "002311.SZ",
-            "price": 50.29,
-            "ma20": 49.09,
+            "price": 50.52,
+            "ma20": 49.23,
             "status": "MA20上方",
             "weight": 0.14301430143014293
           },
@@ -601992,8 +601962,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "002352.SZ",
-            "price": 33.1,
-            "ma20": 33,
+            "price": 33.51,
+            "ma20": 33.04,
             "status": "MA20上方",
             "weight": 0.2750275027502749
           },
@@ -602004,8 +601974,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "002371.SZ",
-            "price": 530.98,
-            "ma20": 548.69,
+            "price": 545.99,
+            "ma20": 548.05,
             "status": "MA20下方",
             "weight": 1.2981298129812973
           },
@@ -602016,8 +601986,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "002384.SZ",
-            "price": 73.33,
-            "ma20": 77.95,
+            "price": 74.15,
+            "ma20": 76.97,
             "status": "MA20下方",
             "weight": 1.2651265126512645
           },
@@ -602028,8 +601998,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "002415.SZ",
-            "price": 35.4,
-            "ma20": 34.61,
+            "price": 35.35,
+            "ma20": 34.69,
             "status": "MA20上方",
             "weight": 0.47304730473047274
           },
@@ -602040,8 +602010,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "002422.SZ",
-            "price": 44.95,
-            "ma20": 43.55,
+            "price": 46.58,
+            "ma20": 43.7,
             "status": "MA20上方",
             "weight": 0.15401540154015395
           },
@@ -602052,8 +602022,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "002459.SZ",
-            "price": 5.03,
-            "ma20": 5.49,
+            "price": 5.19,
+            "ma20": 5.43,
             "status": "MA20下方",
             "weight": null
           },
@@ -602064,8 +602034,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "002460.SZ",
-            "price": 33.1,
-            "ma20": 33.94,
+            "price": 33.27,
+            "ma20": 33.78,
             "status": "MA20下方",
             "weight": 0.2750275027502749
           },
@@ -602076,8 +602046,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "002463.SZ",
-            "price": 78.73,
-            "ma20": 83.61,
+            "price": 79,
+            "ma20": 82.99,
             "status": "MA20下方",
             "weight": 0.7700770077007696
           },
@@ -602088,8 +602058,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "002466.SZ",
-            "price": 32.12,
-            "ma20": 32.85,
+            "price": 32.23,
+            "ma20": 32.7,
             "status": "MA20下方",
             "weight": 0.2310231023102309
           },
@@ -602100,8 +602070,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "002475.SZ",
-            "price": 46.19,
-            "ma20": 48.22,
+            "price": 46.07,
+            "ma20": 47.98,
             "status": "MA20下方",
             "weight": 1.3421342134213414
           },
@@ -602112,8 +602082,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "002493.SZ",
-            "price": 10.69,
-            "ma20": 10.9,
+            "price": 10.71,
+            "ma20": 10.86,
             "status": "MA20下方",
             "weight": 0.12101210121012096
           },
@@ -602124,8 +602094,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "002594.SZ",
-            "price": 71.56,
-            "ma20": 76.5,
+            "price": 72.98,
+            "ma20": 76.14,
             "status": "MA20下方",
             "weight": 0.8140814081408136
           },
@@ -602136,8 +602106,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "002600.SZ",
-            "price": 10.76,
-            "ma20": 10.7,
+            "price": 10.73,
+            "ma20": 10.67,
             "status": "MA20上方",
             "weight": 0.2310231023102309
           },
@@ -602148,7 +602118,7 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "002601.SZ",
-            "price": 14.76,
+            "price": 14.89,
             "ma20": 14.75,
             "status": "MA20上方",
             "weight": null
@@ -602160,8 +602130,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "002625.SZ",
-            "price": 17.26,
-            "ma20": 17.8,
+            "price": 17.33,
+            "ma20": 17.72,
             "status": "MA20下方",
             "weight": 0.1980198019801979
           },
@@ -602172,8 +602142,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "002648.SZ",
-            "price": 25.54,
-            "ma20": 23.85,
+            "price": 25.47,
+            "ma20": 23.96,
             "status": "MA20上方",
             "weight": 0.14301430143014293
           },
@@ -602184,8 +602154,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "unknown",
             "sectorMarket": "csi300",
             "sourceSymbol": "002709.SZ",
-            "price": 23.72,
-            "ma20": 24.66,
+            "price": 23.84,
+            "ma20": 24.49,
             "status": "MA20下方",
             "weight": 0.2750275027502749
           },
@@ -602196,8 +602166,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "002714.SZ",
-            "price": 43.73,
-            "ma20": 44.08,
+            "price": 43.71,
+            "ma20": 44.03,
             "status": "MA20下方",
             "weight": 0.3630363036303629
           },
@@ -602208,9 +602178,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "002736.SZ",
-            "price": 8.9,
-            "ma20": 8.93,
-            "status": "MA20下方",
+            "price": 9.01,
+            "ma20": 8.94,
+            "status": "MA20上方",
             "weight": 0.11001100110010996
           },
           {
@@ -602220,8 +602190,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "002916.SZ",
-            "price": 220.5,
-            "ma20": 220.1,
+            "price": 223.39,
+            "ma20": 219.71,
             "status": "MA20上方",
             "weight": 0.4950495049504948
           },
@@ -602232,8 +602202,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "002920.SZ",
-            "price": 74.5,
-            "ma20": 77.65,
+            "price": 74.68,
+            "ma20": 77.28,
             "status": "MA20下方",
             "weight": 0.09900990099009895
           },
@@ -602244,8 +602214,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "002938.SZ",
-            "price": 46.06,
-            "ma20": 47.68,
+            "price": 46.11,
+            "ma20": 47.36,
             "status": "MA20下方",
             "weight": 0.2750275027502749
           },
@@ -602256,8 +602226,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "003816.SZ",
-            "price": 4.88,
-            "ma20": 4.7,
+            "price": 4.81,
+            "ma20": 4.71,
             "status": "MA20上方",
             "weight": 0.11001100110010996
           },
@@ -602268,8 +602238,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "300014.SZ",
-            "price": 40.32,
-            "ma20": 44.1,
+            "price": 40.94,
+            "ma20": 43.8,
             "status": "MA20下方",
             "weight": 0.37403740374037386
           },
@@ -602280,8 +602250,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "unknown",
             "sectorMarket": "csi300",
             "sourceSymbol": "300015.SZ",
-            "price": 9.02,
-            "ma20": 8.85,
+            "price": 9.25,
+            "ma20": 8.88,
             "status": "MA20上方",
             "weight": 0.14301430143014293
           },
@@ -602292,8 +602262,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "300033.SZ",
-            "price": 200.23,
-            "ma20": 199.83,
+            "price": 201.61,
+            "ma20": 199.96,
             "status": "MA20上方",
             "weight": 0.28602860286028586
           },
@@ -602304,9 +602274,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "300059.SZ",
-            "price": 18.26,
-            "ma20": 18.33,
-            "status": "MA20下方",
+            "price": 18.36,
+            "ma20": 18.34,
+            "status": "MA20上方",
             "weight": 0.9680968096809677
           },
           {
@@ -602316,9 +602286,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "300122.SZ",
-            "price": 14.15,
-            "ma20": 14.13,
-            "status": "MA20上方",
+            "price": 14.09,
+            "ma20": 14.15,
+            "status": "MA20下方",
             "weight": 0.05500550055005498
           },
           {
@@ -602328,8 +602298,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "300124.SZ",
-            "price": 54.79,
-            "ma20": 53.92,
+            "price": 54.34,
+            "ma20": 53.98,
             "status": "MA20上方",
             "weight": 0.47304730473047274
           },
@@ -602340,8 +602310,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "300251.SZ",
-            "price": 10.76,
-            "ma20": 11.14,
+            "price": 10.7,
+            "ma20": 11.05,
             "status": "MA20下方",
             "weight": 0.06600660066006596
           },
@@ -602352,8 +602322,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "300274.SZ",
-            "price": 66.23,
-            "ma20": 72.69,
+            "price": 67.48,
+            "ma20": 72.15,
             "status": "MA20下方",
             "weight": 0.8690869086908687
           },
@@ -602364,8 +602334,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "300308.SZ",
-            "price": 404.52,
-            "ma20": 442.07,
+            "price": 413.53,
+            "ma20": 437.3,
             "status": "MA20下方",
             "weight": 5.225522552255223
           },
@@ -602376,8 +602346,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "300316.SZ",
-            "price": 31.28,
-            "ma20": 31.14,
+            "price": 31.36,
+            "ma20": 30.98,
             "status": "MA20上方",
             "weight": 0.14301430143014293
           },
@@ -602388,8 +602358,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "300347.SZ",
-            "price": 41.33,
-            "ma20": 44.42,
+            "price": 41.9,
+            "ma20": 44.06,
             "status": "MA20下方",
             "weight": null
           },
@@ -602400,8 +602370,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "300394.SZ",
-            "price": 137.19,
-            "ma20": 132.23,
+            "price": 138.82,
+            "ma20": 132.15,
             "status": "MA20上方",
             "weight": 0.7480748074807477
           },
@@ -602412,8 +602382,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "300408.SZ",
-            "price": 68.45,
-            "ma20": 70.27,
+            "price": 68.69,
+            "ma20": 69.79,
             "status": "MA20下方",
             "weight": 0.8360836083608356
           },
@@ -602424,8 +602394,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "unknown",
             "sectorMarket": "csi300",
             "sourceSymbol": "300413.SZ",
-            "price": 23.66,
-            "ma20": 28.71,
+            "price": 24,
+            "ma20": 28.25,
             "status": "MA20下方",
             "weight": 0.04400440044004398
           },
@@ -602436,8 +602406,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "300418.SZ",
-            "price": 33.71,
-            "ma20": 35.2,
+            "price": 33.74,
+            "ma20": 34.84,
             "status": "MA20下方",
             "weight": 0.14301430143014293
           },
@@ -602448,8 +602418,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "300433.SZ",
-            "price": 23.53,
-            "ma20": 24.47,
+            "price": 23.42,
+            "ma20": 24.24,
             "status": "MA20下方",
             "weight": 0.3960396039603958
           },
@@ -602460,8 +602430,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "300442.SZ",
-            "price": 48.74,
-            "ma20": 50.53,
+            "price": 48.59,
+            "ma20": 50.16,
             "status": "MA20下方",
             "weight": 0.2530253025302529
           },
@@ -602472,9 +602442,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "300476.SZ",
-            "price": 124.55,
-            "ma20": 125.4,
-            "status": "MA20下方",
+            "price": 128.68,
+            "ma20": 124.95,
+            "status": "MA20上方",
             "weight": 0.7920792079207916
           },
           {
@@ -602484,9 +602454,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "300498.SZ",
-            "price": 17.15,
+            "price": 17.07,
             "ma20": 17.09,
-            "status": "MA20上方",
+            "status": "MA20下方",
             "weight": 0.24202420242024192
           },
           {
@@ -602496,8 +602466,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "300502.SZ",
-            "price": 177.4,
-            "ma20": 190.3,
+            "price": 182.58,
+            "ma20": 189.15,
             "status": "MA20下方",
             "weight": 3.1793179317931775
           },
@@ -602508,8 +602478,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "300628.SZ",
-            "price": 42.75,
-            "ma20": 40.95,
+            "price": 42.57,
+            "ma20": 41.19,
             "status": "MA20上方",
             "weight": 0.06600660066006596
           },
@@ -602520,8 +602490,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "300661.SZ",
-            "price": 68,
-            "ma20": 76.89,
+            "price": 68.34,
+            "ma20": 76.1,
             "status": "MA20下方",
             "weight": 0.22002200220021992
           },
@@ -602532,8 +602502,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "300750.SZ",
-            "price": 199.58,
-            "ma20": 220.91,
+            "price": 203.2,
+            "ma20": 219.07,
             "status": "MA20下方",
             "weight": 3.905390539053903
           },
@@ -602544,8 +602514,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "unknown",
             "sectorMarket": "csi300",
             "sourceSymbol": "300759.SZ",
-            "price": 44.6,
-            "ma20": 42.42,
+            "price": 45.4,
+            "ma20": 42.48,
             "status": "MA20上方",
             "weight": null
           },
@@ -602556,8 +602526,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "300760.SZ",
-            "price": 186.38,
-            "ma20": 182.37,
+            "price": 186.8,
+            "ma20": 182.83,
             "status": "MA20上方",
             "weight": 0.3080308030803079
           },
@@ -602568,8 +602538,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "300782.SZ",
-            "price": 50.55,
-            "ma20": 51.23,
+            "price": 50.36,
+            "ma20": 51.03,
             "status": "MA20下方",
             "weight": null
           },
@@ -602580,8 +602550,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "300803.SZ",
-            "price": 43.37,
-            "ma20": 43.06,
+            "price": 43.88,
+            "ma20": 43.08,
             "status": "MA20上方",
             "weight": 0.12101210121012096
           },
@@ -602592,9 +602562,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "300832.SZ",
-            "price": 60.13,
-            "ma20": 60.37,
-            "status": "MA20下方",
+            "price": 61.33,
+            "ma20": 60.48,
+            "status": "MA20上方",
             "weight": 0.05500550055005498
           },
           {
@@ -602604,8 +602574,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "300866.SZ",
-            "price": 119.1,
-            "ma20": 112.95,
+            "price": 123.87,
+            "ma20": 113.86,
             "status": "MA20上方",
             "weight": 0.08800880088008796
           },
@@ -602616,9 +602586,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "300896.SZ",
-            "price": 81.31,
-            "ma20": 82.23,
-            "status": "MA20下方",
+            "price": 84.77,
+            "ma20": 82.17,
+            "status": "MA20上方",
             "weight": 0.05500550055005498
           },
           {
@@ -602628,8 +602598,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "300979.SZ",
-            "price": 38.45,
-            "ma20": 36.97,
+            "price": 39.82,
+            "ma20": 37.14,
             "status": "MA20上方",
             "weight": null
           },
@@ -602640,9 +602610,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "300999.SZ",
-            "price": 24.8,
-            "ma20": 25.01,
-            "status": "MA20下方",
+            "price": 25.33,
+            "ma20": 25,
+            "status": "MA20上方",
             "weight": 0.05500550055005498
           },
           {
@@ -602652,8 +602622,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "301236.SZ",
-            "price": 37.47,
-            "ma20": 35.18,
+            "price": 37.55,
+            "ma20": 35.44,
             "status": "MA20上方",
             "weight": 0.09900990099009895
           },
@@ -602664,8 +602634,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "301269.SZ",
-            "price": 98.34,
-            "ma20": 96.11,
+            "price": 99.94,
+            "ma20": 96.61,
             "status": "MA20上方",
             "weight": 0.09900990099009895
           },
@@ -602676,8 +602646,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "302132.SZ",
-            "price": 54.48,
-            "ma20": 71.3,
+            "price": 53.6,
+            "ma20": 71.25,
             "status": "MA20下方",
             "weight": 0.06600660066006596
           },
@@ -602688,8 +602658,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "600000.SS",
-            "price": 10.32,
-            "ma20": 10.52,
+            "price": 10.34,
+            "ma20": 10.53,
             "status": "MA20下方",
             "weight": 0.4290429042904288
           },
@@ -602700,8 +602670,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600009.SS",
-            "price": 24.68,
-            "ma20": 24.3,
+            "price": 25.19,
+            "ma20": 24.36,
             "status": "MA20上方",
             "weight": 0.11001100110010996
           },
@@ -602712,7 +602682,7 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "unknown",
             "sectorMarket": "csi300",
             "sourceSymbol": "600010.SS",
-            "price": 1.89,
+            "price": 1.88,
             "ma20": 1.91,
             "status": "MA20下方",
             "weight": 0.18701870187018693
@@ -602724,8 +602694,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600011.SS",
-            "price": 7.52,
-            "ma20": 7.73,
+            "price": 7.54,
+            "ma20": 7.72,
             "status": "MA20下方",
             "weight": 0.12101210121012096
           },
@@ -602736,8 +602706,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "600015.SS",
-            "price": 6.81,
-            "ma20": 6.75,
+            "price": 6.82,
+            "ma20": 6.76,
             "status": "MA20上方",
             "weight": 0.15401540154015395
           },
@@ -602760,8 +602730,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600018.SS",
-            "price": 5.93,
-            "ma20": 5.9,
+            "price": 5.92,
+            "ma20": 5.91,
             "status": "MA20上方",
             "weight": 0.05500550055005498
           },
@@ -602772,7 +602742,7 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "unknown",
             "sectorMarket": "csi300",
             "sourceSymbol": "600019.SS",
-            "price": 6.09,
+            "price": 6.08,
             "ma20": 6.16,
             "status": "MA20下方",
             "weight": 0.17601760176017592
@@ -602784,8 +602754,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "600023.SS",
-            "price": 5.36,
-            "ma20": 5.47,
+            "price": 5.33,
+            "ma20": 5.46,
             "status": "MA20下方",
             "weight": 0.07700770077007697
           },
@@ -602796,8 +602766,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600025.SS",
-            "price": 11.63,
-            "ma20": 11.44,
+            "price": 11.51,
+            "ma20": 11.48,
             "status": "MA20上方",
             "weight": 0.06600660066006596
           },
@@ -602808,8 +602778,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600026.SS",
-            "price": 17.35,
-            "ma20": 16.77,
+            "price": 16.91,
+            "ma20": 16.78,
             "status": "MA20上方",
             "weight": 0.11001100110010996
           },
@@ -602820,7 +602790,7 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600027.SS",
-            "price": 4.95,
+            "price": 5,
             "ma20": 5.16,
             "status": "MA20下方",
             "weight": 0.06600660066006596
@@ -602832,9 +602802,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "600028.SS",
-            "price": 5.86,
-            "ma20": 5.82,
-            "status": "MA20上方",
+            "price": 5.67,
+            "ma20": 5.83,
+            "status": "MA20下方",
             "weight": 0.24202420242024192
           },
           {
@@ -602844,9 +602814,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "600029.SS",
-            "price": 4.94,
+            "price": 5.03,
             "ma20": 4.97,
-            "status": "MA20下方",
+            "status": "MA20上方",
             "weight": 0.09900990099009895
           },
           {
@@ -602856,9 +602826,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "600030.SS",
-            "price": 25.3,
-            "ma20": 25.35,
-            "status": "MA20下方",
+            "price": 25.52,
+            "ma20": 25.37,
+            "status": "MA20上方",
             "weight": 1.0451045104510444
           },
           {
@@ -602868,9 +602838,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600031.SS",
-            "price": 18.43,
-            "ma20": 18.56,
-            "status": "MA20下方",
+            "price": 18.68,
+            "ma20": 18.58,
+            "status": "MA20上方",
             "weight": 0.3850385038503848
           },
           {
@@ -602880,7 +602850,7 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "600036.SS",
-            "price": 42.56,
+            "price": 42.53,
             "ma20": 42.83,
             "status": "MA20下方",
             "weight": 1.6391639163916383
@@ -602892,8 +602862,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600039.SS",
-            "price": 8.76,
-            "ma20": 8.67,
+            "price": 8.87,
+            "ma20": 8.68,
             "status": "MA20上方",
             "weight": 0.07700770077007697
           },
@@ -602904,7 +602874,7 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600048.SS",
-            "price": 5.26,
+            "price": 5.35,
             "ma20": 5.16,
             "status": "MA20上方",
             "weight": 0.12101210121012096
@@ -602916,7 +602886,7 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "unknown",
             "sectorMarket": "csi300",
             "sourceSymbol": "600050.SS",
-            "price": 4.31,
+            "price": 4.25,
             "ma20": 4.41,
             "status": "MA20下方",
             "weight": 0.2310231023102309
@@ -602928,9 +602898,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600061.SS",
-            "price": 5.89,
+            "price": 5.96,
             "ma20": 5.94,
-            "status": "MA20下方",
+            "status": "MA20上方",
             "weight": 0.06600660066006596
           },
           {
@@ -602940,8 +602910,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600066.SS",
-            "price": 31.94,
-            "ma20": 31.52,
+            "price": 31.89,
+            "ma20": 31.61,
             "status": "MA20上方",
             "weight": 0.13201320132013192
           },
@@ -602952,8 +602922,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600085.SS",
-            "price": 23.9,
-            "ma20": 23.73,
+            "price": 24.58,
+            "ma20": 23.76,
             "status": "MA20上方",
             "weight": 0.05500550055005498
           },
@@ -602964,9 +602934,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600089.SS",
-            "price": 18.09,
-            "ma20": 18.2,
-            "status": "MA20下方",
+            "price": 18.25,
+            "ma20": 18.21,
+            "status": "MA20上方",
             "weight": 0.4290429042904288
           },
           {
@@ -602976,8 +602946,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600104.SS",
-            "price": 9.39,
-            "ma20": 9.86,
+            "price": 9.31,
+            "ma20": 9.83,
             "status": "MA20下方",
             "weight": 0.16501650165016493
           },
@@ -602988,8 +602958,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "unknown",
             "sectorMarket": "csi300",
             "sourceSymbol": "600111.SS",
-            "price": 34.09,
-            "ma20": 33.44,
+            "price": 34.04,
+            "ma20": 33.31,
             "status": "MA20上方",
             "weight": 0.4510451045104508
           },
@@ -603000,9 +602970,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600115.SS",
-            "price": 3.38,
+            "price": 3.45,
             "ma20": 3.41,
-            "status": "MA20下方",
+            "status": "MA20上方",
             "weight": 0.12101210121012096
           },
           {
@@ -603012,8 +602982,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600150.SS",
-            "price": 36.67,
-            "ma20": 35.01,
+            "price": 36.72,
+            "ma20": 35.14,
             "status": "MA20上方",
             "weight": 0.5720572057205717
           },
@@ -603024,8 +602994,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600160.SS",
-            "price": 23.85,
-            "ma20": 26.4,
+            "price": 24,
+            "ma20": 26.01,
             "status": "MA20下方",
             "weight": 0.26402640264026384
           },
@@ -603036,8 +603006,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "600161.SS",
-            "price": 11.17,
-            "ma20": 11.42,
+            "price": 11.29,
+            "ma20": 11.37,
             "status": "MA20下方",
             "weight": null
           },
@@ -603048,8 +603018,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600176.SS",
-            "price": 28.13,
-            "ma20": 28.01,
+            "price": 29.02,
+            "ma20": 27.99,
             "status": "MA20上方",
             "weight": 0.6490649064906486
           },
@@ -603060,8 +603030,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600183.SS",
-            "price": 64.68,
-            "ma20": 66.25,
+            "price": 65.4,
+            "ma20": 65.73,
             "status": "MA20下方",
             "weight": 0.9570957095709565
           },
@@ -603072,8 +603042,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600188.SS",
-            "price": 16.8,
-            "ma20": 16.87,
+            "price": 16.73,
+            "ma20": 16.86,
             "status": "MA20下方",
             "weight": 0.12101210121012096
           },
@@ -603084,9 +603054,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "600196.SS",
-            "price": 21.19,
-            "ma20": 21.2,
-            "status": "MA20下方",
+            "price": 21.34,
+            "ma20": 21.12,
+            "status": "MA20上方",
             "weight": 0.11001100110010996
           },
           {
@@ -603096,7 +603066,7 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "unknown",
             "sectorMarket": "csi300",
             "sourceSymbol": "600219.SS",
-            "price": 4.28,
+            "price": 4.25,
             "ma20": 4.18,
             "status": "MA20上方",
             "weight": 0.09900990099009895
@@ -603108,8 +603078,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600233.SS",
-            "price": 19.17,
-            "ma20": 18.51,
+            "price": 19.68,
+            "ma20": 18.61,
             "status": "MA20上方",
             "weight": 0.09900990099009895
           },
@@ -603120,8 +603090,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "600276.SS",
-            "price": 48.75,
-            "ma20": 47.94,
+            "price": 49.13,
+            "ma20": 48,
             "status": "MA20上方",
             "weight": 0.8690869086908687
           },
@@ -603132,8 +603102,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "600309.SS",
-            "price": 69.94,
-            "ma20": 68.77,
+            "price": 70.25,
+            "ma20": 68.84,
             "status": "MA20上方",
             "weight": 0.48404840484048384
           },
@@ -603144,9 +603114,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600346.SS",
-            "price": 15.38,
-            "ma20": 15.41,
-            "status": "MA20下方",
+            "price": 15.65,
+            "ma20": 15.38,
+            "status": "MA20上方",
             "weight": 0.14301430143014293
           },
           {
@@ -603156,8 +603126,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "unknown",
             "sectorMarket": "csi300",
             "sourceSymbol": "600362.SS",
-            "price": 29.8,
-            "ma20": 29.68,
+            "price": 29.63,
+            "ma20": 29.54,
             "status": "MA20上方",
             "weight": 0.16501650165016493
           },
@@ -603168,8 +603138,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600372.SS",
-            "price": 10.73,
-            "ma20": 10.83,
+            "price": 10.66,
+            "ma20": 10.8,
             "status": "MA20下方",
             "weight": 0.09900990099009895
           },
@@ -603180,7 +603150,7 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600377.SS",
-            "price": 14.1,
+            "price": 13.95,
             "ma20": 14.41,
             "status": "MA20下方",
             "weight": null
@@ -603192,8 +603162,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600406.SS",
-            "price": 24.83,
-            "ma20": 24.48,
+            "price": 25.12,
+            "ma20": 24.58,
             "status": "MA20上方",
             "weight": 0.34103410341034085
           },
@@ -603204,8 +603174,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600415.SS",
-            "price": 12.2,
-            "ma20": 12.12,
+            "price": 12.36,
+            "ma20": 12.15,
             "status": "MA20上方",
             "weight": 0.11001100110010996
           },
@@ -603216,8 +603186,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600426.SS",
-            "price": 18.25,
-            "ma20": 18.21,
+            "price": 18.29,
+            "ma20": 18.2,
             "status": "MA20上方",
             "weight": 0.13201320132013192
           },
@@ -603228,8 +603198,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "unknown",
             "sectorMarket": "csi300",
             "sourceSymbol": "600436.SS",
-            "price": 136.2,
-            "ma20": 129.96,
+            "price": 142.36,
+            "ma20": 130.58,
             "status": "MA20上方",
             "weight": 0.13201320132013192
           },
@@ -603240,8 +603210,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600438.SS",
-            "price": 11.26,
-            "ma20": 11.38,
+            "price": 11.35,
+            "ma20": 11.36,
             "status": "MA20下方",
             "weight": 0.12101210121012096
           },
@@ -603252,7 +603222,7 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600460.SS",
-            "price": 24.36,
+            "price": 23.96,
             "ma20": 22.88,
             "status": "MA20上方",
             "weight": 0.2310231023102309
@@ -603264,8 +603234,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600482.SS",
-            "price": 29.19,
-            "ma20": 28.03,
+            "price": 30.26,
+            "ma20": 28.07,
             "status": "MA20上方",
             "weight": 0.13201320132013192
           },
@@ -603276,8 +603246,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "600489.SS",
-            "price": 18.9,
-            "ma20": 17.99,
+            "price": 18.94,
+            "ma20": 17.95,
             "status": "MA20上方",
             "weight": 0.1980198019801979
           },
@@ -603288,8 +603258,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600515.SS",
-            "price": 2.33,
-            "ma20": 2.45,
+            "price": 2.35,
+            "ma20": 2.44,
             "status": "MA20下方",
             "weight": 0.05500550055005498
           },
@@ -603300,8 +603270,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600519.SS",
-            "price": 1523,
-            "ma20": 1472.26,
+            "price": 1531,
+            "ma20": 1478.3,
             "status": "MA20上方",
             "weight": 2.7722772277227707
           },
@@ -603312,9 +603282,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600522.SS",
-            "price": 22.65,
-            "ma20": 22.69,
-            "status": "MA20下方",
+            "price": 22.68,
+            "ma20": 22.62,
+            "status": "MA20上方",
             "weight": 0.6270627062706267
           },
           {
@@ -603324,8 +603294,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "600547.SS",
-            "price": 25,
-            "ma20": 23.97,
+            "price": 24.81,
+            "ma20": 23.96,
             "status": "MA20上方",
             "weight": 0.15401540154015395
           },
@@ -603336,8 +603306,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "600570.SS",
-            "price": 23.65,
-            "ma20": 20.5,
+            "price": 23.42,
+            "ma20": 20.65,
             "status": "MA20上方",
             "weight": 0.12101210121012096
           },
@@ -603349,7 +603319,7 @@ window.MARKET_SNAPSHOT = {
             "sectorMarket": "csi300",
             "sourceSymbol": "600584.SS",
             "price": 56.55,
-            "ma20": 54.38,
+            "ma20": 54.48,
             "status": "MA20上方",
             "weight": 0.5610561056105609
           },
@@ -603360,9 +603330,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600585.SS",
-            "price": 17.8,
-            "ma20": 17.93,
-            "status": "MA20下方",
+            "price": 17.99,
+            "ma20": 17.94,
+            "status": "MA20上方",
             "weight": 0.15401540154015395
           },
           {
@@ -603372,8 +603342,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600588.SS",
-            "price": 8.62,
-            "ma20": 8.44,
+            "price": 8.57,
+            "ma20": 8.42,
             "status": "MA20上方",
             "weight": 0.06600660066006596
           },
@@ -603384,8 +603354,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "600600.SS",
-            "price": 58.83,
-            "ma20": 55.08,
+            "price": 59.29,
+            "ma20": 55.46,
             "status": "MA20上方",
             "weight": 0.06600660066006596
           },
@@ -603396,8 +603366,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600660.SS",
-            "price": 54.7,
-            "ma20": 55.89,
+            "price": 54.71,
+            "ma20": 55.83,
             "status": "MA20下方",
             "weight": 0.2970297029702969
           },
@@ -603408,8 +603378,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600674.SS",
-            "price": 18.32,
-            "ma20": 18.46,
+            "price": 18.3,
+            "ma20": 18.5,
             "status": "MA20下方",
             "weight": 0.09900990099009895
           },
@@ -603420,8 +603390,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600690.SS",
-            "price": 22.63,
-            "ma20": 22.26,
+            "price": 22.84,
+            "ma20": 22.37,
             "status": "MA20上方",
             "weight": 0.28602860286028586
           },
@@ -603432,8 +603402,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "600741.SS",
-            "price": 15.42,
-            "ma20": 15.87,
+            "price": 15.54,
+            "ma20": 15.82,
             "status": "MA20下方",
             "weight": 0.08800880088008796
           },
@@ -603444,8 +603414,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600760.SS",
-            "price": 43.19,
-            "ma20": 45.26,
+            "price": 42.89,
+            "ma20": 45.02,
             "status": "MA20下方",
             "weight": 0.17601760176017592
           },
@@ -603456,7 +603426,7 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "600795.SS",
-            "price": 5.41,
+            "price": 5.36,
             "ma20": 5.46,
             "status": "MA20下方",
             "weight": 0.15401540154015395
@@ -603468,8 +603438,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600803.SS",
-            "price": 21.14,
-            "ma20": 21.65,
+            "price": 21.16,
+            "ma20": 21.67,
             "status": "MA20下方",
             "weight": 0.05500550055005498
           },
@@ -603480,8 +603450,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "600809.SS",
-            "price": 150.8,
-            "ma20": 135.93,
+            "price": 154.85,
+            "ma20": 137.42,
             "status": "MA20上方",
             "weight": 0.1980198019801979
           },
@@ -603492,8 +603462,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "600845.SS",
-            "price": 16.69,
-            "ma20": 16.27,
+            "price": 16.73,
+            "ma20": 16.3,
             "status": "MA20上方",
             "weight": 0.05500550055005498
           },
@@ -603504,8 +603474,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600875.SS",
-            "price": 20.4,
-            "ma20": 20.64,
+            "price": 20.53,
+            "ma20": 20.57,
             "status": "MA20下方",
             "weight": 0.16501650165016493
           },
@@ -603516,8 +603486,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "600886.SS",
-            "price": 16.1,
-            "ma20": 16.2,
+            "price": 15.85,
+            "ma20": 16.21,
             "status": "MA20下方",
             "weight": 0.12101210121012096
           },
@@ -603528,8 +603498,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600887.SS",
-            "price": 34.41,
-            "ma20": 33,
+            "price": 34.73,
+            "ma20": 33.19,
             "status": "MA20上方",
             "weight": 0.5720572057205717
           },
@@ -603540,8 +603510,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600893.SS",
-            "price": 33.49,
-            "ma20": 33.73,
+            "price": 33.3,
+            "ma20": 33.48,
             "status": "MA20下方",
             "weight": 0.18701870187018693
           },
@@ -603552,8 +603522,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "600900.SS",
-            "price": 30.4,
-            "ma20": 30.96,
+            "price": 30.22,
+            "ma20": 30.99,
             "status": "MA20下方",
             "weight": 1.2101210121012096
           },
@@ -603564,8 +603534,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600905.SS",
-            "price": 3.11,
-            "ma20": 3.17,
+            "price": 3.12,
+            "ma20": 3.16,
             "status": "MA20下方",
             "weight": 0.1980198019801979
           },
@@ -603578,7 +603548,7 @@ window.MARKET_SNAPSHOT = {
             "sourceSymbol": "600918.SS",
             "price": 5.11,
             "ma20": 5.11,
-            "status": "MA20下方",
+            "status": "MA20上方",
             "weight": 0.06600660066006596
           },
           {
@@ -603588,9 +603558,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "600919.SS",
-            "price": 13.59,
-            "ma20": 13.55,
-            "status": "MA20上方",
+            "price": 13.46,
+            "ma20": 13.57,
+            "status": "MA20下方",
             "weight": 0.5940594059405938
           },
           {
@@ -603600,9 +603570,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "600926.SS",
-            "price": 17.86,
-            "ma20": 17.71,
-            "status": "MA20上方",
+            "price": 17.73,
+            "ma20": 17.73,
+            "status": "MA20下方",
             "weight": 0.2750275027502749
           },
           {
@@ -603612,8 +603582,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600930.SS",
-            "price": 4.17,
-            "ma20": 4.01,
+            "price": 4.18,
+            "ma20": 4.03,
             "status": "MA20上方",
             "weight": 0.05500550055005498
           },
@@ -603624,8 +603594,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600938.SS",
-            "price": 30.4,
-            "ma20": 30.42,
+            "price": 29.92,
+            "ma20": 30.4,
             "status": "MA20下方",
             "weight": 0.24202420242024192
           },
@@ -603636,9 +603606,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "unknown",
             "sectorMarket": "csi300",
             "sourceSymbol": "600941.SS",
-            "price": 105.7,
-            "ma20": 105.26,
-            "status": "MA20上方",
+            "price": 104.84,
+            "ma20": 105.57,
+            "status": "MA20下方",
             "weight": 0.2970297029702969
           },
           {
@@ -603648,8 +603618,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "600958.SS",
-            "price": 7.81,
-            "ma20": 8.03,
+            "price": 7.83,
+            "ma20": 8.01,
             "status": "MA20下方",
             "weight": 0.18701870187018693
           },
@@ -603660,8 +603630,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "600989.SS",
-            "price": 21.31,
-            "ma20": 20.43,
+            "price": 21.07,
+            "ma20": 20.46,
             "status": "MA20上方",
             "weight": 0.16501650165016493
           },
@@ -603672,8 +603642,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "600999.SS",
-            "price": 15.36,
-            "ma20": 15.66,
+            "price": 15.56,
+            "ma20": 15.64,
             "status": "MA20下方",
             "weight": 0.2970297029702969
           },
@@ -603684,7 +603654,7 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "601006.SS",
-            "price": 4.71,
+            "price": 4.7,
             "ma20": 4.85,
             "status": "MA20下方",
             "weight": 0.2090209020902089
@@ -603696,9 +603666,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "601009.SS",
-            "price": 13.2,
-            "ma20": 13.18,
-            "status": "MA20上方",
+            "price": 13.11,
+            "ma20": 13.21,
+            "status": "MA20下方",
             "weight": 0.2310231023102309
           },
           {
@@ -603708,8 +603678,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601012.SS",
-            "price": 10.7,
-            "ma20": 11.02,
+            "price": 10.79,
+            "ma20": 10.97,
             "status": "MA20下方",
             "weight": 0.2970297029702969
           },
@@ -603720,8 +603690,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601018.SS",
-            "price": 3.67,
-            "ma20": 3.62,
+            "price": 3.66,
+            "ma20": 3.63,
             "status": "MA20上方",
             "weight": 0.04400440044004398
           },
@@ -603732,9 +603702,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "601021.SS",
-            "price": 43.61,
+            "price": 44.91,
             "ma20": 44.52,
-            "status": "MA20下方",
+            "status": "MA20上方",
             "weight": 0.07700770077007697
           },
           {
@@ -603744,8 +603714,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601058.SS",
-            "price": 12.49,
-            "ma20": 12.36,
+            "price": 12.78,
+            "ma20": 12.39,
             "status": "MA20上方",
             "weight": 0.11001100110010996
           },
@@ -603768,9 +603738,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601066.SS",
-            "price": 21.45,
-            "ma20": 21.76,
-            "status": "MA20下方",
+            "price": 21.81,
+            "ma20": 21.77,
+            "status": "MA20上方",
             "weight": 0.14301430143014293
           },
           {
@@ -603780,8 +603750,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601077.SS",
-            "price": 7.03,
-            "ma20": 7.19,
+            "price": 6.99,
+            "ma20": 7.18,
             "status": "MA20下方",
             "weight": 0.12101210121012096
           },
@@ -603792,7 +603762,7 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601088.SS",
-            "price": 49.89,
+            "price": 49.04,
             "ma20": 50.49,
             "status": "MA20下方",
             "weight": 0.4070407040704068
@@ -603804,8 +603774,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601100.SS",
-            "price": 104.11,
-            "ma20": 92.92,
+            "price": 103.49,
+            "ma20": 93.63,
             "status": "MA20上方",
             "weight": 0.2090209020902089
           },
@@ -603816,9 +603786,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601111.SS",
-            "price": 6.03,
-            "ma20": 6.06,
-            "status": "MA20下方",
+            "price": 6.17,
+            "ma20": 6.05,
+            "status": "MA20上方",
             "weight": 0.11001100110010996
           },
           {
@@ -603828,8 +603798,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601117.SS",
-            "price": 7.05,
-            "ma20": 7.05,
+            "price": 7.07,
+            "ma20": 7.04,
             "status": "MA20上方",
             "weight": 0.09900990099009895
           },
@@ -603840,9 +603810,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601127.SS",
-            "price": 40.05,
-            "ma20": 40.56,
-            "status": "MA20下方",
+            "price": 40.52,
+            "ma20": 40.47,
+            "status": "MA20上方",
             "weight": 0.18701870187018693
           },
           {
@@ -603852,8 +603822,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "601136.SS",
-            "price": 12.4,
-            "ma20": 12.72,
+            "price": 12.48,
+            "ma20": 12.7,
             "status": "MA20下方",
             "weight": 0.03300330033003298
           },
@@ -603864,8 +603834,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601138.SS",
-            "price": 37.28,
-            "ma20": 40.32,
+            "price": 37.38,
+            "ma20": 40.02,
             "status": "MA20下方",
             "weight": 1.0781078107810775
           },
@@ -603876,8 +603846,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "601166.SS",
-            "price": 19.47,
-            "ma20": 19.89,
+            "price": 19.42,
+            "ma20": 19.88,
             "status": "MA20下方",
             "weight": 1.0451045104510444
           },
@@ -603888,8 +603858,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "601169.SS",
-            "price": 6.2,
-            "ma20": 6.21,
+            "price": 6.16,
+            "ma20": 6.22,
             "status": "MA20下方",
             "weight": 0.2750275027502749
           },
@@ -603912,8 +603882,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601211.SS",
-            "price": 15.41,
-            "ma20": 16.08,
+            "price": 15.49,
+            "ma20": 16.05,
             "status": "MA20下方",
             "weight": 0.7700770077007696
           },
@@ -603924,8 +603894,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "601225.SS",
-            "price": 29,
-            "ma20": 27.6,
+            "price": 28.8,
+            "ma20": 27.73,
             "status": "MA20上方",
             "weight": 0.2970297029702969
           },
@@ -603936,7 +603906,7 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "601229.SS",
-            "price": 8.45,
+            "price": 8.47,
             "ma20": 8.51,
             "status": "MA20下方",
             "weight": 0.3190319031903188
@@ -603948,8 +603918,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "601236.SS",
-            "price": 6.28,
-            "ma20": 6.37,
+            "price": 6.32,
+            "ma20": 6.36,
             "status": "MA20下方",
             "weight": null
           },
@@ -603961,7 +603931,7 @@ window.MARKET_SNAPSHOT = {
             "sectorMarket": "csi300",
             "sourceSymbol": "601238.SS",
             "price": 4.3,
-            "ma20": 4.53,
+            "ma20": 4.51,
             "status": "MA20下方",
             "weight": 0.04400440044004398
           },
@@ -603972,8 +603942,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "601288.SS",
-            "price": 7.39,
-            "ma20": 7.67,
+            "price": 7.42,
+            "ma20": 7.68,
             "status": "MA20下方",
             "weight": 0.6490649064906486
           },
@@ -603984,8 +603954,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601298.SS",
-            "price": 10.33,
-            "ma20": 10.09,
+            "price": 10.26,
+            "ma20": 10.12,
             "status": "MA20上方",
             "weight": null
           },
@@ -603996,8 +603966,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601318.SS",
-            "price": 55,
-            "ma20": 54.94,
+            "price": 55.61,
+            "ma20": 55.05,
             "status": "MA20上方",
             "weight": 1.903190319031902
           },
@@ -604008,8 +603978,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601319.SS",
-            "price": 7.33,
-            "ma20": 7.26,
+            "price": 7.34,
+            "ma20": 7.27,
             "status": "MA20上方",
             "weight": 0.07700770077007697
           },
@@ -604020,8 +603990,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "601328.SS",
-            "price": 8.69,
-            "ma20": 8.86,
+            "price": 8.72,
+            "ma20": 8.87,
             "status": "MA20下方",
             "weight": 0.6380638063806376
           },
@@ -604032,8 +604002,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "601336.SS",
-            "price": 52.31,
-            "ma20": 52.05,
+            "price": 52.51,
+            "ma20": 52.12,
             "status": "MA20上方",
             "weight": 0.18701870187018693
           },
@@ -604044,8 +604014,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601360.SS",
-            "price": 8.38,
-            "ma20": 7.86,
+            "price": 8.35,
+            "ma20": 7.87,
             "status": "MA20上方",
             "weight": 0.11001100110010996
           },
@@ -604056,8 +604026,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "601377.SS",
-            "price": 5.17,
-            "ma20": 5.24,
+            "price": 5.19,
+            "ma20": 5.23,
             "status": "MA20下方",
             "weight": 0.15401540154015395
           },
@@ -604068,7 +604038,7 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601390.SS",
-            "price": 4.3,
+            "price": 4.31,
             "ma20": 4.24,
             "status": "MA20上方",
             "weight": 0.16501650165016493
@@ -604080,8 +604050,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "601398.SS",
-            "price": 8.81,
-            "ma20": 9.06,
+            "price": 8.83,
+            "ma20": 9.07,
             "status": "MA20下方",
             "weight": 0.8580858085808576
           },
@@ -604092,8 +604062,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601456.SS",
-            "price": 7.81,
-            "ma20": 8.05,
+            "price": 7.87,
+            "ma20": 8.03,
             "status": "MA20下方",
             "weight": 0.09900990099009895
           },
@@ -604104,8 +604074,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "unknown",
             "sectorMarket": "csi300",
             "sourceSymbol": "601600.SS",
-            "price": 7.92,
-            "ma20": 7.78,
+            "price": 7.82,
+            "ma20": 7.76,
             "status": "MA20上方",
             "weight": 0.24202420242024192
           },
@@ -604116,8 +604086,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601601.SS",
-            "price": 33.12,
-            "ma20": 32.73,
+            "price": 33.83,
+            "ma20": 32.87,
             "status": "MA20上方",
             "weight": 0.3630363036303629
           },
@@ -604128,9 +604098,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "601607.SS",
-            "price": 16.22,
-            "ma20": 16.24,
-            "status": "MA20下方",
+            "price": 16.38,
+            "ma20": 16.25,
+            "status": "MA20上方",
             "weight": 0.06600660066006596
           },
           {
@@ -604141,7 +604111,7 @@ window.MARKET_SNAPSHOT = {
             "sectorMarket": "csi300",
             "sourceSymbol": "601618.SS",
             "price": 2.56,
-            "ma20": 2.53,
+            "ma20": 2.54,
             "status": "MA20上方",
             "weight": 0.06600660066006596
           },
@@ -604152,8 +604122,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601628.SS",
-            "price": 35.77,
-            "ma20": 35.66,
+            "price": 36.04,
+            "ma20": 35.74,
             "status": "MA20上方",
             "weight": 0.22002200220021992
           },
@@ -604164,8 +604134,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "601633.SS",
-            "price": 11.65,
-            "ma20": 12.55,
+            "price": 11.63,
+            "ma20": 12.48,
             "status": "MA20下方",
             "weight": 0.06600660066006596
           },
@@ -604176,8 +604146,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "601658.SS",
-            "price": 5.75,
-            "ma20": 5.81,
+            "price": 5.72,
+            "ma20": 5.82,
             "status": "MA20下方",
             "weight": 0.1980198019801979
           },
@@ -604188,7 +604158,7 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "601668.SS",
-            "price": 4.71,
+            "price": 4.72,
             "ma20": 4.65,
             "status": "MA20上方",
             "weight": 0.33003300330032986
@@ -604200,7 +604170,7 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601669.SS",
-            "price": 4.44,
+            "price": 4.42,
             "ma20": 4.39,
             "status": "MA20上方",
             "weight": 0.15401540154015395
@@ -604212,9 +604182,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "601688.SS",
-            "price": 17.19,
-            "ma20": 17.22,
-            "status": "MA20下方",
+            "price": 17.3,
+            "ma20": 17.23,
+            "status": "MA20上方",
             "weight": 0.4510451045104508
           },
           {
@@ -604224,8 +604194,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601689.SS",
-            "price": 48.42,
-            "ma20": 49.68,
+            "price": 47.45,
+            "ma20": 49.52,
             "status": "MA20下方",
             "weight": 0.18701870187018693
           },
@@ -604236,8 +604206,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601698.SS",
-            "price": 20.9,
-            "ma20": 20.44,
+            "price": 20.59,
+            "ma20": 20.36,
             "status": "MA20上方",
             "weight": 0.14301430143014293
           },
@@ -604248,8 +604218,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "unknown",
             "sectorMarket": "csi300",
             "sourceSymbol": "601728.SS",
-            "price": 6.89,
-            "ma20": 6.96,
+            "price": 6.87,
+            "ma20": 6.98,
             "status": "MA20下方",
             "weight": 0.2970297029702969
           },
@@ -604260,8 +604230,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601766.SS",
-            "price": 6.84,
-            "ma20": 6.68,
+            "price": 6.86,
+            "ma20": 6.71,
             "status": "MA20上方",
             "weight": 0.24202420242024192
           },
@@ -604272,8 +604242,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "601788.SS",
-            "price": 13.37,
-            "ma20": 13.46,
+            "price": 13.41,
+            "ma20": 13.45,
             "status": "MA20下方",
             "weight": 0.11001100110010996
           },
@@ -604284,7 +604254,7 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601800.SS",
-            "price": 6.07,
+            "price": 6.05,
             "ma20": 5.93,
             "status": "MA20上方",
             "weight": 0.07700770077007697
@@ -604296,7 +604266,7 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601808.SS",
-            "price": 12.49,
+            "price": 12.43,
             "ma20": 12.25,
             "status": "MA20上方",
             "weight": null
@@ -604308,8 +604278,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601816.SS",
-            "price": 5.25,
-            "ma20": 5.31,
+            "price": 5.28,
+            "ma20": 5.32,
             "status": "MA20下方",
             "weight": 0.4950495049504948
           },
@@ -604321,7 +604291,7 @@ window.MARKET_SNAPSHOT = {
             "sectorMarket": "csi300",
             "sourceSymbol": "601818.SS",
             "price": 3.26,
-            "ma20": 3.23,
+            "ma20": 3.24,
             "status": "MA20上方",
             "weight": 0.1980198019801979
           },
@@ -604332,8 +604302,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601825.SS",
-            "price": 9.77,
-            "ma20": 9.64,
+            "price": 9.73,
+            "ma20": 9.67,
             "status": "MA20上方",
             "weight": 0.16501650165016493
           },
@@ -604344,9 +604314,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "601838.SS",
-            "price": 21.01,
-            "ma20": 20.97,
-            "status": "MA20上方",
+            "price": 20.91,
+            "ma20": 21,
+            "status": "MA20下方",
             "weight": 0.16501650165016493
           },
           {
@@ -604356,9 +604326,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "601857.SS",
-            "price": 12.82,
-            "ma20": 12.54,
-            "status": "MA20上方",
+            "price": 12.39,
+            "ma20": 12.56,
+            "status": "MA20下方",
             "weight": 0.4180418041804178
           },
           {
@@ -604368,7 +604338,7 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601868.SS",
-            "price": 2.31,
+            "price": 2.3,
             "ma20": 2.27,
             "status": "MA20上方",
             "weight": 0.14301430143014293
@@ -604380,7 +604350,7 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601872.SS",
-            "price": 16.21,
+            "price": 15.76,
             "ma20": 15.65,
             "status": "MA20上方",
             "weight": 0.2090209020902089
@@ -604392,8 +604362,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601877.SS",
-            "price": 23.2,
-            "ma20": 23.13,
+            "price": 23.16,
+            "ma20": 23.1,
             "status": "MA20上方",
             "weight": 0.09900990099009895
           },
@@ -604405,7 +604375,7 @@ window.MARKET_SNAPSHOT = {
             "sectorMarket": "csi300",
             "sourceSymbol": "601878.SS",
             "price": 8.25,
-            "ma20": 8.44,
+            "ma20": 8.42,
             "status": "MA20下方",
             "weight": 0.09900990099009895
           },
@@ -604416,8 +604386,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601881.SS",
-            "price": 10.92,
-            "ma20": 11.19,
+            "price": 11.04,
+            "ma20": 11.17,
             "status": "MA20下方",
             "weight": 0.09900990099009895
           },
@@ -604428,8 +604398,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601888.SS",
-            "price": 50.77,
-            "ma20": 50.42,
+            "price": 53.07,
+            "ma20": 50.49,
             "status": "MA20上方",
             "weight": 0.18701870187018693
           },
@@ -604440,8 +604410,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "601898.SS",
-            "price": 13.35,
-            "ma20": 13.25,
+            "price": 13.28,
+            "ma20": 13.27,
             "status": "MA20上方",
             "weight": 0.08800880088008796
           },
@@ -604452,8 +604422,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "unknown",
             "sectorMarket": "csi300",
             "sourceSymbol": "601899.SS",
-            "price": 24.8,
-            "ma20": 24.65,
+            "price": 24.85,
+            "ma20": 24.55,
             "status": "MA20上方",
             "weight": 1.5511551155115502
           },
@@ -604464,8 +604434,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "601901.SS",
-            "price": 6.87,
-            "ma20": 6.73,
+            "price": 6.94,
+            "ma20": 6.74,
             "status": "MA20上方",
             "weight": 0.11001100110010996
           },
@@ -604477,7 +604447,7 @@ window.MARKET_SNAPSHOT = {
             "sectorMarket": "csi300",
             "sourceSymbol": "601916.SS",
             "price": 3.08,
-            "ma20": 3.01,
+            "ma20": 3.02,
             "status": "MA20上方",
             "weight": 0.14301430143014293
           },
@@ -604488,9 +604458,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601919.SS",
-            "price": 17.82,
-            "ma20": 17.62,
-            "status": "MA20上方",
+            "price": 17.62,
+            "ma20": 17.65,
+            "status": "MA20下方",
             "weight": 0.3080308030803079
           },
           {
@@ -604500,7 +604470,7 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "601939.SS",
-            "price": 11.85,
+            "price": 11.88,
             "ma20": 12.31,
             "status": "MA20下方",
             "weight": 0.3080308030803079
@@ -604512,7 +604482,7 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "601985.SS",
-            "price": 9.74,
+            "price": 9.64,
             "ma20": 9.84,
             "status": "MA20下方",
             "weight": 0.2750275027502749
@@ -604524,8 +604494,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "601988.SS",
-            "price": 7.12,
-            "ma20": 7.3,
+            "price": 7.07,
+            "ma20": 7.31,
             "status": "MA20下方",
             "weight": 0.3080308030803079
           },
@@ -604536,8 +604506,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "601995.SS",
-            "price": 25.93,
-            "ma20": 26.61,
+            "price": 26.16,
+            "ma20": 26.54,
             "status": "MA20下方",
             "weight": 0.15401540154015395
           },
@@ -604548,7 +604518,7 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "601998.SS",
-            "price": 9.2,
+            "price": 9.17,
             "ma20": 9.45,
             "status": "MA20下方",
             "weight": 0.14301430143014293
@@ -604560,8 +604530,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "603019.SS",
-            "price": 86.15,
-            "ma20": 78.69,
+            "price": 85.71,
+            "ma20": 78.98,
             "status": "MA20上方",
             "weight": 0.5940594059405938
           },
@@ -604572,8 +604542,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "603195.SS",
-            "price": 42.65,
-            "ma20": 40.51,
+            "price": 43.16,
+            "ma20": 40.79,
             "status": "MA20上方",
             "weight": null
           },
@@ -604584,9 +604554,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "unknown",
             "sectorMarket": "csi300",
             "sourceSymbol": "603259.SS",
-            "price": 149.66,
-            "ma20": 148.41,
-            "status": "MA20上方",
+            "price": 147.7,
+            "ma20": 148.27,
+            "status": "MA20下方",
             "weight": 1.1551155115511544
           },
           {
@@ -604596,9 +604566,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "603260.SS",
-            "price": 25.28,
-            "ma20": 25.94,
-            "status": "MA20下方",
+            "price": 27.12,
+            "ma20": 25.85,
+            "status": "MA20上方",
             "weight": 0.05500550055005498
           },
           {
@@ -604608,8 +604578,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "603288.SS",
-            "price": 36.51,
-            "ma20": 35.78,
+            "price": 37.21,
+            "ma20": 35.91,
             "status": "MA20上方",
             "weight": 0.2090209020902089
           },
@@ -604620,8 +604590,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "603296.SS",
-            "price": 66.1,
-            "ma20": 66.04,
+            "price": 66.53,
+            "ma20": 65.86,
             "status": "MA20上方",
             "weight": 0.15401540154015395
           },
@@ -604632,8 +604602,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "603369.SS",
-            "price": 34.26,
-            "ma20": 33.17,
+            "price": 35.06,
+            "ma20": 33.3,
             "status": "MA20上方",
             "weight": 0.06600660066006596
           },
@@ -604644,8 +604614,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "603392.SS",
-            "price": 19.91,
-            "ma20": 21.3,
+            "price": 19.98,
+            "ma20": 21.12,
             "status": "MA20下方",
             "weight": 0.03300330033003298
           },
@@ -604656,8 +604626,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "603501.SS",
-            "price": 74.92,
-            "ma20": 83.78,
+            "price": 74.49,
+            "ma20": 83.21,
             "status": "MA20下方",
             "weight": 0.3080308030803079
           },
@@ -604668,8 +604638,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "unknown",
             "sectorMarket": "csi300",
             "sourceSymbol": "603799.SS",
-            "price": 32.9,
-            "ma20": 31.64,
+            "price": 33.83,
+            "ma20": 31.76,
             "status": "MA20上方",
             "weight": 0.2750275027502749
           },
@@ -604680,8 +604650,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "603893.SS",
-            "price": 221.02,
-            "ma20": 212.93,
+            "price": 216.48,
+            "ma20": 212.72,
             "status": "MA20上方",
             "weight": 0.15401540154015395
           },
@@ -604692,9 +604662,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "603986.SS",
-            "price": 222.38,
-            "ma20": 224.71,
-            "status": "MA20下方",
+            "price": 224.81,
+            "ma20": 223.01,
+            "status": "MA20上方",
             "weight": 2.046204620462045
           },
           {
@@ -604704,8 +604674,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "unknown",
             "sectorMarket": "csi300",
             "sourceSymbol": "603993.SS",
-            "price": 12.54,
-            "ma20": 12.36,
+            "price": 12.46,
+            "ma20": 12.31,
             "status": "MA20上方",
             "weight": 0.5720572057205717
           },
@@ -604716,8 +604686,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "605117.SS",
-            "price": 68.29,
-            "ma20": 75.18,
+            "price": 68.62,
+            "ma20": 74.85,
             "status": "MA20下方",
             "weight": 0.1980198019801979
           },
@@ -604728,8 +604698,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "605499.SS",
-            "price": 119.1,
-            "ma20": 112.57,
+            "price": 122.41,
+            "ma20": 113.17,
             "status": "MA20上方",
             "weight": 0.13201320132013192
           },
@@ -604740,8 +604710,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "688008.SS",
-            "price": 145.9,
-            "ma20": 142.04,
+            "price": 146.85,
+            "ma20": 141.23,
             "status": "MA20上方",
             "weight": 1.2981298129812973
           },
@@ -604752,9 +604722,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "688009.SS",
-            "price": 5.14,
-            "ma20": 5.12,
-            "status": "MA20上方",
+            "price": 5.1,
+            "ma20": 5.13,
+            "status": "MA20下方",
             "weight": 0.04400440044004398
           },
           {
@@ -604764,8 +604734,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "688012.SS",
-            "price": 267.49,
-            "ma20": 259.62,
+            "price": 272.04,
+            "ma20": 260.6,
             "status": "MA20上方",
             "weight": 1.2101210121012096
           },
@@ -604776,8 +604746,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "688036.SS",
-            "price": 58.2,
-            "ma20": 60.23,
+            "price": 59.13,
+            "ma20": 60.07,
             "status": "MA20下方",
             "weight": 0.11001100110010996
           },
@@ -604788,8 +604758,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "688041.SS",
-            "price": 216.17,
-            "ma20": 187.84,
+            "price": 213.23,
+            "ma20": 188.38,
             "status": "MA20上方",
             "weight": 1.2211221122112206
           },
@@ -604800,8 +604770,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "688047.SS",
-            "price": 97.01,
-            "ma20": 94.76,
+            "price": 94.9,
+            "ma20": 94.86,
             "status": "MA20上方",
             "weight": 0.12101210121012096
           },
@@ -604812,8 +604782,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "688082.SS",
-            "price": 267.77,
-            "ma20": 234.08,
+            "price": 265.39,
+            "ma20": 236.66,
             "status": "MA20上方",
             "weight": 0.2530253025302529
           },
@@ -604824,9 +604794,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "688111.SS",
-            "price": 223.8,
-            "ma20": 222.65,
-            "status": "MA20上方",
+            "price": 221.3,
+            "ma20": 222.83,
+            "status": "MA20下方",
             "weight": 0.1980198019801979
           },
           {
@@ -604836,8 +604806,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "688126.SS",
-            "price": 24.1,
-            "ma20": 21.61,
+            "price": 24.82,
+            "ma20": 21.81,
             "status": "MA20上方",
             "weight": 0.24202420242024192
           },
@@ -604848,8 +604818,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "688169.SS",
-            "price": 156,
-            "ma20": 141.36,
+            "price": 164.26,
+            "ma20": 143.03,
             "status": "MA20上方",
             "weight": null
           },
@@ -604860,9 +604830,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "688187.SS",
-            "price": 46.81,
-            "ma20": 46.82,
-            "status": "MA20下方",
+            "price": 47.4,
+            "ma20": 46.9,
+            "status": "MA20上方",
             "weight": null
           },
           {
@@ -604872,8 +604842,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "688223.SS",
-            "price": 3.69,
-            "ma20": 3.77,
+            "price": 3.7,
+            "ma20": 3.76,
             "status": "MA20下方",
             "weight": 0.07700770077007697
           },
@@ -604884,8 +604854,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "unknown",
             "sectorMarket": "csi300",
             "sourceSymbol": "688256.SS",
-            "price": 1033.99,
-            "ma20": 990.19,
+            "price": 1023.27,
+            "ma20": 992.71,
             "status": "MA20上方",
             "weight": 1.9801980198019793
           },
@@ -604896,8 +604866,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "rule_infer",
             "sectorMarket": "csi300",
             "sourceSymbol": "688271.SS",
-            "price": 115.99,
-            "ma20": 115.62,
+            "price": 117.57,
+            "ma20": 115.73,
             "status": "MA20上方",
             "weight": 0.16501650165016493
           },
@@ -604908,9 +604878,9 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "688303.SS",
-            "price": 17.28,
-            "ma20": 17.11,
-            "status": "MA20上方",
+            "price": 17.08,
+            "ma20": 17.13,
+            "status": "MA20下方",
             "weight": 0.03300330033003298
           },
           {
@@ -604920,8 +604890,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "unknown",
             "sectorMarket": "csi300",
             "sourceSymbol": "688396.SS",
-            "price": 50.91,
-            "ma20": 48.24,
+            "price": 50.65,
+            "ma20": 48.36,
             "status": "MA20上方",
             "weight": 0.14301430143014293
           },
@@ -604932,8 +604902,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "unknown",
             "sectorMarket": "csi300",
             "sourceSymbol": "688472.SS",
-            "price": 6.67,
-            "ma20": 7.42,
+            "price": 6.79,
+            "ma20": 7.34,
             "status": "MA20下方",
             "weight": 0.05500550055005498
           },
@@ -604944,8 +604914,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "unknown",
             "sectorMarket": "csi300",
             "sourceSymbol": "688506.SS",
-            "price": 266,
-            "ma20": 254.8,
+            "price": 265.87,
+            "ma20": 255.46,
             "status": "MA20上方",
             "weight": 0.09900990099009895
           },
@@ -604956,8 +604926,8 @@ window.MARKET_SNAPSHOT = {
             "sectorSource": "manual_map",
             "sectorMarket": "csi300",
             "sourceSymbol": "688981.SS",
-            "price": 130.5,
-            "ma20": 123.53,
+            "price": 129,
+            "ma20": 124.4,
             "status": "MA20上方",
             "weight": 1.1991199119911986
           }
@@ -605002,8 +604972,8 @@ window.MARKET_SNAPSHOT = {
     }
   ],
   "health": {
-    "generatedAt": "2026-12-09T10:36:26.787Z",
-    "snapshotVersion": "20261209-103626-au945v",
+    "generatedAt": "2026-12-10T02:41:51.556Z",
+    "snapshotVersion": "20261210-024151-fqa499",
     "refreshIntervalHours": 4,
     "instruments": {
       "total": 116,
@@ -605018,11 +604988,11 @@ window.MARKET_SNAPSHOT = {
         "total": 503,
         "effective": 503,
         "missing": 0,
-        "aboveMa20": 237,
+        "aboveMa20": 255,
         "weightCovered": null,
         "weightMissing": null,
         "effectiveWeight": null,
-        "latestBreadth": 47.1
+        "latestBreadth": 50.7
       },
       "csi300": {
         "label": "沪深300",
@@ -605030,11 +605000,11 @@ window.MARKET_SNAPSHOT = {
         "total": 300,
         "effective": 299,
         "missing": 1,
-        "aboveMa20": 152,
+        "aboveMa20": 168,
         "weightCovered": null,
         "weightMissing": null,
         "effectiveWeight": null,
-        "latestBreadth": 50.8
+        "latestBreadth": 56.2
       },
       "weightedSp500": {
         "label": "S&P 500",
@@ -605042,11 +605012,11 @@ window.MARKET_SNAPSHOT = {
         "total": 503,
         "effective": 503,
         "missing": 0,
-        "aboveMa20": 239,
+        "aboveMa20": 259,
         "weightCovered": 503,
         "weightMissing": 0,
         "effectiveWeight": 100,
-        "latestBreadth": 46.1
+        "latestBreadth": 45.4
       },
       "weightedCsi300": {
         "label": "沪深300",
@@ -605054,11 +605024,11 @@ window.MARKET_SNAPSHOT = {
         "total": 300,
         "effective": 299,
         "missing": 1,
-        "aboveMa20": 153,
+        "aboveMa20": 170,
         "weightCovered": 280,
         "weightMissing": 19,
         "effectiveWeight": 99.945,
-        "latestBreadth": 43
+        "latestBreadth": 48.7
       }
     },
     "errors": {
